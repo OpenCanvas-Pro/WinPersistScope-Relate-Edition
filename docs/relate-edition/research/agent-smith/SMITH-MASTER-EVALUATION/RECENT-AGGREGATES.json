@@ -1,0 +1,26 @@
+[
+  {
+    "ExperimentID": "G02-VAR-01-LIVE",
+    "BackendRows": 4,
+    "GroundedClaims": 22,
+    "AssessedClaims": 22,
+    "AnswerNumerator": 22,
+    "AnswerDenominator": 22,
+    "TokensMeasured": 18022,
+    "ActualTotalCalls": null,
+    "OriginalReportedTokens": 18022,
+    "RecoveredTokenFieldSumMatches": true
+  },
+  {
+    "ExperimentID": "SMITH-COOKBOOK-QUAL-001-LIVE",
+    "BackendRows": 4,
+    "GroundedClaims": 19,
+    "AssessedClaims": 19,
+    "AnswerNumerator": 19,
+    "AnswerDenominator": 19,
+    "TokensMeasured": 18971,
+    "ActualTotalCalls": null,
+    "OriginalReportedTokens": 18971,
+    "RecoveredTokenFieldSumMatches": true
+  }
+]

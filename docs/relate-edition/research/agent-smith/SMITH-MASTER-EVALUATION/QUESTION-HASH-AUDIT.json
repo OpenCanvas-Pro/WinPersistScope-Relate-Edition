@@ -1,0 +1,7 @@
+[
+  {
+    "check": "all recovered exact text digests",
+    "count": 793,
+    "status": "PASS"
+  }
+]

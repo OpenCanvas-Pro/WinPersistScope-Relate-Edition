@@ -1,0 +1,22 @@
+{
+  "source_repository": "Lukskywalkerman/WinPersistScope",
+  "source_commit": "accd61ecb4766ce4033da28a1ad544af72cda2c6",
+  "copies": [
+    {
+      "source": "LICENSE",
+      "destination": "licenses/ORIGINAL-WPS-MIT.txt",
+      "source_blob_sha": "4a6166d48deaddda8c3c67bc53f8ea34533dc1e7"
+    },
+    {
+      "source": "assets/brand/winpersistscope-mark.svg",
+      "destination": "assets/brand/winpersistscope-mark.svg",
+      "source_blob_sha": "c8f6ad6625a220e8d94b3dcfeeed8f19024911e5"
+    },
+    {
+      "source": "assets/icons/smith-glasses-d2.svg",
+      "destination": "assets/icons/smith-glasses-d2.svg",
+      "source_blob_sha": "3f5354f0588e3f30b7bd93f1c40eea2dee307728"
+    }
+  ],
+  "verification": "UTF-8 content comparison pending; source blob identifiers are not assumed equivalent to destination identifiers"
+}

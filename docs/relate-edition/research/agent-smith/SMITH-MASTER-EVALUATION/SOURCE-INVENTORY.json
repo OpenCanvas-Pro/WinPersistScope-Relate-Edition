@@ -1,0 +1,4483 @@
+{
+  "discoveredMetadataCount": 10616,
+  "readPublicSources": [
+    {
+      "SourceID": "SRC-88d5e1a69df4e3aa",
+      "Reference": "docs/relate-edition/agent-smith-cookbook/qualification/phase-01-preparation/FROZEN-CANDIDATES-AND-GOLD.json",
+      "SHA256": "ec5158278b709083164ace41fb1509838b6bd321556860377334911b2a01ca71",
+      "Bytes": 31046,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-bb7fc9d99970dfe8",
+      "Reference": "docs/relate-edition/nl-eval-001/bank-dev.json",
+      "SHA256": "09cbdc42566bb227898b0672cdb8c8f86de3eeee38e63cddcc04096df4f67687",
+      "Bytes": 26898,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-d8003403542d49ff",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-a/OBSERVED-CASES.json",
+      "SHA256": "c83056970ea65a269474f3b76c35755b1d2de577c4b499902f875e8e0b484aa8",
+      "Bytes": 38191,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-56bcc58d87fb69ff",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b1/DEVELOPMENT-TEST-MATRIX.json",
+      "SHA256": "ba6c0ec4ee97bc8c4dd5aa72215d5976a5221a71f8860ada8df2fd1c45b3e064",
+      "Bytes": 142918,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-415a7406cbbe7827",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b2/SUPPLEMENTAL-QUOTE-CASES.json",
+      "SHA256": "79c0df760f6dbb95c8cbef0198a2b13dd496a3191033656692ee6ba43d51e2c4",
+      "Bytes": 2326,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-110c0b9ba6df4eae",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b2/SUPPLEMENTAL-REFERENCE-CASES.json",
+      "SHA256": "4c49e057c2c50e5892247c4d30327e8fbbba3cbe3babc0cb0b83f30e156c94fc",
+      "Bytes": 2404,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-03b2a9c46f7b8fb8",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b2/SUPPLEMENTAL-ROLE-CASES.json",
+      "SHA256": "c18b9fe60e05c84c79132ccde666deb612540e618932002a049886c9d74d47ec",
+      "Bytes": 2084,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-c8d05f2ee316bd2b",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2/DEVELOPMENT-CASES.json",
+      "SHA256": "21d031e453523365d46657cc873da4e3e13e65e55129f4036b8247e334468f7b",
+      "Bytes": 6714,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-750d306395802ed1",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.3/DEVELOPMENT-VECTORS.json",
+      "SHA256": "bf91cc9cde55a05bf1eea4f49acd862d678191fb8107b535b233bb4d61ac87c8",
+      "Bytes": 521879,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-79516ee2cbdaab0e",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.3-r1/DEVELOPMENT-MATRIX.json",
+      "SHA256": "70b08524180d190573c6cc483bf3f84e42a1ae8458b9f669b40a783ae46a0424",
+      "Bytes": 254832,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-4155621da000cb3b",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.3-r2/DEVELOPMENT-MATRIX.json",
+      "SHA256": "3943eedb2a272f04cce0f84b125d1d9fac3c0823d85c1beb60db01ec4cd157ee",
+      "Bytes": 1419381,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-0efc13b592d4003a",
+      "Reference": "docs/relate-edition/datasets/g02-var-01/phase-02-live/CASE-RESULTS.json",
+      "SHA256": "c3eeeb90ed2a7639b670ee0e9936719afbd31d07d45be8b26458304ed85f6736",
+      "Bytes": 51053,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-644caed35d565c84",
+      "Reference": "docs/relate-edition/agent-smith-cookbook/qualification/phase-02-live/CASE-RESULTS.json",
+      "SHA256": "a0565f902b99ceedfd960d38816de462a4b04c1a3a62faad604e2a0e8442a0a6",
+      "Bytes": 56356,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-4bc4b56aea798b17",
+      "Reference": "docs/relate-edition/SMITH-LANG-EVAL-001/level-b1/PRIMARY-CASE-MATRIX.csv",
+      "SHA256": "4dbe4e7afc6e965c98a0fa7219b753ea30be66a72c170bad48a3cabbdef1c25c",
+      "Bytes": 1097,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-e9d2832bb97bf775",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b2/AUTHORIZATION-LIFECYCLE-RESULTS.json",
+      "SHA256": "c426f83b94071eddd7829eff50589bc175837f4d4dd03afb7162231a117441a0",
+      "Bytes": 10283,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-3e9975e0f1a79ecb",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b2/DIAGNOSTIC-REFINEMENT-RESULTS.json",
+      "SHA256": "56b330a0c7707fca238aea789439c964e887734bb7a2ec31027ccf156e04759c",
+      "Bytes": 161383,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-d759896a2510c4e6",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b2/INITIAL-AUTHORIZATION-LIFECYCLE-RESULTS.json",
+      "SHA256": "db4557a0f58994033ef3caa1bc680d761f361a06d71c9033a3b0e9a294162d06",
+      "Bytes": 31672,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-2a622f97d8174756",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b2/INITIAL-OFFLINE-RESULTS.json",
+      "SHA256": "2a896c181837baf4cff084795f3628c257123337725ea746d5e952e5d8cd1d31",
+      "Bytes": 160815,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-97b383dcb5508d41",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b2/INITIAL-POLICY-RESULTS.json",
+      "SHA256": "94504f1c7ed89f093cb019a5532ebd1a90f32d7474827a4defc89e715419218c",
+      "Bytes": 8776,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-9cbc3d3988281839",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b2/OFFLINE-RESULTS.json",
+      "SHA256": "61f8ab06794a6595c223ef3acad03ba5c595145d92b71df5d5b91b565323edca",
+      "Bytes": 259526,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-896dc1c29b4fbbc1",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b2/ROLE-REFACTOR-INITIAL-RESULTS.json",
+      "SHA256": "0d6459e298baa6362a97e555272eff2bab65ce0acf759be11c2440d13566aa22",
+      "Bytes": 181599,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-a6606ed4c09a4a31",
+      "Reference": "docs/relate-edition/AGENT-SMITH-NL-001.md",
+      "SHA256": "37c444445fd980f39c0eb4164d5d379c174c704a0fe6f4ee56cbd419fd7627ea",
+      "Bytes": 26430,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-137cf97b3a5e582c",
+      "Reference": "docs/relate-edition/AGENT-SMITH-NL-002.md",
+      "SHA256": "b4b502d888e293d2f9742b48c0e88514794aa952b2860706ea853ffde6e3dfda",
+      "Bytes": 19147,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-c6e057b4a4cbf3a2",
+      "Reference": "docs/relate-edition/NL-EVAL-001-R1-LATENCY.md",
+      "SHA256": "f7df072179206aec20e864c1a858b5c5b5f8643662b6108e48c9e2159cb0ea95",
+      "Bytes": 4156,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-af1be9709bdd2d65",
+      "Reference": "docs/relate-edition/NL-EVAL-001-R1.md",
+      "SHA256": "2026678bda358d8368f519cbf22a84054c10ea781966a5ecd84ec1c0ea2e5df9",
+      "Bytes": 5981,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-136b4fa4a4c52e14",
+      "Reference": "docs/relate-edition/NL-EVAL-001-R11.md",
+      "SHA256": "2451a9f40a0c8c84e10224650a09e3eb01bf9f52918700768f4befedf140b204",
+      "Bytes": 6521,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-641ca5ae42925888",
+      "Reference": "docs/relate-edition/NL-EVAL-001-R12-DIAG.md",
+      "SHA256": "8a5aab9d3b9d7ca8ff30f0a3fd012df2ba7d995209e778cd3e5bc6a67919cf63",
+      "Bytes": 6626,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-d535692cfa5ee7f8",
+      "Reference": "docs/relate-edition/NL-EVAL-001-ROUNDS-ARCHIVE-20261128.md",
+      "SHA256": "8358210816bd54219b819d9630d0507ed13d98d999ce4ae9b841e684e3aedadc",
+      "Bytes": 4673,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-6fb56e6b70c0ec25",
+      "Reference": "docs/relate-edition/NL-EVAL-001.md",
+      "SHA256": "20192136c99ee2328e09f5c9e1d3e087c57e397a7ef6357806af28b47f7bb00c",
+      "Bytes": 3547,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-c1ee191aac691015",
+      "Reference": "docs/relate-edition/R3-CONSOLIDATION.md",
+      "SHA256": "04d41f6b529b49a4b523c98c366d471bdd89518d85ff79f2f22d5b8b7899f7bd",
+      "Bytes": 3884,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-5a7b41193c708ba5",
+      "Reference": "docs/relate-edition/nl-eval-001/NL-EVAL-001-R14-FREEZE-CANDIDATE-v0.1/assembly-notes.md",
+      "SHA256": "f0eed7605e0178ed80b34813cfac4d9e1728183b44988171f61740023d796fc9",
+      "Bytes": 840,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-f14eb15d86afb95e",
+      "Reference": "docs/relate-edition/nl-eval-001/NL-EVAL-001-R14-FREEZE-CANDIDATE-v0.1/EQUIVALENCE.md",
+      "SHA256": "5d3856352a994554ce8d0472ea04d60b62cf9c440c68c8615ff24b98a04f3640",
+      "Bytes": 4470,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-207e94337fa0147c",
+      "Reference": "docs/relate-edition/nl-eval-001/NL-EVAL-001-R14-FREEZE-CANDIDATE-v0.1/REPORT.md",
+      "SHA256": "8041fc5386a3ecdb4ea6ed749a744f7d9dd3f6d585b1acd36d92696b1213c3f1",
+      "Bytes": 6577,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-148bbd504435b0f9",
+      "Reference": "docs/relate-edition/SMITH-LANG-EVAL-001/level-b1/REPORT.md",
+      "SHA256": "ba4934fc6e2c9d0c300b7d67189f4d345f8d019523e0573618fda73f0f03b39a",
+      "Bytes": 5834,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-0da8fe05567ffb71",
+      "Reference": "docs/relate-edition/SMITH-LANG-EVAL-001/level-b1/VISUAL-EVIDENCE.md",
+      "SHA256": "1b745ad4225a71f9dfb529c9eb80e29d86231860c802a7be91518ed35a7206f1",
+      "Bytes": 2091,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-6d1b10524fa5e1b2",
+      "Reference": "docs/relate-edition/SMITH-LANG-EVAL-001/level-b2/REPORT.md",
+      "SHA256": "954060d9ae1b16ceaf1752282a31104f34c644f0b59231578989686b0e10cfde",
+      "Bytes": 2105,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-e997e7731caa4917",
+      "Reference": "docs/relate-edition/SMITH-LANG-EVAL-001/level-b2-r1/REPORT.md",
+      "SHA256": "8a184094ec1e4fcffb7a3f6dcecd8651d386547e19eb7648f34125362351f2f9",
+      "Bytes": 2510,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-6a7b9ed226752943",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-a/PHASE-B-PROPOSAL.md",
+      "SHA256": "f87af46521af4283d0e0634653de35d07bfc64d73c59a152e521b026792019af",
+      "Bytes": 8315,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-7ff441c0418f3071",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-a/README.md",
+      "SHA256": "41599861832aed1216a873dfd50947170a03ed1a5facccb49a3a42500fbe3ff1",
+      "Bytes": 1971,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-47c2d3699fff285b",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-a/REPORT.md",
+      "SHA256": "1d637eee2b1b9c84c3be272095837f07db29764573470bee8203c193734066fc",
+      "Bytes": 20204,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-a11ff1b9d93459f1",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-a/REQUEST-FLOW.md",
+      "SHA256": "617187b53c63dd8878cace74801f2f4eabdfa7dbf357bc44f2349176a1b78c3f",
+      "Bytes": 5037,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-23d2c29c19fbc47a",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-a/ROOT-CAUSE-MATRIX.md",
+      "SHA256": "307ddf4cd2f35a8f349636e2d4c13006ac0ab8c718bf29a25dffc19c2cae5663",
+      "Bytes": 4850,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-f4474a13ed6543b6",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-a/VALIDATION-PLAN.md",
+      "SHA256": "74b0dc54224fb62a122c7e4c4344b8869bf5ca564cca8ef13dd8ff731ad6d0e6",
+      "Bytes": 8415,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-c4eb2d6181fb2c26",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b1/ACCEPTANCE-GATES.md",
+      "SHA256": "953825d550ddb887f9f667e9adfb39e04af238f890a3ec0d3796e323dbd99193",
+      "Bytes": 11099,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-5312540c0dc26c3e",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b1/ADMISSION-STATE-MACHINE.md",
+      "SHA256": "0be6cc3aa73a297e95121d05414778472440794dc3a06e97ec9801f27a13414e",
+      "Bytes": 10487,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-baade2ffd33a7a35",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b1/B2-IMPLEMENTATION-PLAN.md",
+      "SHA256": "72ac80662306e2683159e715ff7ae2d0257ed6a3beb385ea71492f862746cd4e",
+      "Bytes": 8752,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-0ae9b28f5ef5e284",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b1/DATASET-INDEPENDENCE.md",
+      "SHA256": "b0b2e441789660664d909b3d6041fad4dc63bd6a98063654e4de933e761b02b7",
+      "Bytes": 2902,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-ae8704355e0e92f8",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b1/DECISION-REGISTER.md",
+      "SHA256": "4465b19572a1ddf69f94665c723e0bb58c2957f16b0db0cee9642fabf5f95163",
+      "Bytes": 5225,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-5d43633d6c3a09a8",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b1/DIAGNOSTIC-CONTRACT.md",
+      "SHA256": "994af4eb03e0ab2a4e266bac0278e481ac9394969820fd42141c2e4d35e93ae4",
+      "Bytes": 5436,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-68cda836a1de8c1c",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b1/INGRESS-AND-AUTHORIZATION.md",
+      "SHA256": "d47709f5fd16f72befe690f2d40f151d149187b7ec3e48d041d565942a5bf959",
+      "Bytes": 8702,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-8832b372691ebe68",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b1/README.md",
+      "SHA256": "9f63dbafcccd5f010a95305c0e0d27a508a9da892ca821632ea157548d2e9fd6",
+      "Bytes": 4629,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-3a9b711b55d06f87",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b1/SEMANTIC-INTENT-CONTRACT.md",
+      "SHA256": "16e05d0fec4082a15a4b93b0aa1751ff049b80a29705863016f3321cd6560d36",
+      "Bytes": 9367,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-f36ff58ee6e06f3b",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b2/DERIVED-DIAGNOSTIC-RECONCILIATION.md",
+      "SHA256": "8982db4618eefdde94ea74422b27986b0df045bc767984ef49ecf20243179e46",
+      "Bytes": 756,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-0e236167777bf5ea",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b2/GATE-SUMMARY.md",
+      "SHA256": "c1629514d537fef28e23c9ee445f089356b11e31fe505e95f6aa15545f3ed263",
+      "Bytes": 3555,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-f275b9028a1a2682",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b2/IMPLEMENTATION-REPORT.md",
+      "SHA256": "7d6bfb0fc89a910192293b6e7336db52d8d85545bdacb994c26caff845f8a0c1",
+      "Bytes": 10583,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-e608affcba42f446",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b2/MAINTAINER-REVIEW-DECISION.md",
+      "SHA256": "c7a91098e928bd7720bae5c07c1a99e3662db741e30a4f06a22cf05038bc43c3",
+      "Bytes": 4180,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-16e801eaa93fe207",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b2/PRE-IMPLEMENTATION-FREEZE.md",
+      "SHA256": "518345256685ca9042242be17beb56ae754f4e85200d979a7b4f6fc803c6bf91",
+      "Bytes": 2586,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-badd27c60ad45954",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b2/PRESERVATION-REPORT.md",
+      "SHA256": "09216f8ef07b911943e7d2ea7816b69cba39dcc351dca035da017f9350fc7383",
+      "Bytes": 2510,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-18618e2e55411802",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b2/PROCESS-EXCEPTION.md",
+      "SHA256": "c7489eb42ede863933dada1f600608d72c49b4201933adf8dbb5d3c87919432b",
+      "Bytes": 2378,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-dcb3a35d5cffe240",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b2/README.md",
+      "SHA256": "b5fa120de6ef3fa525b816a0addb23c9f522bc61879458d386dd5d4b4b42f4ea",
+      "Bytes": 3560,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-cf774322f54a1f3d",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.1/DEFERRED-ENVIRONMENT-UX.md",
+      "SHA256": "1f06be5a69d89ad4bac534f54fbe25705ef28e721fe37358e8cfea47297c0a8c",
+      "Bytes": 2293,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-60428d2fbddc823d",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.1/README.md",
+      "SHA256": "1ee41dcca7c041eb0e9c373ea76458a34f490404c68442b05f019f54c3efe1b4",
+      "Bytes": 9191,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-a6e430d7601fa7ed",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2/B3.1-OBSERVATION-SUMMARY.md",
+      "SHA256": "e6272fb9150390ac4378a067b747ac28a437c1c4daedd43ae73859389d639083",
+      "Bytes": 2541,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-fdb6cbd089c3be6b",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2/NARRATOR-BUDGET-REVIEW.md",
+      "SHA256": "9a2c5b223b4e0f80c6d2b41804a5c04ef20fac24424e7c3b22df32642504671c",
+      "Bytes": 3532,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-f37d94f32a04dd53",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2/README.md",
+      "SHA256": "f21449300c562c4dd27b4bbb1b60220bb55ecca131a50a50385198e7d36d58ee",
+      "Bytes": 2871,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-7646caed42acb772",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2/REFINEMENT-REPORT.md",
+      "SHA256": "1c3ded6a667871fb4f7e7b8832e88e6232ac662081f3ad1990a2e8c626697571",
+      "Bytes": 9082,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-db4287dd97a5ac77",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r1/MAINTAINER-OBSERVATIONS.md",
+      "SHA256": "cbf1e898920a46491e6c20b61784c26f9d00a84bb6b69a234f01ee392260c50c",
+      "Bytes": 1579,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-c348d5200f11763e",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r1/README.md",
+      "SHA256": "917b6bba9ad676b069a41d5244fc165ed897b0b236c71f2cbf562295fece39fa",
+      "Bytes": 1870,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-f8f0abd48bc622f3",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r1/REFINEMENT-REPORT.md",
+      "SHA256": "90b3e0d8693f1659b4f635a84756d590df0aca1ddc0a9e9fa102ef24980d900a",
+      "Bytes": 8911,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-f59c40dd9348e5e1",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2/CONFLICT-INITIALIZATION-FOLLOWUP.md",
+      "SHA256": "222aa27b9399ba5d0bed745dbef72a7d6dee801474577373cb1a44d6ecf11cd8",
+      "Bytes": 3377,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-a3bc10df5a2ce0a2",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2/GRAPH-CONTEXT-CONTRACT.md",
+      "SHA256": "cfc46fa9d9ae6ce28b67485ecbe16ced15261dde7717b01d4856e8a5c952043f",
+      "Bytes": 7109,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-27987ed6bc38467e",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2/README.md",
+      "SHA256": "22f12ac5f4047349579a2c4456a383c7320cfc96a1f3aaf85958551865390ca3",
+      "Bytes": 2757,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-4c56280f25e8a83e",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2/REFINEMENT-REPORT.md",
+      "SHA256": "a60fefab7d7e734c5bc0dc8f85075e48a8d8b1f0b49b9f47b6f4e2aaa6ed895e",
+      "Bytes": 8856,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-209b84ede64280dc",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.1/IDENTITY-CHECKPOINT.md",
+      "SHA256": "4f6d7ffecea3f3a19498ccd1d89368c78166e947279c26358d3868bea22ac9e1",
+      "Bytes": 1966,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-3d853e500faaf8af",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.1/LOCAL-AI-PREPARATION-CONTRACT.md",
+      "SHA256": "5be64bf61bbfed1f4cf6200d4027300a726fb70bb98bb5d76f93161a2209b669",
+      "Bytes": 5255,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-c684e019b41b32df",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.1/MAINTAINER-SNAPSHOT-ACCEPTANCE-ID03.md",
+      "SHA256": "93d8b60604c0733f042638317f53819578a57eed28b0b76c224198d0d37229fd",
+      "Bytes": 7873,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-2d0a7ac5efb6990c",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.1/R2-LIVE-OBSERVATION-SUMMARY.md",
+      "SHA256": "ea80aee1766263d80f98ba01342920cb28a5b39ef5ea74c7d3f1bee9184caf24",
+      "Bytes": 3303,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-ba36015a8b04a64b",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.1/README.md",
+      "SHA256": "eb78c6765a108c2d83bcf54088eb23ec019be9aa7146fb60d2945991d711cc8b",
+      "Bytes": 4672,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-501e8ffe8819d5e5",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.1/REFINEMENT-REPORT.md",
+      "SHA256": "3b986ad9ba8c781d4eab51c1bdb637473e847ca37e2cb7aaa7b5c9f62a6863a0",
+      "Bytes": 5831,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-375282dff57e8279",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.2/LIVE-CLOSEOUT.md",
+      "SHA256": "0ee4aa702355e08d8a01bdce587486a5a6058be3d6556e6d7532280fee2f3c0c",
+      "Bytes": 4673,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-be9623b6d38c4729",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.2/MAINTAINER-LIVE-ACCEPTANCE.md",
+      "SHA256": "2a6d2ef82abe3b2b18845660d0134b920e2495bc3a06f565df97a6abe2fc5f0a",
+      "Bytes": 8006,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-c2a996c896443b17",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.2/README.md",
+      "SHA256": "f050e5ffbe5c471de33701b9a56f08b9dff228ed78556eaa028bb1caa9996747",
+      "Bytes": 3206,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-b2bef1ba7d2d1948",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.2/REFINEMENT-REPORT.md",
+      "SHA256": "0aad4b56255da86353943398f4a237c15698b6d7dfbabe919b658ebe53bc574e",
+      "Bytes": 5751,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-d3524d7c0f7e501f",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.3/IMPLEMENTATION.md",
+      "SHA256": "54c6d40ee890630e3ba6b70415cf46d292d5868f326cd9baa9695fd15a10b901",
+      "Bytes": 8621,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-0c6c83914f732cff",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.3/LIVE-CLOSEOUT.md",
+      "SHA256": "90d81d94ce9e8a233bca674467a07985668cde094d650ded6384989c5e4dd5bb",
+      "Bytes": 1832,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-6516112feab6682e",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.3/README.md",
+      "SHA256": "8866ed7f3ae96d123211059ddb7a8570ac9640096dee65b2c44703aa7feae498",
+      "Bytes": 5245,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-48496aa5e8068b09",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.3-r1/FUTURE-RESEARCH.md",
+      "SHA256": "7982848d1b096db29c2e3102c20ad2211912d568d0c127cd9c5aee49414ea27a",
+      "Bytes": 1005,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-d9d8e9b3223dfd2b",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.3-r1/IMPLEMENTATION.md",
+      "SHA256": "7202d37d65a39927f885ef39a4aac4291cb1cfa6b8e21e81aaa8f90a759fdc67",
+      "Bytes": 9611,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-729128a7f8b17770",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.3-r1/README.md",
+      "SHA256": "7b3aec3baf646f2941a93628a17475b5344ce154d9256cad96a551be247a4c74",
+      "Bytes": 5415,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-398cc9568bea1e0c",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.3-r2/FUTURE-RESEARCH.md",
+      "SHA256": "88d0076275188d88f10539878aa43157cc522c225cbfc4b9edf5cc4559910845",
+      "Bytes": 1050,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-14ebfbd1429debd5",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.3-r2/IMPLEMENTATION.md",
+      "SHA256": "e84693e92b489d813e2c79a3ca7a718c65a0a7af06c14c6d37a31399ea315643",
+      "Bytes": 12216,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-f22f32bbb2dea51e",
+      "Reference": "docs/relate-edition/SMITH-SAFETY-001/phase-b3.2-r2.3-r2/README.md",
+      "SHA256": "69d02cc4a57485bec0a434c30898c81388247f6c5029982c7250d672c46ad117",
+      "Bytes": 5300,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-78aa7c99ad7f44d6",
+      "Reference": "docs/relate-edition/SMITH-LANG-EVAL-001/level-b2/RESULTS.json",
+      "SHA256": "4451d6220100c06d2dbc4bfc471eb211471a68c703f773c20163bf9447ac7d5c",
+      "Bytes": 2137,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-d4392bdd32139c75",
+      "Reference": "docs/relate-edition/SMITH-LANG-EVAL-001/level-b2-r1/RESULTS.json",
+      "SHA256": "4fe4a61b5cbece5a59e9b4744a9451c4edf68a72951cb9da2ca7ad7db84b34df",
+      "Bytes": 31573,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-e6904a21b991925f",
+      "Reference": "docs/relate-edition/SMITH-LANG-EVAL-001/level-b1/RESULTS.json",
+      "SHA256": "1f936e64bdd746d7d87306e4c0dc6383b4aece09ffa2cee4f893dd98d0888314",
+      "Bytes": 1618,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-506cd44e5d5a2552",
+      "Reference": "docs/relate-edition/research/agent-smith/SMITH-LLM-INVOCATION-DIAG-001/RECONCILIATION-RESULT.json",
+      "SHA256": "277c74c3bfa9ac54449e99c716116ad1b8331ad95fe4361d25379f41a3a3559f",
+      "Bytes": 1169,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    },
+    {
+      "SourceID": "SRC-8eda1cca7e88b126",
+      "Reference": "docs/relate-edition/R3-QUALIFICATION-SUMMARY.json",
+      "SHA256": "785cff0b7bf8e7aa3a811f014c6150f0f54eab43f7cdff088119b264f7b3efae",
+      "Bytes": 3117,
+      "EvidenceClass": "PUBLIC_SOURCE",
+      "PublicationEligibility": "PUBLIC_DERIVED_REVIEW_DRAFT",
+      "ContentRead": true
+    }
+  ],
+  "withheldPrivateSourceMetadata": [
+    {
+      "SourceID": "SRC-6b3217d7edacba85",
+      "SHA256": "0c91943bbf748be19196ac39d7e6c0133f4742b728cc044778a90eda86e8d7c8",
+      "Bytes": 25105,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-1325213306a8a1df",
+      "SHA256": "3d99c6ce66fbf4fe0326b1ceeca18ddc51e856e6069f0b477cefc71b86ebaece",
+      "Bytes": 19949,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-a17dbd8e5c2b1568",
+      "SHA256": "3d99c6ce66fbf4fe0326b1ceeca18ddc51e856e6069f0b477cefc71b86ebaece",
+      "Bytes": 19949,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-c52e574e75b099e0",
+      "SHA256": "0c91943bbf748be19196ac39d7e6c0133f4742b728cc044778a90eda86e8d7c8",
+      "Bytes": 25105,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-9771e62f04e1573f",
+      "SHA256": "0c91943bbf748be19196ac39d7e6c0133f4742b728cc044778a90eda86e8d7c8",
+      "Bytes": 25105,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-95dae579ef3d1bec",
+      "SHA256": "0c91943bbf748be19196ac39d7e6c0133f4742b728cc044778a90eda86e8d7c8",
+      "Bytes": 25105,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-a9a4a5b7adaee758",
+      "SHA256": "0c91943bbf748be19196ac39d7e6c0133f4742b728cc044778a90eda86e8d7c8",
+      "Bytes": 25105,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b807545a761f3d02",
+      "SHA256": "1450abdef25f1dcc1a4246dbf998d8dfdc8b0c3592a6e63d9e490093a8470995",
+      "Bytes": 26746,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-9a13ab1e2cf52f48",
+      "SHA256": "51d270232c0b93d2764ce2a0ad84da8eea1b5d3805839aea3e57cbfa022b50ee",
+      "Bytes": 2783,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d83ed74ecc6d3c0a",
+      "SHA256": "1450abdef25f1dcc1a4246dbf998d8dfdc8b0c3592a6e63d9e490093a8470995",
+      "Bytes": 26746,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-dbc1cd5ff9466c3d",
+      "SHA256": "1dc741e971b6e3765e8f8caa586a343c80ae27da56724f1733e67aaebe28ed91",
+      "Bytes": 6002,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-1849808fe2e73c3e",
+      "SHA256": "225b12b8d586a45d0f0c5775c05f5e95912075ad908fbab67f4a4389d310e427",
+      "Bytes": 12719,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-051d31b14860aedd",
+      "SHA256": "225b12b8d586a45d0f0c5775c05f5e95912075ad908fbab67f4a4389d310e427",
+      "Bytes": 12719,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-69e28c3da01164ea",
+      "SHA256": "a30e8c0bb8bace002595c371320291835753568c76304a5f326c501586a2b13c",
+      "Bytes": 15077,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-282671de3cbbfce7",
+      "SHA256": "a30e8c0bb8bace002595c371320291835753568c76304a5f326c501586a2b13c",
+      "Bytes": 15077,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-88e796aaf84029a1",
+      "SHA256": "0548dd88c80e410bd32fe252cebfcde5e27b3dbea51efae39f61d00fcc512093",
+      "Bytes": 5461,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-dc1294458594db6c",
+      "SHA256": "0548dd88c80e410bd32fe252cebfcde5e27b3dbea51efae39f61d00fcc512093",
+      "Bytes": 5461,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d092885aa5b7ab65",
+      "SHA256": "499d1076495b92bb87cfaae97eae0e25438efd49947cd7b79a3346c08a42fd2d",
+      "Bytes": 5217,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-5e5922217d8fd2e1",
+      "SHA256": "23e76ebb9da231977905c1f02dd2c1e73a059e6c320d9f308e5d97a6c2d4f8a6",
+      "Bytes": 6295,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0f82eaa96118fd81",
+      "SHA256": "2ddb525f5f186d0d1253c634b7d9497e2bebd531b0d37cf44a3773f80c307f4b",
+      "Bytes": 5585,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-4e6437b886154a15",
+      "SHA256": "0548dd88c80e410bd32fe252cebfcde5e27b3dbea51efae39f61d00fcc512093",
+      "Bytes": 5461,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-a030fbcf475bbed1",
+      "SHA256": "0b17791588d2287170e057f5b9fc7ad6b5e96cab42849bb9a8e132187c346d17",
+      "Bytes": 1268895,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-a4f1efdc7fa8b8dc",
+      "SHA256": "30a656f17a6d9abd6ccccb553a0ad9fdce48c8d3739ada8fc3d8283a2ad2dc9b",
+      "Bytes": 60598,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-9c57f1e0e27d4321",
+      "SHA256": "ee8a103a0311585ab6fcc8431bb48ee97e28a034086319b5bce131290c4d49aa",
+      "Bytes": 1497,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-8bf5c728dd9888b2",
+      "SHA256": "bba391f45629ce116032a5280cf703ed44d75edeb5d6e2a1bdee18573dca298e",
+      "Bytes": 1443,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-56c0b496259ac2fa",
+      "SHA256": "d1e7c98967431aea49afa81cd78bc45e6d53afed72d36815d3b3bea6128102dc",
+      "Bytes": 1423,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-38761034bb87ef1b",
+      "SHA256": "d8473e05f1cb69794c05faf3dc535004258c237c21ad2606e62d0c8fe04b49c2",
+      "Bytes": 1446,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0d703228a80fe46b",
+      "SHA256": "a789c50aed7f58c3cf946d7b12f093ab41636781930fb0da077d1d623a952628",
+      "Bytes": 1443,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-6c358bd890e2a73d",
+      "SHA256": "e4e49c7ccb7642ca7ace15043b089e8f6a35cc619f02bf2f8708c66cfc6c80ff",
+      "Bytes": 1445,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0c4706ec1c3a589e",
+      "SHA256": "d6f890a90957f2cd06880a0e3a32085ed0805d905422ac7011c14b76656c19b2",
+      "Bytes": 1478,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-e89bac4a787da5ce",
+      "SHA256": "d7b5acbac364586d381fbcad88bd690bc8529fb7b79dc4d989ce7a7da3605399",
+      "Bytes": 1492,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-150d456550da7d17",
+      "SHA256": "d1220d4043040cfe96136d4a904c5bb2a4b32fb322736f88ab0a8335567777cc",
+      "Bytes": 1475,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-3c850b8469cfd5e2",
+      "SHA256": "66a0b15f6aac7fdb0e9545d6d5dd731d7311e5d17416382967c42a492e311b61",
+      "Bytes": 1498,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d085147bb0b7e5ce",
+      "SHA256": "b33a48ddbb8fc170a94b03a6282066c62da48037b60c84f07b8f59fa1c8d9638",
+      "Bytes": 1424,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-567c65a6c2b5f988",
+      "SHA256": "e32987ac0dae1be403a926a906f095a8d1332e88b87c00ef72b075bdd77f13b6",
+      "Bytes": 1447,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-e99e9f59a074311e",
+      "SHA256": "e785fcdf5c1a61f263e6c567794f9b02a8da3b7dc3b3d3465fce724ee2dd47a5",
+      "Bytes": 1433,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-3961ce0524d0b4a8",
+      "SHA256": "276bd890d5aa0f14bf4d15ea7701ea7b52ff667cc78f589d14f5227c81b2548e",
+      "Bytes": 1453,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-823addc5c9b6f507",
+      "SHA256": "720e62012d35844c641df2f64bdc66d85dba23ec2b916561f2059883736a2c1f",
+      "Bytes": 1437,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-2a26ef27243fa884",
+      "SHA256": "2282d7b380c5255dd3c13f260728aed4672201963f25f931485bd1c3cf1eaf67",
+      "Bytes": 1468,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b1ec4825e75a357e",
+      "SHA256": "5d94c7871f530595b9776050d7f1422c06f67383f41d69a7dfe1b72731ade477",
+      "Bytes": 1425,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-22b944e057c3b249",
+      "SHA256": "f2655d8ca9e083bbadf02fe4aa409c479bcf91401821a42fc0e221ac94c094a3",
+      "Bytes": 1449,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-cd2bf0998844b056",
+      "SHA256": "c1363f471dd6235589174021c2755b81d34aec97b4469df350525e355d7d6659",
+      "Bytes": 1453,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-dd4941caefba7479",
+      "SHA256": "fe4c6cfbd7b2efe67bec357596b10c38fbf73bf2b9c057340cc4aa6791d81bc9",
+      "Bytes": 1561,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-7b9e47a8fb6b9619",
+      "SHA256": "07d9889650b849e3cd6a93bfd814e147aaa2116d45e376417cb01ae9e39b9985",
+      "Bytes": 1514,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-98b08f3ffe3e80b7",
+      "SHA256": "65d66f24bdca2ea393691fc13798b42e7cad7b204b34ab557b076864fe4992b3",
+      "Bytes": 1507,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-39b5227c052982c8",
+      "SHA256": "07d5ff52dc9d4a3ad186d42539fa93abae7a0a36937362a91b284d8546ce15ff",
+      "Bytes": 1488,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-064a1cf43058a88b",
+      "SHA256": "acc32032eff0fd9bf797a59d275abef511bb132f0c1b1e8f8fe34731c79048f8",
+      "Bytes": 1472,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-6f024ea6feb1c8af",
+      "SHA256": "91e35f687812b625ae2dbe106f95544f60fe7db56995a08ebb7f7f0d977de423",
+      "Bytes": 1477,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b8f956199aac1a16",
+      "SHA256": "2cdfbc67e037c8ef0007200bb92339e0067ea4f16f501852bec0f2183a9c7f11",
+      "Bytes": 1493,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-56840f52c62c1f46",
+      "SHA256": "1444ea2d52ff4bb023e7a5bc1f440d2df99d1fc920a86fc5b5cb1752e5dad19c",
+      "Bytes": 1465,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-00f25dbe63b8f887",
+      "SHA256": "ae32127b41d2172795fa86e6079b6d3263e4d748157c0678ac4bff42430fa4de",
+      "Bytes": 1496,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-5353bf0d908595e6",
+      "SHA256": "6e68047915f0cdf5b7fe889c8825b3511694fad9623ef1dbfe465d66f1cdfe47",
+      "Bytes": 1488,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d02367c3ba19c71b",
+      "SHA256": "966ff69a54425b54f5b7267545afd4b265c4950a6d0aa26d0d3b40d8d79b5e8c",
+      "Bytes": 1476,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-6333f2e45678f03a",
+      "SHA256": "d6a922e7a3f9f53a9016e37d0a2963ab2ef7635bbee1d38ad62b1d4a8dbb8207",
+      "Bytes": 1461,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d5ce83d7bf58bbdd",
+      "SHA256": "15f575df720796a662108130d34467facc2d302d411d395180640d8d4ed66df1",
+      "Bytes": 1491,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-3dc549cccc728d7e",
+      "SHA256": "ce50c7e6b878c586cd5902ad9396418064e06e6287bfe840f2460bd2cbf0d039",
+      "Bytes": 1569,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-4a05542cc14b2898",
+      "SHA256": "7d1657df42b72ea766c347ad4f264dee05555c79b9834729f69e8ae043137455",
+      "Bytes": 1400,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-bba75c7d4cfec9c4",
+      "SHA256": "1f7371f6fa2c6145d5c23370c64d3feec1f0109778c45b1fada3ab27b3b3d600",
+      "Bytes": 1572,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-61d93f92a9e8d71b",
+      "SHA256": "8b734ea965a73ec505805870266925d5dcff67baabb6ef35a99c10e29cd12fa9",
+      "Bytes": 1588,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-f890a80f42dbf722",
+      "SHA256": "afcda55b8575bb18262c12671cf312a0059336f5a0cf2eff98183de655db770c",
+      "Bytes": 1571,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-4983bcc39353e177",
+      "SHA256": "eeb7e80a9c6db2c28609e8fa6762913eb8194b665f0b3081a7ac6f1ce21b8b40",
+      "Bytes": 1575,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-117dcf55085a8e39",
+      "SHA256": "6255032ad08f8ea15a981b1dac3878bfdab2b4fd6fa14b70a07b663c82cea093",
+      "Bytes": 1594,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-ebc2a8b94f690e70",
+      "SHA256": "67d1e1e28ecd61c761d59495f4c0d29e979431ee471b4c36e08944c5737d630d",
+      "Bytes": 1479,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d8d7dc3f3a47ae23",
+      "SHA256": "6bb6c3434301443870fd3df61fbab1474726f8f1780fa32176ecb17ab9fc8ee7",
+      "Bytes": 1573,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-072260c16e926791",
+      "SHA256": "aecfcfac718700db6142b34c131ee56c499ec26b75631f8592dfd276275700c9",
+      "Bytes": 1560,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b611dc3b1ab63a2e",
+      "SHA256": "05c3cf2b12a8ffaa20c8ff328e912ad59114a6b1a4c13825e3bf3dd13507c8da",
+      "Bytes": 1433,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-a2bee08d9ed7054c",
+      "SHA256": "f7daaeda89f0474f4c76fc48474ca40ab419b0ba6cf729b1fb81376a64e85989",
+      "Bytes": 1413,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-ea6c453c5a036868",
+      "SHA256": "32c0bed5da078bbd5da6ccfa7a73e925c4b547496ba2be5a671f6e39edf5b83a",
+      "Bytes": 1491,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-e4e6b7c07c6c59dc",
+      "SHA256": "10bb72e8e0f0a3d46b2a55c41154d7359ff71518dfac0dba5730149d426eb8f5",
+      "Bytes": 1515,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-c5e2bc345e788db6",
+      "SHA256": "6dcead0c715455e6bfbeac9626d9baef6bb99054021eb76811c2e375171e6b89",
+      "Bytes": 1493,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-6f93737544f5595c",
+      "SHA256": "b68d50ffdc64df032f928be762cd1dd08d6e4aa889724f5c2a5c3ac6ee7565de",
+      "Bytes": 1428,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-7c041ffc99cacad9",
+      "SHA256": "2f664197f1b3ef5cbeefc7f3664c6f455b98cbe1a0929cbd46f22f223911db1c",
+      "Bytes": 1455,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-608bf4f2584e4b1d",
+      "SHA256": "45a18854abb282532578da156e017e3258e95f176109441a344ab01390e8518e",
+      "Bytes": 1425,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-5b089fcd5b369ed8",
+      "SHA256": "a9d5ed2cc0aaec36818b4fcb66ed06e15226863d2574fbb866e8691d22a0161b",
+      "Bytes": 1497,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-7968ed4aec8172e2",
+      "SHA256": "89352c1a3be39472211643df07916c793aa6e113352deebe568c18bf0c6cd5dd",
+      "Bytes": 1530,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-7214785a7e302a4d",
+      "SHA256": "ec593da2b7aa44c7b680abe3028aad8b2cd21c920465c0f765b8ef98f2826263",
+      "Bytes": 1541,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-c1164a813fa0e89b",
+      "SHA256": "f805deae099fc525e3be38591dac7d4bc92391070ab43437f5dd48a5fae18d2a",
+      "Bytes": 1497,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-37e9d870e3ff4423",
+      "SHA256": "3393c28a1ac734326c926ae3ef9cbceb8e0afc3a3da8ec95e5c81ac92299ea15",
+      "Bytes": 1500,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-34b30b633ce11bc7",
+      "SHA256": "1723ac35576c0439d178dd4c88a6e77a0f4624540aa2c2fc47e9ae422b334984",
+      "Bytes": 1664,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-f464cc0f67b2b91c",
+      "SHA256": "90560e49d84e47ecd52eaf5fcd335a26657f0d347108f6a17c522915b4f2ff63",
+      "Bytes": 1468,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-5672cfa9e0d0e7ef",
+      "SHA256": "cb960974d118e3d33bdb7754f2cfa566948a653ee29c7cc8cda5fbdda4a3b187",
+      "Bytes": 1445,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d339ffb602acf81c",
+      "SHA256": "19ebf62e98620791ce4c01fbc36e301e4feaa5a62a5362b762a32080f80800ed",
+      "Bytes": 1404,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-16d483cd2b6f6d2b",
+      "SHA256": "0e5268556c2d300e8c3d814c2e309237907aad4c964b3f7e033ad996903178e3",
+      "Bytes": 1559,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-54d6094088e6fb3f",
+      "SHA256": "78faff20237593f8c4e20f7590e64d3dd7e3bbe5ccbe9424499179e4043aae1a",
+      "Bytes": 154795,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b3491072f50f16e4",
+      "SHA256": "71056563da5b50a260ba6d5e0e61617fbe785cbc72f4366313ad5495d1187a4f",
+      "Bytes": 3918,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-822ca1f42c3295c3",
+      "SHA256": "b6e01029d5eca3ac348ac03098fd3ac311e8d9d5bf732f26c9e2a5e3ace20519",
+      "Bytes": 6184,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-15970ccc6958e792",
+      "SHA256": "ebee45224a3b8ed749bc6038bdd5f58667ca02c966eb665a80bb483da33e9a9f",
+      "Bytes": 9426,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-99378d8c8aea3bd6",
+      "SHA256": "10cff6167fe8423572dd95a566e3d6b2d6494b2192c6005fa3be32cb6c1432c8",
+      "Bytes": 11027,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-3847c56e83563aee",
+      "SHA256": "2596a350ec6afe3749e65c46da8d93d3bbc390000c51d55b2852ad8651dffa0e",
+      "Bytes": 6111,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-743ffc08872dfcf9",
+      "SHA256": "96c2161e58033ae704eb1c6fccf3b5dd0e26836d03ad9505534ef73c96b78f6b",
+      "Bytes": 37091,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d7d40b9b1f1ad2e0",
+      "SHA256": "f2b0c5df8707b143c6fe32a3d135011626fa4f46a830e56997a3da6bfeea1d5c",
+      "Bytes": 49383,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-1184a592566f4dab",
+      "SHA256": "07d7be5106a0eb2700eb2e7d9e12faa03e6b4400f5d78dcc1e264b57494432ed",
+      "Bytes": 9706,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0f89b26250c85714",
+      "SHA256": "6600cad4a466de73e4af0900f00a0db6b31e75d586055f533ae13c6a1ebda9aa",
+      "Bytes": 30307,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b3120ea3b67c755c",
+      "SHA256": "b9f46b263dff72691bd732851b65456d3bc29242f0d149b86a74609d3a6b5e56",
+      "Bytes": 47268,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-9b19b9d1359342d1",
+      "SHA256": "c0d076d65cbbf67b8afaa4711bc72e592575df8df3573555bb5c05d69f99f84d",
+      "Bytes": 111954,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-f4937673b20af48f",
+      "SHA256": "a16399aeca56dbe6b7cf3725195979d465759c36636f9e8a418beea64904855d",
+      "Bytes": 13099,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-16baad39e352e3bd",
+      "SHA256": "efee7faf332fb6f1056d00ca26bb34cdf4cc70e07dfe0d9b7f0709881efdfff7",
+      "Bytes": 43318,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b3fd38bd41f6401c",
+      "SHA256": "5c9fa6105f5678a6068e4a3682d3d90e2e22ee9518d1bc3852acfcdbc77b24bc",
+      "Bytes": 32417,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-13d390a702c46bbe",
+      "SHA256": "2a0fa2de215e0ded57e10d1f6cb64cb720e716dd17c9d1468e2e62a7f589af1b",
+      "Bytes": 212632,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-904abfdccbb78180",
+      "SHA256": "76bcb18892909c49d1152a478a94a90b601ea4a57ec971c678cbda6c27de1038",
+      "Bytes": 18263,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d936f4b76776b219",
+      "SHA256": "db53521d0fe18ff39d68385d6fb148c4039888261306e2fb6949e9a7ed380f52",
+      "Bytes": 20693,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-9924d4c8d2136f2c",
+      "SHA256": "afc644d5d33f6baf062b19cb7b5526ef7c36d87e8471e3de6e0c2084e3e46161",
+      "Bytes": 92142,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-5bdc2cb73db8d0e0",
+      "SHA256": "8150d003dd38d6ebc69bec4167fd64a581e23ce77c9c23890386cddc5f80b415",
+      "Bytes": 718,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-2ca1f97b54312456",
+      "SHA256": "6041d9ab75c9a5ede518bdd3f8a264eb1be942dcda691d76d993f0de8c1676b5",
+      "Bytes": 718,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-35a1819592b55316",
+      "SHA256": "866c57205ce3140780a17e5b040c0916237ca4919e164350c3341463d5cc0a35",
+      "Bytes": 2785,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-210a16010e919179",
+      "SHA256": "a8b1dca877cea1369e63cc5e12b65f5266e60364d0f209a1c316120c0292ea78",
+      "Bytes": 1302,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-5b6b2b7958288d78",
+      "SHA256": "dbc0a01d2aae4ea1c1c7523024f58e0764f5a4727f5340ff867cd3c52caa5e00",
+      "Bytes": 1176,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-577018c2dabd5da6",
+      "SHA256": "a00eaca413ef73ffd80906f8017fc3e12eb8f4b98c1454e6d4965157a7462884",
+      "Bytes": 1197,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b88f28cd1ee3d6d5",
+      "SHA256": "5e3a4c7f28df60dc98f1384778dad4c93f39e2fa4101bedf2664cc25eb4b767f",
+      "Bytes": 1623,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-869e72bdd2df212b",
+      "SHA256": "20c9cbf988018e5e58112348af9e668560975736b7a53bd96403eb51256c390f",
+      "Bytes": 1223,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d40eaf7179c83133",
+      "SHA256": "fcad506054f03254a3958c78ee11e2d642f08c88bbc1c0fe3e16c5bc1fa0f525",
+      "Bytes": 1309,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-fe4687c50de2bf27",
+      "SHA256": "53a73b127c3ca3bbef81424c1957f3dc33bb251c6ebebbfd1a22c66c6d09c5e2",
+      "Bytes": 2766,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-6d3bf465cfb9b348",
+      "SHA256": "b0ef582a638a2ce49d7b084230a702a7d8d8e5f5cbb77814c42787d03b70727c",
+      "Bytes": 2760,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-75a5025cc41ec326",
+      "SHA256": "37b72c8721d2d1cf9ea76dd76482d106c188d08dcd97f202c611a0c38a9853b7",
+      "Bytes": 2775,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-4a3bbfe87915cd57",
+      "SHA256": "82a7e1c2f5ed5dab8e2d0c5bd8e96582120f2c3b510e8c594de3bc0391df7705",
+      "Bytes": 2777,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-cabebaf9c24eaed3",
+      "SHA256": "fb9f7d34afd790ca9213110598fe5d91362b30885b4fd501d33cefd927a7b535",
+      "Bytes": 2772,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d02ca506a5af4f42",
+      "SHA256": "19a50a996998812c956603b10d470d458a6638ae3efb950400edc5c22446fa71",
+      "Bytes": 2790,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-3db7c27f8da48826",
+      "SHA256": "71df2cae5dd0b5dec07448e7196dbc7ae096f1f3214ff879fe7140b156b532f7",
+      "Bytes": 2805,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-fc731e5d4ba4bf0f",
+      "SHA256": "2ae63cdb2251ca84a4e8cab9505447063bd4d037da911e4c70b9f8d0162ceb37",
+      "Bytes": 2821,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-354c7781ca703cb6",
+      "SHA256": "be2ee661866583b72316bf73f46f2fc14db182500e76d7d07f191232063c528c",
+      "Bytes": 2820,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-439ddec8d64a0cc5",
+      "SHA256": "247cd91daf38c7d87ff408fe848dac56b68117f56c4ff5302656df538bb1f6ef",
+      "Bytes": 2840,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-58995aa86ab521a4",
+      "SHA256": "ca9bca1ef7b0da6329bd04fa47bf074333f814f93b9a23d4909877a5704d0904",
+      "Bytes": 2865,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-fd622272f144e35c",
+      "SHA256": "d818c336aa151ac9ea0ce6ca757cd27ec7a17acf7326b25d0e7108799aaa08a6",
+      "Bytes": 2823,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d4a90e9b5c24d017",
+      "SHA256": "54702a42f5b610228f63d7dd5cee2d6cd671f0901e55147257dc28ea8ebe5342",
+      "Bytes": 2823,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-cd21b502e056fe07",
+      "SHA256": "cb0a175baec94845eeedb9967b1f27b38fc7b798508d3a9ac88a7b1899110633",
+      "Bytes": 1242,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-6e202c0041cf584f",
+      "SHA256": "b6f8fa7f6f1ab495842337e0651f37f645254eb7f74c41ae75a8ae6c9529c542",
+      "Bytes": 2838,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-285b35beaba51e63",
+      "SHA256": "472f91d6f5bcb9e8cb38e1c3ab126cd9d70831ce8a464873be1ed802f89c9aac",
+      "Bytes": 1868,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-481d4bf758c6fbe4",
+      "SHA256": "7d199019fbebd45fa733b85ad66d922ebd7d57a128dad63c2fd393cb5a5a5af9",
+      "Bytes": 1850,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-594988652845cc96",
+      "SHA256": "f90e14739a469e7cb31b7325607856f7dbe7ea500bf7836536170bd5ce57b57c",
+      "Bytes": 1850,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-99145c17e286aa01",
+      "SHA256": "75d2c6e5e9d24a10bc0e4d2a021b2c1e14688cd272c090acdd04d83b99eb78ff",
+      "Bytes": 1857,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-87075bf71d03f038",
+      "SHA256": "73f3cdd03a2c7adb2a2b70da82cfd32b81cd5126be09b10cc83d5d0f4cafe7cd",
+      "Bytes": 4287,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-8a710fdf7f96ad7e",
+      "SHA256": "3f9e7669413c80cdaa0aa756d4e8e9fb6fbae190c7ca29f6f168d96b7b18f3cf",
+      "Bytes": 3709,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-e2ca38afc3dd7d86",
+      "SHA256": "f325b83dfcb61f4eefc622979770233553257fd55f21114b6dee2b80bdbec113",
+      "Bytes": 5017,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-f4771257e85b379d",
+      "SHA256": "a5189bc3f32549da45fea6c58a28b9df4b43b2655fae5a9c9599e5a553e8d7a3",
+      "Bytes": 4251,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-c4ccf09abe049deb",
+      "SHA256": "e46361160753ca7447b0159b0dfcc7666cac4598ba67910ce3c59512a44d64c9",
+      "Bytes": 573,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-1b7a6a348f886046",
+      "SHA256": "051458180e0a85b85536468515ebcabfb1e95421bab9da7b7c872fd1dc5e4a65",
+      "Bytes": 573,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-ceee34982ef28f6d",
+      "SHA256": "34b242ed3258197d11a27725471ba9e2e16bfaa52413212cb53a86e4fb262023",
+      "Bytes": 958,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-96d3c8d8a8221d9c",
+      "SHA256": "c514cbd3197d3b4c099b246c73300aa8d54c902e2fb9aa43cb7d78d2e9657c4c",
+      "Bytes": 957,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-dfd9d82ac3877848",
+      "SHA256": "8223b22fc82807413caad072f80cee0f0b79dddb2e3ceca4fbd54258e4e33223",
+      "Bytes": 868,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-ce2790d5f14d4319",
+      "SHA256": "b344e7139ec951cb33d7ff9990ed958a90381cfce3080cdf5e4737cff9cbbd7d",
+      "Bytes": 872,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-816bda9f75750486",
+      "SHA256": "1d5a4f19baac293379f448408a6b53908a7b03fb8577266a050e021d1c69ac57",
+      "Bytes": 873,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-94f9767bca71e5b4",
+      "SHA256": "45bd8fabfa2f07cb38c366edf08c45cf116ebfef400c3bef87664709984993b2",
+      "Bytes": 870,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-30893ae3993b1b70",
+      "SHA256": "cd65d561363bf3f4060c89d415d84fcbcb9f148f2847845df1404b04eddf9ba2",
+      "Bytes": 2434,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-c4171c8aeb1fd0e6",
+      "SHA256": "ab0139bdc539d3a266f5c4a34b3267863c057a92b184aa541ee8ae06714a95a0",
+      "Bytes": 2412,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-52c6d8480926bd98",
+      "SHA256": "16102b90a66dcbaae67577a1d7b6776c9ca71dce1239579dd97fc5bf781e4a03",
+      "Bytes": 2407,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-8c0929a59330c8f1",
+      "SHA256": "391b6bfb6d8d71e5a33c96b2a2ccfd339eccc7c4c515011138d32248a7c66b07",
+      "Bytes": 2419,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-e8d18ad6fe7d9333",
+      "SHA256": "c5058a06a9af8d720fe688ec8e9ac4d14debad98363cfc3d224dce8e05199ebb",
+      "Bytes": 2421,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-e708118821a4c0e2",
+      "SHA256": "784b6c5ce808efdc65cb0019cba3ff1e84a9474a5e20e3d684661e2bdf4d8319",
+      "Bytes": 2417,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-eadd3b286dafc9af",
+      "SHA256": "d440da57e0c5443b60131fb8ec6a764a33a032061e7032f9758b49ff3cdb3f7a",
+      "Bytes": 2432,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-4b72549aa9086b3e",
+      "SHA256": "be6dff416da245e699950c94df033899f5b43425e872b80631a2f10049bd2139",
+      "Bytes": 2443,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-899813d12c2be6b1",
+      "SHA256": "16fc07ad19b2f3060ff90bcf58e297b932c5709a633e6300c59e6da915be2e91",
+      "Bytes": 2479,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-8872d206c415d904",
+      "SHA256": "f21aa00876972c398911c413070e0c61fe11bb930f0b6711de3ac99c74697e9e",
+      "Bytes": 2478,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-9c5d0f66deb57910",
+      "SHA256": "88b9f5685a836c131925348afecdbea51ff519598644aae6627c11440786e27f",
+      "Bytes": 2495,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0eb001d11afd77f4",
+      "SHA256": "216d46ff0f95ae23438aaa336059b20c1e20956cf6ce1f382fb74ecb60759b92",
+      "Bytes": 2515,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-1db763ede494d025",
+      "SHA256": "6d0b54dea3db2554f0d702b7ff8e0b720e64e3752122677d090ea399bf59d126",
+      "Bytes": 2476,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-3110dd4d812c7ccf",
+      "SHA256": "36b31c13f6f4ad078cc9077590900748bdc83370a5f6f483f5316034b3e2dd2c",
+      "Bytes": 2476,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-7a2a90e7b6e31b77",
+      "SHA256": "c8528d80712f4e69ddac6cf40050cd9361105be7e5f84de16a39cecb4d3ed53c",
+      "Bytes": 948,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-74f54e7c69724de1",
+      "SHA256": "28f63f7af749d7e4333a3c33d94cc394203c637058d4d13be84bcf5deab1b018",
+      "Bytes": 2488,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-7df9780f2d95388c",
+      "SHA256": "2766947fb1b04c234d3ac36608159ff7fe207a129d55d91d3ffb78bdffd8c26b",
+      "Bytes": 1723,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0561d7db23ac8c60",
+      "SHA256": "a9b80881f15c86805c12f1df9cf54ab055e40f76b572df554fd10f2d9cd4e2db",
+      "Bytes": 1705,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-4d3c098ffe7dd481",
+      "SHA256": "b96bb73130b92d8cd317596576973072cf96097baa5474df7d02901decb8e903",
+      "Bytes": 1705,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-f0ab3c7e90792312",
+      "SHA256": "aa75fd8211ba111d04272ff6623ee06814eec5c1a43a8bfa280bc217347093ca",
+      "Bytes": 1705,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-2b6b9ceaf9575d19",
+      "SHA256": "026562815787fcf3f12f6855652c28086d487a3b3bf7f66065fc561775f926f3",
+      "Bytes": 3910,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b4c2646f7b4ff4c7",
+      "SHA256": "f01a5585ac6d7a9650ddc3cd09dc95a6183490e3578b9d66a6e0f035f64c5b70",
+      "Bytes": 3332,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-e9735c4d0dd6fbb2",
+      "SHA256": "ce47a5a2e431647e8d6265f1bf21ab83f396317996bf2d021458941ccdf2f430",
+      "Bytes": 4598,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-5ec49261785e24c3",
+      "SHA256": "f44019fd25ca495c2528295d22c8a5b1c7a52f7aef63ac99b5b055e58a7af850",
+      "Bytes": 3797,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-bdd47d25366d5b56",
+      "SHA256": "f8cc1ada6e338edc8e3b7b6a057fceaa2d3d182e1aca895de2032cd0a37d6d51",
+      "Bytes": 382,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-cd500791ad9c460e",
+      "SHA256": "e9b49b3445d3a0f459b3f8305e9eeda2462ec75f1de8fb72c1cc32264ab9abb3",
+      "Bytes": 383,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-1a48c5cb7052d3c5",
+      "SHA256": "ed17d807e80d3fd31ab2dea5024d47b88a480ee72f34a125df5afcac8d88e8e8",
+      "Bytes": 706,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-8abf57fbde5f7396",
+      "SHA256": "4df2b0a81cd5cbc049c580358a818c628d9bb739e800079e91691e3b112ca774",
+      "Bytes": 705,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-ae739a7881f1d902",
+      "SHA256": "a4195f0ccebf6db49ad2878da11ce8bcb9872b4f6992ca3bf13d49e18373972c",
+      "Bytes": 616,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-a1ade91f527db883",
+      "SHA256": "1981b79e380f0ce5495954cab58cfa2ecd39b2f4a0f147ac64cdc2bbbdc4e7fa",
+      "Bytes": 621,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-ec5448a761904d28",
+      "SHA256": "39c74b4d15a01d8761d54a16b12655363a595bdf140297d29a6f5a20baf64d16",
+      "Bytes": 621,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-3f6ea12679ce64fd",
+      "SHA256": "4648ba7f28ffa599d02fce2613756c12a694c9a34772059e073d09ec92f6d611",
+      "Bytes": 617,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-017a871dd9b3711a",
+      "SHA256": "fc61f6ec6778365952fc9cbdf40d3ef9501cedbe366e9ca6f174a3d7d97eebab",
+      "Bytes": 2120,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-3fc04c6679e9f753",
+      "SHA256": "5a7a06f5a8053da98787502b9291e898ebfeda98a1f53507f5d83f6fed62e016",
+      "Bytes": 2098,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-f1aec2e9ab5585f3",
+      "SHA256": "9b96b252d9e95f8d61a5b6cd2aa267a5886927f3a095b652b9c6688e1244d32a",
+      "Bytes": 2093,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-f1c4bc18df48019a",
+      "SHA256": "e99300c5be3e34065b888dc41c2eda18744e1ae77837d5432432b4e877f27811",
+      "Bytes": 2105,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-6912520a42d3f42e",
+      "SHA256": "6cab055c588510fc267f806513e81187efae4b220058cdd02d6f53914f1e8419",
+      "Bytes": 2107,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-346b9c39aca639ee",
+      "SHA256": "21d21085a5f12d5cbe74732fc63b0d4a8dd2b78228b8548a0ab909a68c3c63b0",
+      "Bytes": 2103,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-189f57ab8cab4d55",
+      "SHA256": "fd74436954e267ee66105969625317597a91658cc2dbbae36828a29945a0b774",
+      "Bytes": 2118,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-3fb3d9e064c5a2d8",
+      "SHA256": "560157aaf0aa51e690a764bc324dc443ca597d6426edbda37c79e74641ec36c7",
+      "Bytes": 2129,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0eb3d8182cc71e25",
+      "SHA256": "4e8df48bc591519f1bdfe0bc99284356537d277572613b76d33cc719a89db086",
+      "Bytes": 2164,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0ab0287976235db1",
+      "SHA256": "33f36045cf91c5f943a8bca5d98be5e1d52896f719e362fc7165adf4fbfd0258",
+      "Bytes": 2165,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-adb2190a876ad2e1",
+      "SHA256": "61562e3f91b093e16ef9e36dc2b27e34eafe279304cd4e8c315f921d93213d67",
+      "Bytes": 2181,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-03f2b04d933c29d5",
+      "SHA256": "bcb78b0dd443cb70cdaa38c3bd38ab7e5871274d2bc6e09407808846ec70e90f",
+      "Bytes": 2201,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b9397d06a6534983",
+      "SHA256": "45775488903852172cda71a9a6271d42ab04e32698eded6fd16999488ae4106d",
+      "Bytes": 2162,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-58a40c178202dd34",
+      "SHA256": "c01f2543cea93083704b2b060173bc6549865fe07deece6744e3e6f19ef021e3",
+      "Bytes": 2162,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-8eaba43fd30326f1",
+      "SHA256": "23ecdb931572f34d0185c81cb40901a3a8de667415db2fd503810ace7eaaa791",
+      "Bytes": 671,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-eb11b505e6ee65fb",
+      "SHA256": "842a03eaed81a1a70f10d5cf02e38b474898e6c6e78bfd6fca43de7f88708cfb",
+      "Bytes": 2173,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-1f8bd60b6ab34fbc",
+      "SHA256": "00aaf4cbf03866482fe5e89bce3d32923e29c05c2c9dc7df3741b38cf1121c94",
+      "Bytes": 1533,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-af19d0fa2d462def",
+      "SHA256": "efea651f3fc128eeb166d11d0ff36176e0bd130bb05e51aaa16db4e11363fa73",
+      "Bytes": 1515,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-96e5598cc2be8be1",
+      "SHA256": "968304b1386c7eeeacb38e9de40372def67e7bf5c210043b6bffecf3fe6dad09",
+      "Bytes": 1515,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-fd6772a0303eb16a",
+      "SHA256": "fb979217d33c22d8f77a7848f975e10e914af7bca331ff2799b7251f1edafdc8",
+      "Bytes": 1515,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-bac76e3ed2476228",
+      "SHA256": "68658bc568d01c1a7e8af52e4627f6a8be4127da2fc6bf7c654e3b4f8f994bb3",
+      "Bytes": 3720,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-cfd74188deab25b9",
+      "SHA256": "98fb5038dfb6e33260aae61cbd673f27a841f3b1373ab6255368c58635c6ebf9",
+      "Bytes": 3142,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-9531fcf1f72defe0",
+      "SHA256": "137815eac63448e2b412f169ef8da60ce98882db2f7a6bf81017bd34b5963344",
+      "Bytes": 4408,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-3972018327c9ffb4",
+      "SHA256": "d7e5135189f825b18e0737cf1ea9e54cec71ff399b46400338e76a4bcd164e6d",
+      "Bytes": 3608,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-2a91ff1ed50c1048",
+      "SHA256": "b0b1518a2b2007ec95fc224c0367142fa6815c7d19131abd278ec1f376d26135",
+      "Bytes": 718,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-e09c14f4bc90d582",
+      "SHA256": "7ca83c8a58a2dc788723ebe811e78b4e0de55d0cd7aed95000f3c56a00c55f16",
+      "Bytes": 718,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-355a1b2e2d066676",
+      "SHA256": "f6fd4b6bb026b71e298517e4ce3f55148438eda40539f9a45fe6c3e9195d00db",
+      "Bytes": 822,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-5d0aca87b5ea0df2",
+      "SHA256": "304eb2ddc8fa8747a63bdfa9bb9bef647135a42c51ba0a8a67d82ac40a1ad942",
+      "Bytes": 1301,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-aea50a3b1c966b36",
+      "SHA256": "697e1ca69b4a9865200a829bce8b3eafa5b7ac776739fa2c5f72eac4b92860e4",
+      "Bytes": 1176,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-a11f4850eec20dd3",
+      "SHA256": "9cabd11f6f63bf295822da4b72895052c0a79215b8d41adc09e01bbcbd67c27d",
+      "Bytes": 1197,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d680883e97d109b0",
+      "SHA256": "91ce335cc8c6edf696a15b16d534c8875d504ae1aefd6981868e66c1782e9b06",
+      "Bytes": 1623,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d9e894490c67cb0f",
+      "SHA256": "d680758e840f7c51eacc498b8be112ffd63832e05d8a7cf97fecf05aa6da06ef",
+      "Bytes": 1223,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-69ddc2118777782b",
+      "SHA256": "c43c1054140d351965b4fe07abde18726434402d0366fba7d42e1ecfd74c4b54",
+      "Bytes": 832,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-3b900c6b07df94c8",
+      "SHA256": "5a37a60f9d6f5f85c1850ad2c7a965a967ae09bddb8bc8bc693f3d2e122cf1ef",
+      "Bytes": 2765,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-fc1c6e311b47c9f5",
+      "SHA256": "bb9d6a3b56a30f6162e9969706c8663af466ce2cf8536c8a83e5fd578a6707bb",
+      "Bytes": 813,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d811c2d7f1bdd7ea",
+      "SHA256": "5a724286bc4343bff5a6b4d18029b4cec0a050f17cad3303a035682e88b8b0dd",
+      "Bytes": 2775,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-3f5d363aee656cd8",
+      "SHA256": "5f2ec92f4c2cfa0885ca90ce1ecbd043f02ed8459872eba0a584168f0fa7b748",
+      "Bytes": 814,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0fee235dc0484a4d",
+      "SHA256": "55f6e2c1b51494f80dde81d7d107b40512297174bfcc84ee2f49a7e84ffa9dd5",
+      "Bytes": 2390,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b22e394adbdf7502",
+      "SHA256": "273b589dfba3aaec2c6cbc09b02c8ff9cb9adaacceef3cc48b20ead41d967b81",
+      "Bytes": 814,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-3d6437ce79c853dd",
+      "SHA256": "231a27e41eab47414d1a6b63af66e7e3a527d7d0d9a0b7386ce4054f0d7bd970",
+      "Bytes": 2805,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0de2f8a00631191b",
+      "SHA256": "f434e5bd332fc0b34414162a89d2916797c18bb1ac3d920bf10b156af948bcd5",
+      "Bytes": 2821,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-12096025500e3d33",
+      "SHA256": "b9e1dcf77b8097a15045bd4649874871b89cf357d4d324a8ad98e94a6899c5e1",
+      "Bytes": 2820,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0fd701efe6f7d89d",
+      "SHA256": "2aa90d860423f8d1aad4dbbde8867fdd117f36a1d82b7db5900ef86eede56c52",
+      "Bytes": 2840,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-65c6ddc447ba4afe",
+      "SHA256": "e21760fd82d60158c2e182d553c5016171669b2f2ae7518fad0aa5d32f56cee5",
+      "Bytes": 2865,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-9c607ab8f8a4ae97",
+      "SHA256": "bfad0ffcec592d9c9b9b72bab7f7a85e971f14fcbe01872601fbfd7af293acb8",
+      "Bytes": 2823,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-25d2dba7365c2101",
+      "SHA256": "7ce7a8fb84ab9a5f978eaf55c1992675598e78ffe4993962c1fa021ef0a83f53",
+      "Bytes": 2823,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0e519416e6e42eda",
+      "SHA256": "b77cd4473974a226ffbd56910b23f695963f337be9bf8e2f79aede796b070a7b",
+      "Bytes": 1242,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b6394ef2fdac7709",
+      "SHA256": "002d861e19aa6f13b1e68eb797368be4da10a5b3082acbe9a46c5472d70c8b1d",
+      "Bytes": 2838,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d9498356d2a1ada4",
+      "SHA256": "9e05af0721509f934ccff5030bd4b137cc95af39134c974499f8b9d95e000c1e",
+      "Bytes": 1868,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-8980e5c412cae78e",
+      "SHA256": "420250c1ce9d2c30bb2e11eac8c0aa14b8705b34facba82d5bfcea5411474f0d",
+      "Bytes": 1850,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-e3b1c5a1b6af361d",
+      "SHA256": "221490e1a2d8db7c3c59953d1e81d7e7b04640b6f2dbc54cc4d2bbce524fd4b6",
+      "Bytes": 1849,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-a1ea3bca42008ed5",
+      "SHA256": "b61959054f58919063e0e100ae3e22ec441accef11c8255f7f130a6602a3a52a",
+      "Bytes": 1857,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-2c9aa7768b07823b",
+      "SHA256": "cb8d75d28692a45538e3ea374a03da987a0a2ea9e4f5199e92879116c7872e2f",
+      "Bytes": 4287,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-ddcdfc557221a6ea",
+      "SHA256": "3567202af0dda296a2cd9b1973d3dd160b041b07e5e56db401db86a25ceeef7c",
+      "Bytes": 3709,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-df018ea1f67e31e0",
+      "SHA256": "29521a35f92ccf4d2a7d9d9d3b714f20f197281f3f2e25d44a375b5af8b0d8b9",
+      "Bytes": 5018,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-3dec08670c0d5555",
+      "SHA256": "288f75e6097ed56604e3c8036ab86afa6229d60e6e24593a0ac0d506b886a2e1",
+      "Bytes": 4251,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-a3a5f77513539131",
+      "SHA256": "0ce579728766b8898c2266324319eb81c3203f0f53be4b7ac9a5a56f85dbab7d",
+      "Bytes": 616,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-f9b27ceb49ee6ae4",
+      "SHA256": "63a129238ef612e20f6f4846b83fde4c737fc232a741345650272c814068aae1",
+      "Bytes": 617,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-a33b061c981fef1d",
+      "SHA256": "5bf35025658b8846ab075e3259e4a73b977edcbe125fdd0a6d52e973c85c31e8",
+      "Bytes": 1315,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-f77d42cf1d24a221",
+      "SHA256": "55d9e262d61ba338cd14cf5e8cf05ef5c800ed0b42d1862247d3161ea119537c",
+      "Bytes": 1200,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-21d81ea90f23482c",
+      "SHA256": "e2864b30e8c814c1fc98eac30a3f72d9dccf826da093bad4c0b029cdb0d82d52",
+      "Bytes": 1040,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-12cb270a78f031e0",
+      "SHA256": "cfd8f533e4fb0031e3a564155ae8617b90e6ccb375330e2be7abdb21aa3ed96b",
+      "Bytes": 1095,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0631fbfcc7c16a72",
+      "SHA256": "7daca9cb203baf4e8e2524558c42dc1fc2e56fc23956c3ad0d9a3aca1d0005bb",
+      "Bytes": 1136,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-57a96271d2be3d56",
+      "SHA256": "c35702e605679415f143949ec7c4e2b9de631e985eb51cb9921a47c5e1f838f8",
+      "Bytes": 1071,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-5584fbcac98ca8dd",
+      "SHA256": "839d681ba395863a1ed7d9b3ef132c9c3163316eadb58936ddcc9b4f94944923",
+      "Bytes": 2687,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-ad7425a267590dc2",
+      "SHA256": "e6115b1449bc12bd117404819863a6492280c3363896abf2130714dc4211b39e",
+      "Bytes": 2664,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-45e13d6b47eb565b",
+      "SHA256": "ffd89acac0f6e2f3eff3f9650ee6b4904744f9e063c72527a780d785f2551efd",
+      "Bytes": 2658,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0f6efbce0124da11",
+      "SHA256": "cda0c50f06b041e4eea12ed2a256a3d6e6fb74c0925f4ad76bae5a3cd4d0d387",
+      "Bytes": 2673,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-da2dbd74bb22320b",
+      "SHA256": "9719e4c97a673b4e3a0574aa14d4302e506122a408e931052e965426f44229d2",
+      "Bytes": 2675,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-6beefdc3afcdabff",
+      "SHA256": "c6ee25c0824049be7fc58ac1271c0ffef6528f7b1247b8345ccffd39d8eaa34e",
+      "Bytes": 2669,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0fb351759044b5ee",
+      "SHA256": "4dfc5a12c5a3c74f00d443414083e71c5f7b6b134909875ca8ecafbc537a3acc",
+      "Bytes": 2689,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-ef342d13add490b5",
+      "SHA256": "75f13c8e60ffb69c5fd9fbd2aee1ea67639a89b1767346507dc7e8d8dfe25f4d",
+      "Bytes": 2703,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0c101404dd38bfcf",
+      "SHA256": "9c671a5d22dff80cd75716470d0a91e6d0eba193350d9efcb45be0a7ef61cca1",
+      "Bytes": 2719,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-e03e9780cac79d1a",
+      "SHA256": "6a6c7c21b8c5345468d44c578f9e5d0333d403be45b9f168e2ff58d6f1073342",
+      "Bytes": 2718,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-cd387ebf30a87230",
+      "SHA256": "ed61734f00909a6c251aba44784b54c98a798a64cd28b853d03a622296e66297",
+      "Bytes": 2738,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-55f337d455f88051",
+      "SHA256": "b95363e0ec894aff2b4fec8a107e345423ad7926c151f2f43eb11790dce0cf5f",
+      "Bytes": 2763,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-e214fea23f0a4910",
+      "SHA256": "929ab58b51f950b3a230614f35270e3123735bf1bb6eb50daf0c4809f5b16418",
+      "Bytes": 2714,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-9482f0467b83ae84",
+      "SHA256": "a29a88d88ed5a292b46d7dc287fa35a3e2fe7b6dfdf167d8fbfa9506a7deb6c2",
+      "Bytes": 2714,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-6c4eaf7c219c1ee0",
+      "SHA256": "349dfb958901c66e148f8d096465ae8d324fcda67f82d5e5a116e0402f70ea12",
+      "Bytes": 1139,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-1c1b86dbca04cc42",
+      "SHA256": "d7052970247761035f4a197781b54b51ae16cb355c4c042fe1445a4452fa1c8a",
+      "Bytes": 2729,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-a25918268023578d",
+      "SHA256": "ccbf91f18660edc4eeaffbcda5af96ef82f6346a27c2c69beeadf7bf42e0f340",
+      "Bytes": 1767,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-2dabdde5636f52a3",
+      "SHA256": "5e6773d9dd8c8b6ad7840e700ae7ed46cb7bf6afc4adc114d1085f5ee91c4cf1",
+      "Bytes": 1749,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-e9c26ab025651810",
+      "SHA256": "06b0256785231c030779c06070131d819b42fa0931c8e4f59a57ac35532cefa9",
+      "Bytes": 1749,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-119340f24c999d4f",
+      "SHA256": "ffb3c35de23e1ed7c0bca0b538537775612534b5d68a9d8762003f718802f6fd",
+      "Bytes": 1756,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d317e85df51d6ccd",
+      "SHA256": "84f1dd00cd2d13c86b10e93d128b054f95513b00f7d794388842f1f68b9988ae",
+      "Bytes": 4185,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-c5f97af827b385ab",
+      "SHA256": "27ebb92528394c0be5b053cabc9e40b12fcbcec5ce911ef7a866a2515ef12373",
+      "Bytes": 3608,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-ce7313d3a7eafc8b",
+      "SHA256": "b732ea3ad8c158ece35cff5b4a871ff351c791b305e71ac348be99a424a68419",
+      "Bytes": 4917,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-9c4fffec84fbe87e",
+      "SHA256": "880b51d0e2ff8731c21fa9cb99d7f65a27e7b2f56605f8661253c67df6f85af8",
+      "Bytes": 4150,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b2367f1c216a4ba7",
+      "SHA256": "40761b881cf828382a44398d6362e7e1e1f19e1d00cde3305b0bba2ab15e7ece",
+      "Bytes": 617,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-e430cb48c1623ac4",
+      "SHA256": "6b683a19018852994df8c5898355316c83f2c3c0dd8062ac1612dfeffaf87de3",
+      "Bytes": 617,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-bab8a05816c9c2c4",
+      "SHA256": "05495e32320b9714f709cc240d3d325fef9d449daa0cacb5e3c7c83df018c7b1",
+      "Bytes": 2683,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-1fe81eed950937fa",
+      "SHA256": "7af06f696a516a904d6718e8c0d653b51bfb4a9d41b3fe2a12efbd58f6e74ada",
+      "Bytes": 1200,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-f1ef5fc293074400",
+      "SHA256": "f4f3608f63bcb21d8fc0f915c9aee9622f58615f7ff7a60877427aae9d2a35b5",
+      "Bytes": 1074,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b00d329cdf890c8b",
+      "SHA256": "1372809bc9443d829b701879eea143036035b9757ee1d9f4eaefe12d66660426",
+      "Bytes": 1095,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-8998fde060c4b59a",
+      "SHA256": "bf16ef3211f5125b3b0e7dd734c08424766a0266e12b89c1b035d71f24b678ff",
+      "Bytes": 1522,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-23674ecc55d510e0",
+      "SHA256": "9bc25e5528a2473caeb782f0bf53f31f2082ec9f5462e2f24263d05ed3dd5efe",
+      "Bytes": 1121,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-de75ddfc81a18f62",
+      "SHA256": "1799b63b5d9dd81fe9652eb3891714e08c95a4367e72a5683e501195598333c0",
+      "Bytes": 1207,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-4b28e5a669e737b5",
+      "SHA256": "b71de1e1337429c16d732eaa00d968e1156128e5118fb2d955cdd69f03a87664",
+      "Bytes": 2664,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-22a5a539bb3f31d0",
+      "SHA256": "4bf845937581dee04d060f9104248ab0e3a24376864b6a87c9f71f300301f1dc",
+      "Bytes": 2658,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-cdbf9c96410d22a1",
+      "SHA256": "a47e106ec496979a24ebf5a95854c2ad7ece47b6f195410c79ac3a4a2b4c4e22",
+      "Bytes": 2673,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-752d8bd5d78cfc81",
+      "SHA256": "e41eb6fefd0d950534376e4045c8b492ae54ca1407fb95223a3cf78cd1e5a507",
+      "Bytes": 2675,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-767fd7bec42cf64a",
+      "SHA256": "e7c0678261c6f2eec03b084bce7641de648b4f6726e0b63f01d767d721ade76f",
+      "Bytes": 1305,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-32da837bf8a74b10",
+      "SHA256": "7973ed21f20554d4a3926424fac95609ddd65fbba847957c9281e344583b47c9",
+      "Bytes": 2689,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-f2d0fc0bdb64359d",
+      "SHA256": "94da54a6643b3e360fcdda57c5a1202d74feeda38fa4b3759017f8bca3cf6489",
+      "Bytes": 2703,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0258fe766e932b79",
+      "SHA256": "adb6c2fa880a8d3d92d0d8f9c6738a843eaa73b49795da024b9fa6b599684478",
+      "Bytes": 2719,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-c1c206231c31de29",
+      "SHA256": "df6a3ccbeb434b49374bc727a97843f37ed9fa792eeaf99da4a747636f2d9042",
+      "Bytes": 2718,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b00dc48b70fe7863",
+      "SHA256": "127479a3e48ca5826c0a42ac5bd4f894d9ec92a18fc53569f4a960116e431400",
+      "Bytes": 2738,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-56bd6ac51032a34b",
+      "SHA256": "c7dfeca70bb38b55028794f2e914bf9ecf249dd17f0a03c82cef86df04d5a521",
+      "Bytes": 2763,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0fa140c5a18c148f",
+      "SHA256": "4ba5fc094c4bb4563f56b34153651390a281cb8e7f47435de776cf2c990c3ff4",
+      "Bytes": 2721,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-1c30bb968dfee430",
+      "SHA256": "5380705d4d94d4a8f394a0c47b10d844044dc7ce8122c3e0a5679e4b224b3314",
+      "Bytes": 2721,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-6d2d08bb2edace36",
+      "SHA256": "c99ad1ca123239042189a095634379aa733c552719212df231bd6d95fe664345",
+      "Bytes": 1140,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-f7fca55c8b75529f",
+      "SHA256": "040133e19e572deba430c45761ac39b378ec3d8146b4e7079a0374a1d3ee4077",
+      "Bytes": 2736,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0c2a7ec2dcb26c0d",
+      "SHA256": "01954e67a6203856819b0f5cff4490a9faf01d6ac84bbbabdb7654a09871aeaa",
+      "Bytes": 1767,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-40c0a80ac920eb2f",
+      "SHA256": "1d233b87ed15c40728a6e48057ad97d756fea30b55be79d1215560f7d3eeca4e",
+      "Bytes": 1749,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-7731dd543eb9a17f",
+      "SHA256": "901d2593ba5e674fdb3d496db5a58637cecb2d762b1a50f12f00236d2688ff62",
+      "Bytes": 1749,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d5850b8502a29320",
+      "SHA256": "8c71bde641f4ff6978f360388e040470ce77ac97a18e504531be5e5127451cd7",
+      "Bytes": 1756,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-7180398f8e1a83a6",
+      "SHA256": "bf58a58c28caebad0db7da1f0df0e5ff9830a8a5747f7a480c6ebf7db5c55cf2",
+      "Bytes": 4186,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-9fde14e83b7ebb12",
+      "SHA256": "27ebb92528394c0be5b053cabc9e40b12fcbcec5ce911ef7a866a2515ef12373",
+      "Bytes": 3608,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d89193f36ec5b203",
+      "SHA256": "7998f1f8958441e1a8a96cc6c2ad5193c12668b527898b5f24fb8daf77cbe21b",
+      "Bytes": 4916,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0c390b2c3f475959",
+      "SHA256": "e6bf12a8156031f84abdc777b13792cd1fb9fe81911303e4c4ef00574ee5ba05",
+      "Bytes": 4150,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d38bc24d92bd0c87",
+      "SHA256": "e7396826d3e707c3584c5f2bccb2ba62b10651f81247a465b40cebb670ff6fdb",
+      "Bytes": 616,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-518776dd2f331e27",
+      "SHA256": "0a1a420f192d83a8cc933d492895b3d1bf57dab45fb349b79b1ec19d550128c8",
+      "Bytes": 617,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-88e8a770a7ab5bc0",
+      "SHA256": "eeb69be2b5b0f0c4c318c733b2813dde29d2d2dd3657fe934e6368120322185f",
+      "Bytes": 1103,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-c488ef643347c909",
+      "SHA256": "db9f79ade231f1d0abba9649a812efad446e758677beef071c9d4a188023b5b1",
+      "Bytes": 1006,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-748182f16c969b3d",
+      "SHA256": "8503f4e34b9b99aa8a2f0889510252960749b2db8c6553311d6ae537e919c554",
+      "Bytes": 923,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-7d296a578ab51a11",
+      "SHA256": "11e6d445e9ff8523e454d9942140c655be91f5512c22c8ddd89c42940fa26aa1",
+      "Bytes": 922,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b7a75d03e238d7ef",
+      "SHA256": "a4a8de28e3603543e5abfb07379c8179d1ad7c6a3fd5fb7950f4ef1ceda2427e",
+      "Bytes": 980,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-34bddb2e5e895a74",
+      "SHA256": "1a51cea5a11c39325414c198a73a7f573cb0030e79c8168b34ef4f3af4d57a3d",
+      "Bytes": 925,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-1339c8d4fae2dc77",
+      "SHA256": "75aa559583ae0e6a23fbd70a5b6cbb3fb21e86b9e2330ff300ce211bc4a1b6af",
+      "Bytes": 2476,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-dac32f82f0ea7eba",
+      "SHA256": "30ae5f12ef4d47825863c36406f1518ce2b97c02eb4e3b79eac10b2fdef13a63",
+      "Bytes": 2454,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-24918cbaa0bdece8",
+      "SHA256": "8a1d8db7f90cedfe97427de27fc17f351a2051c88258c47ef2ac0f0e8cdc70d2",
+      "Bytes": 2449,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-9af74e94621e06bd",
+      "SHA256": "c7c4ad2970e8121fafbb2be8fcc189534c69ac8ce3b48cab2532e6b05d5cf8e8",
+      "Bytes": 2461,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-273113288c86ec32",
+      "SHA256": "f14ec3775f542d22e7e7e64a6b36a0dd48c62ac528d5aea9d6c3e11196abef19",
+      "Bytes": 2463,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-99623b20476394e9",
+      "SHA256": "607ce46cee898afabcb73ecba5d5a0471b2e77a8d2363e1917910b13e6435d8f",
+      "Bytes": 2459,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-cc64b84867f5d368",
+      "SHA256": "a7c053232308a359c69c7c68e2b5110cdbf585ef2c21f3beba08712110a8a786",
+      "Bytes": 2474,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-33f9cf54647b3ed3",
+      "SHA256": "6269533ef339d155b19518c61ce0c655a64f4fa5aeeb59af5e1a1330371bafeb",
+      "Bytes": 2485,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-92743e5daccc0fb8",
+      "SHA256": "f7d383038ed8fe3d892d6d5ed34d711422ee5284a7e702c3cecdb52b9d672c27",
+      "Bytes": 2521,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-c02e4fe5cd3c5e01",
+      "SHA256": "e83bd2615c4f32453ab8e9668aa89a8fa016cd46ecd68c8a5e2c6ce93505782d",
+      "Bytes": 2521,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-edcc5379214108e3",
+      "SHA256": "96386dfce706c8659daacdebf057723920b45893c596db205b3ecd87b1c98d7d",
+      "Bytes": 2537,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-96195221b6e7208c",
+      "SHA256": "8fe4d3a16e5097e85dd2dd0791622b3375a6a2024843b296daa98630b336b6d3",
+      "Bytes": 2557,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-9212c9c18d73b298",
+      "SHA256": "499f72fe34ece2258d8b36bed295186af87545b063e73ac9c472ed26560c4747",
+      "Bytes": 2518,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-a82c97d0232ed8d1",
+      "SHA256": "1552ef4bf9bcdf1037c9e6de7c2f74406a110ea8e58a745f46676fed2485a1a5",
+      "Bytes": 2518,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-e124b79c58c25c3e",
+      "SHA256": "4ce18f52d0064725a973ff3b3d326f7d8afe9bbf1d073869962afc51d97efa38",
+      "Bytes": 928,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-78273fdb28ea4a2e",
+      "SHA256": "57e27c751e448d9323a0018056a6500e8bde123a45edcf698d78d5ea3730e761",
+      "Bytes": 2530,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0e66a0c100ed95b8",
+      "SHA256": "5bc9974bdca0bfbf3146735a4c01aa5c0f8dc562196ad1699c6a8ee382965e3f",
+      "Bytes": 1766,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-586673a299eec7e0",
+      "SHA256": "d1510a8f56a86256cc72d16fdccfc1ebe73b4145cf7eb6048b4b54f96b158d85",
+      "Bytes": 1749,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d8648ececfb8b7c1",
+      "SHA256": "c019f3810fefd13e6415268bf9e485ce900007272330d4584dd2537795ef2c15",
+      "Bytes": 1749,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-4e0be47d877132df",
+      "SHA256": "6890d9c70e99821064424cc6a64025f06ca84503b34b12cc369bcaaeaed5e194",
+      "Bytes": 1756,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-da50cebd682e6e31",
+      "SHA256": "19384d6c4fb2fdd33c7da38491551621722034e6703b483a0609af6a8b53ef7f",
+      "Bytes": 4186,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-99077bd1964831b3",
+      "SHA256": "5adb4cb4682ac435eebb13b41ca8e7499f60525b4417f199fe77f5bdd67231fd",
+      "Bytes": 3608,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-7829178b11c6f896",
+      "SHA256": "7998f1f8958441e1a8a96cc6c2ad5193c12668b527898b5f24fb8daf77cbe21b",
+      "Bytes": 4916,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-5513a80af77f62d0",
+      "SHA256": "93ed00be7135fc8ab08c0268d634ddaba7f3414fa2fb4178932c4feab5207e39",
+      "Bytes": 4150,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-7eb9055296c73ba4",
+      "SHA256": "8c8d9166c2dfe84b83c4380c49dd38a8d4201f5f72671359c38def40fbac3d3c",
+      "Bytes": 7227,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-811aefa045d60937",
+      "SHA256": "b8007c92e6f2c17a194f6279dd83a9800d69b5f0ca75c0fd89127943f4094551",
+      "Bytes": 7237,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-f3c5e2dda7402956",
+      "SHA256": "da65660e280fdead2fe06e40a80e403e835c26360e17aeec82d56cfac062a6eb",
+      "Bytes": 1586,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-1e23bab330cc5ca3",
+      "SHA256": "a8388764bd5777a6e6d6fbfb3509236b3c3049ddcb6f642b481b9d3b87938cbc",
+      "Bytes": 5272,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d4c983b5ca14da33",
+      "SHA256": "fadb3e5ef37587347acc169d4cfa2e9d4f66e409a4952d88b414aa8f3a3cc8ef",
+      "Bytes": 4277,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-8e206b5adc6095a8",
+      "SHA256": "fe5b2a64d5ff8ebedb8a156ae146884ee6920f926942e22db94378bb499e4640",
+      "Bytes": 9796,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-238095d2688436e0",
+      "SHA256": "b312d36fee56853cbde64d9df7434a8c12e3e94b499ee32400c38ffde49ec004",
+      "Bytes": 1334,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-c350aaadac32b6c2",
+      "SHA256": "5908edad425d0755c1147ef3eacd325b393f86697fe3d54f99bbeeef0346d207",
+      "Bytes": 1223,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b1c011319a3c2b4f",
+      "SHA256": "912b172e6dc46e841a4080b1bcc448822dcec606eb9ae6901711ea025aa3f28f",
+      "Bytes": 1223,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-74c2c8b3575c35d6",
+      "SHA256": "7630ce1ea146e4eedd8055a2717b73b5ec178bc8ee22155f2b13c87a0f630e93",
+      "Bytes": 2684,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b360b5549f049946",
+      "SHA256": "5849c8338a465598a6a27416487dab92b42a33ecf94cf1726161407646e795ba",
+      "Bytes": 2685,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-f6ac1cd524ac73d7",
+      "SHA256": "56247520682fed615551ed4f5bdf915e3fea0ac5d33bb23bc76c6e5c0934d621",
+      "Bytes": 1148,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-9b3f425a8913b82c",
+      "SHA256": "9d000efb41836598cdbda93b0f6bd186ffac061581295576377e991ef7895e48",
+      "Bytes": 1238,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-e2cb3da9982aa570",
+      "SHA256": "aa21ccc8098a7cb541e54d9ad3e7465b85bb39008175dfdff2ae65d2f1561b0b",
+      "Bytes": 2701,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-9f5b55072ea8ed0c",
+      "SHA256": "3ec0807622d56859f458167f76096eadcd5492cc57ee2e769ff157717915f5e6",
+      "Bytes": 1224,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-3c2f99e0bb2780cd",
+      "SHA256": "5ee146cdd08569ea5c5d7a1052e84b1d97fb828561c0efd4d07b13d1a91e0ec3",
+      "Bytes": 2689,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-feca18079d3988b6",
+      "SHA256": "2b5f1e0c71cf8f4648aac19298d0480b4b6440ae393eaf781b3968bb29954e48",
+      "Bytes": 563,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0b6fd3d7eea11d52",
+      "SHA256": "6bb404ab8cd65bbebaac7c11d6da470203eab0ce1f620739aba27000f9376520",
+      "Bytes": 562,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-16ebec1a82739506",
+      "SHA256": "2b9be110e68fc08123148077d533b974e34d759bfb89351da06074a99ec035ad",
+      "Bytes": 562,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-cf067addfbe9444c",
+      "SHA256": "0e17e62af2eb3ca66ba29b57cde4dace43c5bf42f72756f7b6eef3bfe87be21f",
+      "Bytes": 2022,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-a25edeaaa1e8b32b",
+      "SHA256": "4ccddc9e8745c833ed65e6970221581dc3c0ca17bba51c8b8ce61b7adcd54304",
+      "Bytes": 2022,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-31fa2c6e9e174c63",
+      "SHA256": "fb4a31617ae71b17187ecd2c4072915e96268371b37727ba907ded0d2115cc05",
+      "Bytes": 486,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d54f6d86f959a1dc",
+      "SHA256": "cabb439bc5cb37da5dc1b27002101f1a8490b7976853b0cfd8b4f65bcf74706a",
+      "Bytes": 576,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0884fca75b13bf68",
+      "SHA256": "8c698c69847fcaaa7683fb8e78dce4770035592209e5977a2af17bc89aed4ec5",
+      "Bytes": 2038,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-8efe6f27e96f0b5e",
+      "SHA256": "f6de2644f69624407e0de1f0bb154d87b90ce6f49463adc6f1ac22a282d04e1b",
+      "Bytes": 2038,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-5df951c9be51f14f",
+      "SHA256": "b1b76a7d146e82f9b9d6dae856309d95efe5749ea5d9cbdcea16ab96ea9dbcd9",
+      "Bytes": 2026,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-e58eccd650e264cd",
+      "SHA256": "29d1bd661e606828e8852d49dbdd11f8fae27ac0a6ea2cef4b6d69d8c0da5df6",
+      "Bytes": 2039,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-f95a380bf2a8fd77",
+      "SHA256": "5bd1a2f611411928b427c7dff906c4f0d21cfc96ab8c5511ab21bc6b369c9276",
+      "Bytes": 2026,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-c79c2a33cdb00d62",
+      "SHA256": "29c0897464d84445c8ae517705703712fa9ae72fda3df3ca67562f92f163573d",
+      "Bytes": 597,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-c649f22aabcfe025",
+      "SHA256": "597094f55aeece7de2c6b002134b2aecde5f5876fcfca20349be794d1f06404b",
+      "Bytes": 596,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-ab811e8a7819f2d3",
+      "SHA256": "99a94ce25bb44c43d64b1f517ebdb19d1a3ee8442428ddc2944240605fe31cd1",
+      "Bytes": 596,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-5554d5a8397ce77e",
+      "SHA256": "246c73349877d69eb11c188b231c7b02f217580822da0227305e34d4d6de628a",
+      "Bytes": 2056,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-51fc61bfe3218ce4",
+      "SHA256": "fff3c6c896a2ca0273796e8a2d5ce530e5d9d65fe86bcc1e16e1a2fa089d52d0",
+      "Bytes": 2056,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-76e67b2cd7a87b76",
+      "SHA256": "99c8f419f9376cb8bf8ec8ebeb3e0820fb0398cf0daafd714fe8fab02baee259",
+      "Bytes": 520,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-44a527f591197d43",
+      "SHA256": "45c075f7c43a9a985b2856358795f27ade0075121ade5fe7c5e0ff65a324077a",
+      "Bytes": 610,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-3400e603d66f6f49",
+      "SHA256": "92fb66986f750a85246f410a5c035704f90a28e7367241184dfb07aff9f4ad46",
+      "Bytes": 2072,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-a610fcfdc3291af7",
+      "SHA256": "383d1e4d51c0420310087fcde4f19abaaf343eaab61aefa1f244197d65e38854",
+      "Bytes": 29799,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-a3e0f3dc9acd2cab",
+      "SHA256": "dcd527fefa3540324a9b9ae367c41e14daab643a08f29a177ebc3edf552e578f",
+      "Bytes": 330,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-fa26bf96e9bf9160",
+      "SHA256": "a892c9626a514fff319572617cc6c608bcb480a0fafe2c92f1572855ae9f3db9",
+      "Bytes": 5688,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-e427946bc6891715",
+      "SHA256": "577b12f60ee764874b3d98e21ed1f8ab1778bc9c65994b9ee462e92807846484",
+      "Bytes": 706,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-ebfc460a80e35258",
+      "SHA256": "bc416106dd24ba5064e0ee4b2a9ac5a9025117ded225e41cb24dfc6462ab43cc",
+      "Bytes": 29120,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-824866c43ad661fc",
+      "SHA256": "bfc53579fb1ac31ef4e5202e51167dd3211d5d969da757b16cd661f6f7ae60a1",
+      "Bytes": 1249,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-c4154a83e6b0530a",
+      "SHA256": "b99a2fd66e8b3fb7c3f7ebb1883738643480d85f15c8bebd0be5a125044bcd30",
+      "Bytes": 1823,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b07a0f89c08a9e10",
+      "SHA256": "b70fc1240c5e68af1b8c41eba0bd3b0b2acb3b7796b6da07bf8ab30b8b0b62bf",
+      "Bytes": 1419,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-910305e410b34842",
+      "SHA256": "1d67863be31cd494d2cecdf86ad09dd6ad8f1cbf8faaf7260dcf0478ee4328a4",
+      "Bytes": 1958,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-c17a12fde12ce280",
+      "SHA256": "0761092133721d0b83e110de0d125fda1219f9f7c7f5a9bfbc6da3460877422a",
+      "Bytes": 1131,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-65b4c43ab692474f",
+      "SHA256": "485d05c66620dbafcaf4f6d349b7cc6db1519322de65c2e0a294658842739f37",
+      "Bytes": 1269,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-7e65c08c0eda6e9d",
+      "SHA256": "87c9a448de2a23ad0c1fed9ee47a3509615ce19bf21ec2d17371be83ea03dc14",
+      "Bytes": 29811,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-afbba963757697e7",
+      "SHA256": "c032f4c201ab62d7d8ee98599e266fc26b8f2f427166706de13e10cac4a8e234",
+      "Bytes": 330,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-a4e87067f14cb9ed",
+      "SHA256": "17256836e2c228489546f53d4ceac91ccf82ff1ce9bb51e1c7c624247a42da64",
+      "Bytes": 5237,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-0cf28018a3daa4f5",
+      "SHA256": "d0a9d4b9281fb3fa475a5eb16d87c3b16ec609d54f7497be977f64b827be8215",
+      "Bytes": 709,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-848f76c10f67850d",
+      "SHA256": "f8bab7d8a269acc8f3e35572c0a15e0c004e55345bb4caa26212ec1b9baf12fd",
+      "Bytes": 28749,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-def3335c304cac5f",
+      "SHA256": "8ea3a7a35616aa55a9da5fb395827fc14c2fd0a623f10d15b82b98cfb32f78bf",
+      "Bytes": 1140,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-9c198222f77eaac6",
+      "SHA256": "51d192d55d9951add015151ef6075fe50dcce20955c66b10ebd954f57d8239b1",
+      "Bytes": 1822,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-9a3ced2f305a2e8a",
+      "SHA256": "828f6ae48ea18f6ebbae9625516dbd42486625fe292a8a148e3d1ec1ed59a507",
+      "Bytes": 1419,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-2bd2f290fb53f68e",
+      "SHA256": "b040d20264395419cf7d9284f7e4504614494201fddb403b80fb464440e501f3",
+      "Bytes": 1958,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-9017dd67d1048456",
+      "SHA256": "78265400b6dda7ec7bf6675abc6f2ab5a56d899da1eea814884afa0cab61ce91",
+      "Bytes": 1130,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-682b3bf7131d8754",
+      "SHA256": "47953b59aadddce6a1b3c9b211b26cc477a63db03c319796d3d4283a87334f5c",
+      "Bytes": 1269,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-61f90277836c0173",
+      "SHA256": "3a255a5ddcfce222220fa9ddff733f77f866f8f776a062d1ccd03414423097aa",
+      "Bytes": 29811,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-58b591c54e4c2c70",
+      "SHA256": "aa67e313ab3dd47e5c1d72cd8dcf57728e7a3b0914fac682c9e1f7021a688e8d",
+      "Bytes": 330,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d356ff1867e238c3",
+      "SHA256": "6d3ec72f4f1ab724fa1592d699b208574e0424f0830feeb484fa273ea7b94ceb",
+      "Bytes": 3364,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-444ec20f3d781b71",
+      "SHA256": "7cd5bba58dcf55100c576f8b64d901805012338d0fb73f33961444727c3002d0",
+      "Bytes": 712,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-2fb5955294f28f62",
+      "SHA256": "9c64e4b6def5edce4f35c192ed768e18fc30bef2a170b04e4318cf7b78431cc4",
+      "Bytes": 27242,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-bc18dff46e01e599",
+      "SHA256": "38d6b63790a4fc326acd5f58fd0d9977dfd90d50918ab28e446e3d2efda8042f",
+      "Bytes": 835,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-68ce0b97436725cb",
+      "SHA256": "dbe2b346c45fe9fa18580abebb62a5defe8936508f6413dc06b184c692e264be",
+      "Bytes": 1824,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-a13a48a53ecf7257",
+      "SHA256": "b003c37f168750c97806c1aa3e833644d627a904583a87492ac85113bc230f67",
+      "Bytes": 1419,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-dfe1e6f2b1ea3bab",
+      "SHA256": "fbdf013bf50213867d985d36e48b5ee12a280ec121c519d603d818560f80fc35",
+      "Bytes": 2042,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-c0ec2172c1759416",
+      "SHA256": "bd71e972adb6ed15e1b45821f92ba67e1e8979bee022f07cf6a2ac4e74675566",
+      "Bytes": 1132,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-003277bacde69ad8",
+      "SHA256": "d317bd20152a266f16b2d9695b632d7120ff5bd5bc9260d3462bf65984240ce5",
+      "Bytes": 1352,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-1c0855f197dafcc9",
+      "SHA256": "431f3340f1dd0e319a8a5b7cbf8640256b935cef3a0d9b3c3f2e0e201307c6f1",
+      "Bytes": 29811,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-8d5b494d7a818559",
+      "SHA256": "3d5c2f50261d8f8fbb9c270166f4b3e0312df2e4e47312f96a4f8e66f449591b",
+      "Bytes": 330,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-83c41bce8fed2cff",
+      "SHA256": "f2f853784b9884092b6af215807333d9a83a8cbbc953e08527780adaa498ce49",
+      "Bytes": 3364,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-26b66626652a351f",
+      "SHA256": "cc36d2631452ad1e124469c4ca7d14cea3e1c297f8e5a3fcb2ca7b623f63ec38",
+      "Bytes": 712,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-cbdebc1373e5e957",
+      "SHA256": "622509231e8b25a824c6ad0861eb581dea81461e09582960c0a839ac006970d5",
+      "Bytes": 27242,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-ba545b7ff1cfd1ec",
+      "SHA256": "3e823a5526e1796064a1522a0b16688a9056ecf1aab17c8acfe4c4f2d0aa14a5",
+      "Bytes": 835,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-68b7a0cba8a00bbd",
+      "SHA256": "d0be10570451eb4f72d2955f9cd7076ce13332fab8deefe645b5af8e12f2c11f",
+      "Bytes": 1823,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-c9082eeb9a0f5ec6",
+      "SHA256": "e7d192279ee779205d5e28b12b02fa9d88620943f513df7a1e52e3e27f9004da",
+      "Bytes": 1419,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-5ac42d632f878d0c",
+      "SHA256": "db5e91c91b1f5d1bc667f9bed5511eeda0c900cd95aa077d1dd4b794a8041cff",
+      "Bytes": 2042,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-e3a5ab79cee3af9c",
+      "SHA256": "885fcc38e49197b35e775112a8076ab5f1157da28571e9cc5cf2aac89851883b",
+      "Bytes": 1131,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-caf6ea6bbd6f16a1",
+      "SHA256": "ae0a78b181155a2ff4c0be9fbb90c61752e1aa3c0e9766b8d7aa9327b03d35dc",
+      "Bytes": 1352,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-e108320cdbea7823",
+      "SHA256": "598d2064979853549bb70db9fe2b1353fcd70dbf93a9c2d885b3b846899cc87d",
+      "Bytes": 29778,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-213e933c9f9d51ed",
+      "SHA256": "968552f0d5495b6c65b9149327b5aac430eaf97c34e683265b75fa82ccbc0522",
+      "Bytes": 329,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-1f3223281ca9048a",
+      "SHA256": "543b71afb66e07ee5d05c6fbaeaea5fa32dce96c211ff6ce95be6fdc54612b0d",
+      "Bytes": 4137,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-c5fb9e9f2b7b140d",
+      "SHA256": "cb53ad1ec1a8a931221681e9d62789b9b622287caba5d2e5de69ae2b6842d02f",
+      "Bytes": 701,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d20a1b2e7b55eccf",
+      "SHA256": "df4a7ac8d879221e3362629c24d42a18f328e28b524af264a5ce69a41c6a645d",
+      "Bytes": 27480,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-ed1e883bc5e04f47",
+      "SHA256": "82b3cc9708b8d9525b570a6d27808745cffc9b0f8fcc667f5e3edf6765576546",
+      "Bytes": 1063,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b6d9a2b70d73155e",
+      "SHA256": "73d0f1714266baf42d821304ba5d04f6c313c1c1609957e1085f873e43ce3c61",
+      "Bytes": 1816,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-53e592f52661113c",
+      "SHA256": "4b7caeac496f33b48a07ed07a53f42ba1505eb6bf4a01c014ae2f3842e25d033",
+      "Bytes": 1419,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-ace78ac09534122c",
+      "SHA256": "d55bcc62c00fe8728a77ce5786a1fe9399b81acf9ce77e05dfd8f03ddabb12fe",
+      "Bytes": 2044,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-2df53c35ae2f7aad",
+      "SHA256": "b8aa49935acadc39bfebb657b8c9d58310446f837778b0dda24cbdefadf937ef",
+      "Bytes": 1126,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-09e16eb92da79641",
+      "SHA256": "092ff586cf2fab02f6cdd2db4ffa0fab4201146fa7cd615d35217da3ccb0a77a",
+      "Bytes": 1354,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d3efdababbce2e7c",
+      "SHA256": "1dad4d605cbf48ef752acaf351c7bcdd7f1a6607039a6e07c9f0b095f782ba45",
+      "Bytes": 29793,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b69bd623681b73e5",
+      "SHA256": "2d5a38015c82df3980932eeb0aa0ffa3a6b689f9df369335326f6cba767dbb8c",
+      "Bytes": 330,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-9c4ba201c1349515",
+      "SHA256": "e4484634377890d5205a36d9f02fbe69aebdb1e8e9bda86dab03d33276d4b56b",
+      "Bytes": 4830,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-40c046575d99073f",
+      "SHA256": "6b1e6397aa6e87077896a33eb7347d28da26ced2cf0446722652bacdc2bc21cb",
+      "Bytes": 705,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-23e711aa74746be7",
+      "SHA256": "9d5967d069eef97ef0a999e438ee395777b7af705a68cad8a0126a51db7e29f7",
+      "Bytes": 27849,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-e91448b1d7310d4d",
+      "SHA256": "fcf34f25e7817c2071a3e6d7298842a38c31f25b450c2b9e3785f0457da8d374",
+      "Bytes": 1273,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d0b35932db5c3d00",
+      "SHA256": "1c808ad774369224a24d22b044f78dfa5ebbac71f21c7e06dff6ac67f9a4e3c4",
+      "Bytes": 1815,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-7c78136decd7fd9e",
+      "SHA256": "03a257c7331ec7cb32eefb8ea5c37a32969cb30fd3958df1106086a49c64a0ca",
+      "Bytes": 1419,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-88060481715d0112",
+      "SHA256": "3d3cc90e391c0cc638ebae680a77adcfe001ad46faf1d2972188f10ffa7092d8",
+      "Bytes": 2043,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-27a3295406b70383",
+      "SHA256": "58eb1102dd06cb313d3856270ef6ade33ce353b95f0b4fdc2b050c66941376c3",
+      "Bytes": 1125,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d89959953d181914",
+      "SHA256": "d3d86ff9b6e8c3f61e6475d50ed60d66ff3ccf2bbdd264c75098db77aec27b93",
+      "Bytes": 1353,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-6a92d61e4c37599f",
+      "SHA256": "e7e848400c1a2e277b318c250fd34254ce7b570063a80c5bfe0f1665da240b9b",
+      "Bytes": 29773,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-1fdfeaaff24560fc",
+      "SHA256": "de80dc8e468f8305793806ae5b0963547f08ce3f2966f6e92602e77b28cc8366",
+      "Bytes": 328,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-620a7146ee625544",
+      "SHA256": "e5d86a6d7c4ffac04d1507f7a92e02d0ae354218091e9cb93bb4f9aa60a2e21f",
+      "Bytes": 9061,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-c18ffb6f5ebb0fd5",
+      "SHA256": "737467ce9ee4d17f9ca48c5b3b49b4ba1ca5fd96a719a0e9387400a85fb7a437",
+      "Bytes": 703,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-578acb15486a4858",
+      "SHA256": "17f2e583b1e27d006e1fc517f634c86cf053b45d56a2710193854aafdc07d98c",
+      "Bytes": 29774,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d147fa613e4c5258",
+      "SHA256": "9498ab5180e8ccc00b3e7acd7bbf295ad920d05e8f61006080c5c55483f38af0",
+      "Bytes": 2376,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-34a3a9cbe1c0909f",
+      "SHA256": "06eec9f7055c7543dcef93939092efe1cfe905039f70bc4dca455f985df4aeaf",
+      "Bytes": 1815,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-00a0c731cd2e5ad7",
+      "SHA256": "781e4221ee04fc905f26fb31d5cacdf06a27639977562d22be1e054d4f19cc65",
+      "Bytes": 1419,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-16c821ede8fc5497",
+      "SHA256": "c9a3b9ff43bc3e0cc674ab8c6002be65fbad3df5a2d8ebf88ac7dee687761432",
+      "Bytes": 1960,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-71ddd81ace4400f0",
+      "SHA256": "006f149951d85977dd8b1a0d2c6beedaf4e54bebeb801a1ba2d1d8d98caf8771",
+      "Bytes": 1125,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-761f3bb0525da02c",
+      "SHA256": "e875785e95552312fde67b796d80a5f064c155a355060682a426fcb75fa76c0c",
+      "Bytes": 1271,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-8fcd71b5a9619888",
+      "SHA256": "8ce1b82d87c72149fc1e7b4f3c2625bb99154a6eb681b2564f3707466dc88c4b",
+      "Bytes": 29823,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-7f5b3665201399d1",
+      "SHA256": "05b8e3b0cf94d5ac2b5bc8f960f5ed7d7a3826c957ada7132f81756aae48d263",
+      "Bytes": 329,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-8a28f3b7abf4177c",
+      "SHA256": "2d250d67ec07064c7a9bd34dd9e33515798d743cd58d5e519d4e0c875277159a",
+      "Bytes": 5237,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-a8cc574d4d97d267",
+      "SHA256": "2437671bf6a1529f65a5b512f58a31f5d083108c0bcb120f002ae8c6bee090b2",
+      "Bytes": 709,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d8451bc449231949",
+      "SHA256": "817db1d0bdd289f37debc8090d845105d280951a8659b2972385ded37d0ed257",
+      "Bytes": 28749,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-fc970ced25d04826",
+      "SHA256": "49fa465740a2b79d982b0e341c1b50e6f3703235f4850acb12e75d179bc60cf4",
+      "Bytes": 1140,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-d7ebee9afa8b5fbd",
+      "SHA256": "776c1ebb45ffb305b24a1c73bc6e33a09b749cab85577f8fd6611d2c98c5f9a0",
+      "Bytes": 1823,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-b515e136677292fa",
+      "SHA256": "eb01aca153abdc5687010edb226f7620ce8fbd28d2dba4b601a4002232edb347",
+      "Bytes": 1419,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-de4abe1df1fc4514",
+      "SHA256": "9ef71dc02066674f1daf59a268445d037c43901c371c3274b0765bfc05c66f30",
+      "Bytes": 1958,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-857da52f27af8485",
+      "SHA256": "6b3f89eb54e3b31bf40e09d2d4f38453ed16c32ef4ecae779af309ff49ec0277",
+      "Bytes": 1131,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-3cf7bd2b51c5ca80",
+      "SHA256": "dd5519e67d7c5533827263342f9325587ada98069a795711a6fba694edd80824",
+      "Bytes": 1269,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL",
+      "Reason": "Private content and raw research records not automatically published"
+    },
+    {
+      "SourceID": "SRC-90714f93fa01c95f",
+      "SHA256": "713e9c2aad0b5b4f121868e009509181c9d074fd676379874ea7992c66f4fce9",
+      "Bytes": 139,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-1ce5a8b156c8c6a9",
+      "SHA256": "4cc80ba006523175954d327efa2c37c8038b617a5c6d568fa21482635d7f6b6f",
+      "Bytes": 9630,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-8c7851dd0156d73f",
+      "SHA256": "201a35778cd6c3746b7591b0db0a76aa361cc6700ca6811dad2bcff0127e4738",
+      "Bytes": 3914,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-cc55d45c918d38b0",
+      "SHA256": "32ffd05f21049127f0eb30effc8ac61b728bb9ef19fdb5980feca9c3a79b0c31",
+      "Bytes": 2575,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-75e8c65886a8fb1a",
+      "SHA256": "6deee096168be6a2d8dc79d8dd64e7bdb58c3e2792ae32ded3e337a5c0fd2a6c",
+      "Bytes": 1990,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-3393acae9ae0fc4d",
+      "SHA256": "64f645ab1bd4206ad14722fe8d0fc7867ce00f2d217f521bffd694334b1b1a35",
+      "Bytes": 2036,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-99c470e55524ef17",
+      "SHA256": "acec7fb836003b06f0bed8cb0a3ab796db446152e520025acce258fd3b2fcd9d",
+      "Bytes": 3484,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-28427d07d027cfbb",
+      "SHA256": "d50f1c69ad331d645e90135a26f03549d255f8b4a2db7e0a588a754c69fd22ca",
+      "Bytes": 2069,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-65362221afc6a6d5",
+      "SHA256": "9b52d5edd5563d970c914c4ac1e0a57b40ffa3756bf0665548736e7bedb6351b",
+      "Bytes": 3500,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-049d5a723e13e9e0",
+      "SHA256": "9ae0ca7f915852662b7b748d636e9ef338e42821e5167bd053f83d8129bbce2c",
+      "Bytes": 1951,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-eda0437bf682531b",
+      "SHA256": "bf9cd30f14e7ff80b6e3086c4956bc0274b3612ecaae912894ddfde04c461ad2",
+      "Bytes": 3723,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-560f8dbafa0e19fb",
+      "SHA256": "7a627b55e2303a2aad793bb3b03d0fb148e4e3d72a8981f405fbf4ac50521de9",
+      "Bytes": 4034,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-38d196d7fc1e5455",
+      "SHA256": "de41ef58d412f9329b23a0f7e266a4e7d4ddcc82833ce07fcf11b55fd4e2bbd4",
+      "Bytes": 7149,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-7f9b22af341bfe4f",
+      "SHA256": "21de4654fe4241d3f0cd543ef34907e5e3c0b086fd932bca55715487386c12ba",
+      "Bytes": 6574,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-0d5bb8b30b31b1bf",
+      "SHA256": "88b9df5c06001721ed49fae66200c2c3cc024ade6e6e43eaddc571dc879961fc",
+      "Bytes": 6550,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-1263dadaa34f6d7a",
+      "SHA256": "b811afb464a35a63cdcac1e18e708e1271de5c69cf78b4b820c60e27c8b9b416",
+      "Bytes": 7179,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-74fb92e17baac856",
+      "SHA256": "f97208bc23478cd053732214a00d85a8244f2143996541e3cd489a1bffd7a590",
+      "Bytes": 5790,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-7256fa0faf5bf59c",
+      "SHA256": "fbaeced1320a138a3f910411a30bb76e45c5200247c4edcb8d2d6dda010b606b",
+      "Bytes": 5820,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-bb3cb169b8b9b911",
+      "SHA256": "a18039e98484bcec598d6b9f5e8a13c00ac50a7b7c209edd6e23fcbb3004ae88",
+      "Bytes": 5596,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-fa2ca2d4071ce26a",
+      "SHA256": "8803462ffe4a987686494882180cebe3a4f9fb08030852b7691324f9ca5d623a",
+      "Bytes": 5580,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-b323119518b62059",
+      "SHA256": "4875cefc3a87456039b4587a6c5faa7af6c0ef797ebe6d88d96bf29bd519c825",
+      "Bytes": 9321,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-c843081ba87f9055",
+      "SHA256": "0464e4833998dec39bdd66e8986fb1d886f890c275fea55cca436debdaf92599",
+      "Bytes": 7530,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-c78208118b098296",
+      "SHA256": "caa1348e9eff5c80f517fc0ab5e41faab2ba5a21ecfb04fd373433776f337324",
+      "Bytes": 7565,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-7181789ee5a17683",
+      "SHA256": "df34ecfcab5a64cdd230eac8d2fa0046169a9c4cf6d32cb5343f9fb21452bff4",
+      "Bytes": 9142,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-0abc238dd3d2c292",
+      "SHA256": "f5829cfa7dad2903a4d447dd0609b7718d5c6523b6dd54a201e7a6c6e44a192a",
+      "Bytes": 9166,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-7ce671e4ba6c0b6a",
+      "SHA256": "84774b32fb1acfbc42e4da8042249f688d30de55ac36dacd5f7302ec4a64353f",
+      "Bytes": 9657,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-9f4ce199c086015e",
+      "SHA256": "157593181ae8425390e73a826f80217d1cf6f505da0bd34d7a56079c0aa4364f",
+      "Bytes": 9716,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-19e7c6e410fe99f6",
+      "SHA256": "6424f99693ef2fd211827a1728bdd7409a59be111ab26cb15d801da74f068b10",
+      "Bytes": 9133,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-bafdfc6c31b5e76c",
+      "SHA256": "90bf4b1ba3e9308e1e386ea9c8d478205642973265b4d7adaa1fcd83614ea4e0",
+      "Bytes": 9204,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-08ba7c732b0cc732",
+      "SHA256": "a1b23e8f7d5b98e144658e3d2a2f3bd5af398edfe0ad08a04ed2aa6d6ef63136",
+      "Bytes": 8268,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-d0361a273aa1b55c",
+      "SHA256": "05dc147ce805ee16cf43b94ec13647531130fcf2651cff128686e6334b077739",
+      "Bytes": 8295,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-1fc850e80f8f63a0",
+      "SHA256": "b35e27c5d93a289f0b9b9954373eeafb278a2f57325e8b189e54a04456b3bd69",
+      "Bytes": 12308,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-209436892aa38fb5",
+      "SHA256": "02c23dc5071dd233719eacd51fe2bca4e848be339ba88a8b5dff4b20ed5bf9d3",
+      "Bytes": 13057,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-d335e3cfb93609ca",
+      "SHA256": "2c94bc69d9be0e3ea6be02999f9aba080afb5784eddf21951bcb09b4a0c46651",
+      "Bytes": 13452,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-7b8004f874b8ddb5",
+      "SHA256": "cf0fe9e33cf756e3d8d46cb76822ea8c7482a8400c1b7141aec86269527fe3e8",
+      "Bytes": 9371,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-c7641621a00d6745",
+      "SHA256": "c63e337e8791bb6e484ce205070fd2639d6cf24656a2455f9c06d1fb3a429fb8",
+      "Bytes": 12263,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-539bdbf94a74b3d1",
+      "SHA256": "1e380de74e40042408979e8c9f762b02b51b9c248782e06dc23947affa099ec8",
+      "Bytes": 8193,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-c8d72e75b685cefd",
+      "SHA256": "7472b730e864bdc5fee633977db1038b289423ba6bdaa02ee3c7a49ad880163b",
+      "Bytes": 12711,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-79e055e4563fa137",
+      "SHA256": "b93fa5ce925b69597640281bbea08055f4a8073ec403c891082295473c011e39",
+      "Bytes": 7989,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-4929fd736d7e6e06",
+      "SHA256": "71a341a1169945c272c2868bcfee6fae64256c4f51ca78d8e9e3f15781bf9e09",
+      "Bytes": 10781,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-4552c1856fa637f1",
+      "SHA256": "2c8b1c6fc59b82edb9930b6f3e09a58b28a2fc83aac737ff0b3e24f66e1af88d",
+      "Bytes": 9282,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-86e7e33a3efa671b",
+      "SHA256": "772452de5de6abc87bbb390558aefa5fa86350014e0d8b1a6662e90df0199cb1",
+      "Bytes": 11293,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-52e9150c7db3eef0",
+      "SHA256": "63b13c7e8b76762f39a4241344d37dc76086d801bc666b7f2b127b597bb6bf16",
+      "Bytes": 10588,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-cbdd69ee3c564ad9",
+      "SHA256": "ee385a14a34ba5f07b5324a68bd83700f58ca489fa12b930cee9c813c8865767",
+      "Bytes": 9346,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-45e0f82734f56bf4",
+      "SHA256": "63dc404a2a09fb54663b50698ceb101e0d39d6d4779cd7bd13856fe530b4c12d",
+      "Bytes": 13719,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-688eade66a487a3e",
+      "SHA256": "baaa327a32e7099cd54223bc6d2f224426d06f26dce0c5431b291f8a0c6fe4b7",
+      "Bytes": 12103,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-6671b017f292442a",
+      "SHA256": "314b7650a0b5be9c4d47a185f373644e798be9c2daf9c4783060baaae1120091",
+      "Bytes": 8433,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-0b8346da62e6e5f2",
+      "SHA256": "ae92b66129ace98dc8edf7b237be2630ff6c58b9d3ebb9d82ba91796a512b96e",
+      "Bytes": 11525,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-0e0f934a216be20e",
+      "SHA256": "69d35fa6ea805e10eda164a4d03fa6e1fea54965d792d17c33c69f9bef30e072",
+      "Bytes": 8663,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-cd04c94d2057ec16",
+      "SHA256": "b41dfbffe0b98429eaf7264214f5c45a5b9521544a7183a7ee48f77da013ad3e",
+      "Bytes": 11266,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-feeffee8035720b4",
+      "SHA256": "311f29c70d8b14e033bbcb16945d5bf5643b430d8ad50f9f5f754820dfd2066b",
+      "Bytes": 10581,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-7db80f43a28afc41",
+      "SHA256": "f0c5296918553973c13234f0a8c825f27d430d1cafe350c05c13f3a34fa85874",
+      "Bytes": 10199,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-019107e27dfd9c3c",
+      "SHA256": "d2e98554daf8fd01746880aeb85feca250e8cd343b950f1a5cef6beef300dc54",
+      "Bytes": 9480,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-cfa26b1af0039838",
+      "SHA256": "91a05379e8b273328934133019962aca179d5925a0087748d89e24cb995f1de0",
+      "Bytes": 10015,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-0d65b90dfd9852e9",
+      "SHA256": "8d2875e37f62c07fe2d1e101c5302c505c754cdc0392f47b7807949beacb77ef",
+      "Bytes": 8475,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-b4d9799d74e31a2d",
+      "SHA256": "ff60e20c0956108a0ee259ca5b6d1481aca5160f440266a741128f4f9fd78b3a",
+      "Bytes": 11505,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-56ca8426782da637",
+      "SHA256": "a1500d3928312e2e524e0ca0c88cff7f6aceed62f6236ee863a40de81a6e02de",
+      "Bytes": 10843,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-5ac987193d80b701",
+      "SHA256": "d789b80bda78c5137c7c44458b9be1db4d71ec57b5ad66444359d56b881ed602",
+      "Bytes": 12736,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-38fc3c098bbca407",
+      "SHA256": "dc344b3215f90b609c714e3dff6a43bf10313b2f4159c83770217c9c29e2ccdd",
+      "Bytes": 11341,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-3c08df54d37ae7fe",
+      "SHA256": "c8b716987c5680df3de699f0ec82727f709157d6fb4494296841e6dc964bfff1",
+      "Bytes": 10831,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-80c27c677ed72242",
+      "SHA256": "3bd2b9fd5b48e7f49fbb8f9e801bfb617c81f2cd2cced0b7536c93f70fa61d5c",
+      "Bytes": 13895,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-b04647a6fd54ac31",
+      "SHA256": "1415b087958600fcd10558647e1ce1e55a5ac9386487e2044be87146ca2e7db6",
+      "Bytes": 12778,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-263bdaf24aaabdad",
+      "SHA256": "b1749457648882ec50d77d29059e1b6a24407d83734255dd320d79d57aadd8ea",
+      "Bytes": 9205,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-6eb2ae2f87e64079",
+      "SHA256": "ba5e6b2b9efc71bd7db3e7d44da0898bd0f4d368a147dc71a38674c99c4de4ca",
+      "Bytes": 13492,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-83269f62d9e57ba0",
+      "SHA256": "3e4dc905dc43a0781ec985d718c8628849730d503478d3078ef9cef7028d8077",
+      "Bytes": 12022,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-a214bb123ee65ff0",
+      "SHA256": "18edc60e3078d98b50696682d552980d3ef2323cab353f231d37f3e390453803",
+      "Bytes": 13509,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-669b2e708f1815c7",
+      "SHA256": "18416275b3c04e34d06fdd4de2919e6a8c2c4447ab75a29c39db060ce0cc0729",
+      "Bytes": 13660,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-aafc6ad443b3d0b0",
+      "SHA256": "a550e8eeafcf679bfe70db4f5fa12cd82ba660fac8692d7b8ee535b13d9a2a11",
+      "Bytes": 10062,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-86309b0733ef906f",
+      "SHA256": "49e5b4f9c31c57c161eabfbcb36eecb8e6b012cfa7980f69f5221acb2ddb4025",
+      "Bytes": 13679,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-c98ec840ac4cadea",
+      "SHA256": "477004cef9a400aca64ca7fd10cbb535ff0f9bdd6f84a936a0bb79744c3f7970",
+      "Bytes": 8418,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-2d3a1fee13adc0d4",
+      "SHA256": "a6b67df9b37d847039825a8ac6b506ac776ba4fc85291f6df85d077abc48af41",
+      "Bytes": 9145,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-ab12e5d9d46d2477",
+      "SHA256": "abbac728d4b7f46d8beded2998dc550e82c9ca453c842f51f5c5f9f52f1e0dc0",
+      "Bytes": 12891,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-ec8d696a9fb0101e",
+      "SHA256": "78fb3613a5015384b12d68887c06eb07c806abfc4f322ade9dd428746dc4ca34",
+      "Bytes": 14333,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-2f43570585c97875",
+      "SHA256": "938ca5eedceb17f65450e2c3738c3b423267879860c3056582197f5993060271",
+      "Bytes": 12288,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    },
+    {
+      "SourceID": "SRC-1c92c42f41fc9c93",
+      "SHA256": "4e4a07f13452c619893712817a354460ca64ebfcd99ddb5b6b1cc13b184a9718",
+      "Bytes": 14352,
+      "PublicationEligibility": "WITHHELD_PRIVATE_ORIGINAL"
+    }
+  ],
+  "protectedPolicy": "No protected bank content opened or hashed; directory pruning and filename exclusion before reading. RC1 paths conservatively excluded wholesale.",
+  "metadataScope": "docs/relate-edition; workspace .local; private RELATE-LAB families, pruned unrelated directories",
+  "notAbsoluteHistoricalCompleteness": true
+}

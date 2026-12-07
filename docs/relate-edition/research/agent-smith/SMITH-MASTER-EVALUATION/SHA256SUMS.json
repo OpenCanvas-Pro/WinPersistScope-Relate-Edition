@@ -1,0 +1,110 @@
+{
+  "algorithm": "SHA-256",
+  "selfExcluded": true,
+  "files": [
+    {
+      "path": "CORPORA.csv",
+      "sha256": "f7df2640b541269c6d9c2bf502a13732838cd9b006f69194f39dd268647bf440"
+    },
+    {
+      "path": "DUPLICATE-RECONCILIATION.json",
+      "sha256": "0c16d62bfa0f41ba72d21f74e8a5e282027bcde801932b65be6727e48379f070"
+    },
+    {
+      "path": "EXPERIMENT-STATUS-METADATA.json",
+      "sha256": "27da99d83db562f7b4506300e610e5e898fa9ea8410523a144d17fa215124fa2"
+    },
+    {
+      "path": "EXPERIMENTS.csv",
+      "sha256": "a0f356fc934c50b137b8890c0c7b9625ffff49f1afd913f80058b4dbd022511d"
+    },
+    {
+      "path": "EXPERIMENTS.json",
+      "sha256": "2d12ffcfaed28728ed4ca38f857f681e804017520643e8b9f20165ad52fd3a06"
+    },
+    {
+      "path": "FAILURES.csv",
+      "sha256": "4c3aea0b1f7be3ee706df6ef2bacd58b7dc78be47a48efc43d424be51d30310b"
+    },
+    {
+      "path": "HISTORICAL-FAILURE-TAGS.json",
+      "sha256": "f8e61d5cf6599f640cc8e967adabe8b4be6b01b44cf0a72105d63bc4c3fb7c10"
+    },
+    {
+      "path": "MASTER-EVALUATION-WORKBOOK.xlsx",
+      "sha256": "ddaaa60aabca8e416999d7563413e2fbbe44f8c06922279dc1af8c7af8887b61"
+    },
+    {
+      "path": "MASTER-EXECUTION-MATRIX.csv",
+      "sha256": "62c296d804ffc7f08c7ffc5e1f82068127a2a03f36c35b3d0d828419b65279a5"
+    },
+    {
+      "path": "MASTER-EXECUTION-MATRIX.json",
+      "sha256": "9087e9e612de8e1a9d030aacef01d8d57b7e803aadbddaf5f56a2f2175a833a4"
+    },
+    {
+      "path": "MASTER-QUESTION-BANK.csv",
+      "sha256": "5ebe11097b712f9fad87de0828ae8a0139f93c1c0f080037221fe0619fd6c6bc"
+    },
+    {
+      "path": "METRIC-PROVENANCE.csv",
+      "sha256": "25a6cf8ab230cf98b927dcbe1f2de4681437e35e1a496919b99d0409f6926b9f"
+    },
+    {
+      "path": "MODEL-RESPONSE-SUBTOTALS.json",
+      "sha256": "1c4db2f3581ec03852f4f6b08bbb3877726aad1f010819107ff13862d768e092"
+    },
+    {
+      "path": "MODELS.csv",
+      "sha256": "e55f1876e1610501767ffd5e6441bb595107bc3a5317ae135e17ed4b479d2c91"
+    },
+    {
+      "path": "PERFORMANCE-AGGREGATES.csv",
+      "sha256": "a5dfc7f02b2d744db1623b2207c11730ab5f37dda9c81279f80ccd488ff69634"
+    },
+    {
+      "path": "PERFORMANCE.csv",
+      "sha256": "347ffcd5328561320f1e7ad85bd48ad0d190bd27ac097df7c3da14dabb938fd0"
+    },
+    {
+      "path": "POLICIES.csv",
+      "sha256": "8212e0a9d592519582084e9d0f7fbc72d7b787704bc76ab9dffcc168fe8220bd"
+    },
+    {
+      "path": "PROVENANCE.json",
+      "sha256": "42bc76fdf3ef4b24faa3be037eb09da700282c0cf7b13748925faab4eaf31d9d"
+    },
+    {
+      "path": "QUESTION-EXPERIMENT-RELATIONSHIPS.json",
+      "sha256": "dfb8f60a062c58ef322f22d53ec00ca03b91c09c0649ac8a36a6c55a3eace24c"
+    },
+    {
+      "path": "QUESTION-HASH-AUDIT.json",
+      "sha256": "2c8e99d2fe51292350369b51043a2576d0b3bc29562c191ceb799f8714227eb3"
+    },
+    {
+      "path": "README.md",
+      "sha256": "3bb33572c14735c8b0b31d913bcde2fa04609c1853acb0d9d6d0d5d0ddc39740"
+    },
+    {
+      "path": "RECENT-AGGREGATES.json",
+      "sha256": "181ff049c8269cae6ecafd0f0a0160a876596e3a55945b21057eb0eeb56fe791"
+    },
+    {
+      "path": "RECOVERY-TOTALS.json",
+      "sha256": "7836e78f5f5e09fca07fe872490fd8612ada31cc992c255e706b40901773273f"
+    },
+    {
+      "path": "SOURCE-INVENTORY.json",
+      "sha256": "a8aa63f97a28cd81a8feef7d26bda15b1c23647e84ff7264dc2c513e3705ebd0"
+    },
+    {
+      "path": "VALIDATION.json",
+      "sha256": "1d3252602a8b5cd25cbca14e17e95a410b5ceeb6ff91b318dd8c699e55b3cc6d"
+    },
+    {
+      "path": "WORKBOOK-VALIDATION.json",
+      "sha256": "a00e906c338fe8ab3eeb1c1d42f5108cf875134f1cab071354a6ae3167c36692"
+    }
+  ]
+}
