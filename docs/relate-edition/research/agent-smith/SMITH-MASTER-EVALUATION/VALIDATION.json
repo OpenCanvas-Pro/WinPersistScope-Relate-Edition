@@ -1,0 +1,182 @@
+{
+  "status": "PASS_WITH_DOCUMENTED_COVERAGE_LIMITATIONS",
+  "checks": [
+    {
+      "check": "public rows match final totals",
+      "assertions": 1,
+      "pass": true
+    },
+    {
+      "check": "public execution unique",
+      "assertions": 1,
+      "pass": true
+    },
+    {
+      "check": "public FK integrity",
+      "assertions": 1,
+      "pass": true
+    },
+    {
+      "check": "public UTF8 exact hashes",
+      "assertions": 1,
+      "pass": true
+    },
+    {
+      "check": "CSV/JSON exact row equality",
+      "assertions": 591,
+      "pass": true
+    },
+    {
+      "check": "Original source hashes unchanged",
+      "assertions": 622,
+      "pass": true
+    },
+    {
+      "check": "source hash count",
+      "assertions": 1,
+      "pass": true
+    },
+    {
+      "check": "original benchmark preservation",
+      "assertions": 1,
+      "pass": true
+    },
+    {
+      "check": "no tracked changes",
+      "assertions": 1,
+      "pass": true
+    },
+    {
+      "check": "Imported XLSX cells are text without formulas",
+      "assertions": 67397,
+      "pass": true
+    },
+    {
+      "check": "XLSX CSV exact cells PerformanceStats",
+      "assertions": 1,
+      "pass": true
+    },
+    {
+      "check": "XLSX CSV exact cells Performance",
+      "assertions": 1,
+      "pass": true
+    },
+    {
+      "check": "XLSX CSV exact cells Failures",
+      "assertions": 1,
+      "pass": true
+    },
+    {
+      "check": "XLSX CSV exact cells Corpora",
+      "assertions": 1,
+      "pass": true
+    },
+    {
+      "check": "XLSX CSV exact cells Policies",
+      "assertions": 1,
+      "pass": true
+    },
+    {
+      "check": "XLSX CSV exact cells Models",
+      "assertions": 1,
+      "pass": true
+    },
+    {
+      "check": "XLSX CSV exact cells Experiments",
+      "assertions": 1,
+      "pass": true
+    },
+    {
+      "check": "XLSX CSV exact cells Executions",
+      "assertions": 1,
+      "pass": true
+    },
+    {
+      "check": "XLSX CSV exact cells Questions",
+      "assertions": 1,
+      "pass": true
+    },
+    {
+      "check": "no VBA payload",
+      "assertions": 1,
+      "pass": true
+    },
+    {
+      "check": "no external workbook links",
+      "assertions": 1,
+      "pass": true
+    },
+    {
+      "check": "Excel COUNTIF checked",
+      "assertions": 1,
+      "pass": true
+    },
+    {
+      "check": "Thirteen Markdown bodies preserved in consolidated README",
+      "assertions": 13,
+      "pass": true
+    },
+    {
+      "check": "All consolidated README relative links and section anchors resolve",
+      "assertions": 21,
+      "pass": true
+    },
+    {
+      "check": "Scientific data, CSV, JSON results and XLSX unchanged during document unification",
+      "assertions": 24,
+      "pass": true
+    }
+  ],
+  "counts": {
+    "head": "5ea05de308d1915505c2bf3501a188bb5ff463df",
+    "metadataFilesDiscovered": 10616,
+    "sourcesRead": 622,
+    "publicSourcesRead": 97,
+    "privateSourcesRead": 525,
+    "uniqueExactQuestionsIntegral": 797,
+    "publicExactQuestions": 424,
+    "identifiedTrajectoriesIntegral": 3246,
+    "publicTrajectories": 591,
+    "experimentsWithRowTrajectories": 51,
+    "unitsByMode": {
+      "MAINTAINER_LIVE": 41,
+      "OFFLINE_DETERMINISTIC": 366,
+      "ISOLATED_MODEL_DEV": 60,
+      "OFFLINE_COMPONENT_CHECK": 551,
+      "HISTORICAL_MODEL_DEV": 1919,
+      "HISTORICAL_PRODUCT_RUNNER": 222,
+      "MAINTAINER_REPORTED_HISTORICAL": 15,
+      "HISTORICAL_GUIDED_EXECUTION": 1,
+      "HISTORICAL_PREDECESSOR_MODEL_EXPERIMENT": 71
+    },
+    "missingQuestionTextTrajectories": 623,
+    "actualTotalInferenceRequests": null,
+    "newOperationalActions": 0,
+    "exactDuplicateAliasesExcluded": 17
+  },
+  "newOperationalActions": 0,
+  "xlsx": "EXCEL_DESKTOP_GENERATED_AND_OPENXML_CSV_VERIFIED",
+  "checkCount": 25,
+  "assertionCount": 68687,
+  "fullValidationTrace": "Private FULL-VALIDATION-TRACE-FINAL.json; prior generation checks retained separately, not final-count assertions",
+  "documentOrganization": {
+    "status": "CONSOLIDATED_IN_README",
+    "mergedMarkdownFiles": [
+      "COVERAGE-AND-MISSING-EVIDENCE.md",
+      "DATASET-COMPARISON.md",
+      "DOCUMENTARY-CORRECTION-ADDENDUM.md",
+      "EXPERIMENT-COMPARISON.md",
+      "EXPERIMENTAL-TIMELINE.md",
+      "FAILURE-TAXONOMY.md",
+      "MASTER-EVALUATION-REPORT.md",
+      "METRIC-DICTIONARY.md",
+      "MODEL-COMPARISON.md",
+      "PERFORMANCE-REPORT.md",
+      "RESEARCH-CONCLUSIONS.md",
+      "SAFETY-AND-GOVERNANCE-REPORT.md",
+      "SEMANTIC-COVERAGE-MATRIX.md"
+    ],
+    "removedRedundantFiles": 13,
+    "priorBytesPreservedPrivately": true
+  }
+}

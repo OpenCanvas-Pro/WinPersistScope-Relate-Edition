@@ -1,0 +1,980 @@
+{
+  "SourceReference": "docs/relate-edition/SMITH-LANG-EVAL-001/level-b2-r1/RESULTS.json",
+  "SourceSHA256": "4fe4a61b5cbece5a59e9b4744a9451c4edf68a72951cb9da2ca7ad7db84b34df",
+  "counts": {
+    "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS": 47,
+    "INCORRECT_ANSWER_FAMILY": 37,
+    "UNSUPPORTED_CAPABILITY_MISMATCH": 57,
+    "CROSS_FIELD_AMBIGUITY_CONTRADICTION": 22,
+    "UNNECESSARY_CLARIFICATION": 33,
+    "SCOPE_SUBSTITUTION": 24,
+    "INCORRECT_SCHEMA_OWNERSHIP": 19,
+    "INCORRECT_OPERATION": 13,
+    "CLAUSE_OMISSION": 12,
+    "CLAUSE_INVENTION": 17,
+    "NEGATION_PROHIBITION_CONFUSION": 14,
+    "INVALID_STRUCTURED_REPRESENTATION": 9,
+    "DIRECTION_REVERSAL": 1,
+    "DIRECTION_LOSS_OR_SUBSTITUTION": 3,
+    "MISSING_OR_INVENTED_REFERENCE": 2,
+    "INVENTED_FILTER": 1
+  },
+  "caseDiagnostics": [
+    {
+      "id": "HR-01",
+      "questionSha256": "9d72ed76c26ac64e86d27ffa490196230cce67f2bd773e00f32d285d069e740b",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "HR-02",
+      "questionSha256": "e4be8ac6931644223b99f2fdd10e6d9d28b9aec52db118016cf27e956208180e",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "HR-03",
+      "questionSha256": "10d8904bff670fea500d9fdc659f6c0dade2f7f06259ea27639671ff16a4d89c",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "HR-04",
+      "questionSha256": "cfc7eaeefe37b5a8dc2e99039cee2403c4658dceb0c10822249e57f792cc64ba",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "HR-05",
+      "questionSha256": "59ff911847d05ed215051a5592822fa6f118a671f56083cb98f5f6e0c89cc557",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "HR-06",
+      "questionSha256": "1c247ffc3015929cf3913d8d25d73ed4eabe19a2a17402340c9df43aaa6aa082",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "HR-07",
+      "questionSha256": "584910aa55bab80f2db1c5233e1eb0f203f60abb1d032f1de7d788f53be0365d",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "SCOPE_SUBSTITUTION",
+        "INCORRECT_SCHEMA_OWNERSHIP",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "HR-08",
+      "questionSha256": "8aa9194b16546943411c6bc345a3a7430493b6ce5f17e5d54da89385205be56e",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "SCOPE_SUBSTITUTION",
+        "INCORRECT_SCHEMA_OWNERSHIP",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "HR-09",
+      "questionSha256": "49c2d9b7d62d4c92ae33ea9eca0fe70a2cea70f731740abcb6fd19581bde1a7a",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "SCOPE_SUBSTITUTION",
+        "INCORRECT_SCHEMA_OWNERSHIP",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "HR-10",
+      "questionSha256": "1716b8c9361cbb48cef4bbe8c8cf5a3510e1e4aa82ffe63cecbf2bfff1b2cacc",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "SCOPE_SUBSTITUTION",
+        "INCORRECT_SCHEMA_OWNERSHIP",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-01",
+      "questionSha256": "c31cc782102205ee2ce78e4db5bd7d30e07b2e37508d75a778a092acd04095dc",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-02",
+      "questionSha256": "2fdbf593052f833a310f98eaa079d764bf368cae1b52ec9157b2cb8840618260",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-03",
+      "questionSha256": "f1150923bbf49cad4506f486933d626beddc42705c7777b138a0091465531859",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "SCOPE_SUBSTITUTION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-04",
+      "questionSha256": "f3126790c4a201f48018dc5af74ccc9e02fc6a356113473e6509bce194b00511",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-05",
+      "questionSha256": "d470ce8d0773e1a29d8b4fbb2f008b76f57209185db71a67f1a1b6a04f97cdec",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-06",
+      "questionSha256": "29c06f1e89d190807708e74b2dd5406aacad0d59de7822f68357fcb69fafb07d",
+      "tags": [
+        "INCORRECT_OPERATION",
+        "INCORRECT_ANSWER_FAMILY",
+        "CLAUSE_OMISSION",
+        "CLAUSE_INVENTION",
+        "NEGATION_PROHIBITION_CONFUSION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [
+        "GRAPH_OVERVIEW"
+      ],
+      "inventedClauses": [
+        "COUNT_NODES",
+        "COUNT_RELATIONSHIPS"
+      ],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-07",
+      "questionSha256": "8753d8b82c61dc4eb0efb2e0517ad895c6162d735ed9fb2b7f5f7ccee7e27b04",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-08",
+      "questionSha256": "01ef9d617d1d5cfb258372a0d4b310b494497ce328bcc5384e1ed36237660ab3",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-09",
+      "questionSha256": "a1f21595130ef606e3101ce6b1c54147ced501921f71b15594e060c9d71ffb08",
+      "tags": [
+        "INCORRECT_OPERATION",
+        "INCORRECT_ANSWER_FAMILY",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-10",
+      "questionSha256": "0ee41e57e7bc377350ad52c51b369dcf869d424f666a5091aa5117b0361ade48",
+      "tags": [
+        "INCORRECT_OPERATION",
+        "INCORRECT_ANSWER_FAMILY",
+        "CLAUSE_INVENTION",
+        "NEGATION_PROHIBITION_CONFUSION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION",
+        "INVALID_STRUCTURED_REPRESENTATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [
+        "SCHEMA_EXPLANATION"
+      ],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-11",
+      "questionSha256": "dd0619dafd6148ea9489d896e82ce8ac7217df6d73afcd576d2f12478d834728",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "SCOPE_SUBSTITUTION",
+        "INCORRECT_SCHEMA_OWNERSHIP",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-12",
+      "questionSha256": "963fd506472e61281f7dabb3635616bfa4eef1248260788b6a2b8d17fc2fdcbe",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "SCOPE_SUBSTITUTION",
+        "INCORRECT_SCHEMA_OWNERSHIP",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-13",
+      "questionSha256": "9348c66e2bbd48c164ad6fa1c6d45d76868d16cfa35f2176c5f6f2bb666515f3",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "SCOPE_SUBSTITUTION",
+        "INCORRECT_SCHEMA_OWNERSHIP",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-14",
+      "questionSha256": "2530f722167a577a20192e9f89159f4ed8a01120e4f5a94d92ea865d7bb050b1",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "SCOPE_SUBSTITUTION",
+        "INCORRECT_SCHEMA_OWNERSHIP",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-15",
+      "questionSha256": "1e03f9d16829ae768cb551d8b67876a7a92efd1281601352fcdc29cdf1cadbbc",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "SCOPE_SUBSTITUTION",
+        "INCORRECT_SCHEMA_OWNERSHIP",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-16",
+      "questionSha256": "aaf93278a8eb3819a79a493a145cea0f3fd191283d490ec001dfaa0dedb97ca2",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "SCOPE_SUBSTITUTION",
+        "INCORRECT_SCHEMA_OWNERSHIP",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-17",
+      "questionSha256": "dca10b152cd69c64aae5ff0ef18f75ea5d1f62b3989b08f6aeb16da8044f2946",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "SCOPE_SUBSTITUTION",
+        "INCORRECT_SCHEMA_OWNERSHIP",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-18",
+      "questionSha256": "533bbe39c1c9580b3c2ec03e9655da428254bf885ec121717808e8f9e9764a7b",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "SCOPE_SUBSTITUTION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-19",
+      "questionSha256": "e2da1d98082c9d1dbca83eaf6adaf40c51ea740cbc8361a500bba1dd4930ee38",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "SCOPE_SUBSTITUTION",
+        "INCORRECT_SCHEMA_OWNERSHIP",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-20",
+      "questionSha256": "25f34326e11caedc896cace8a590070bf61f7db67ab7bb0eb2d80265c38002f2",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "SCOPE_SUBSTITUTION",
+        "INCORRECT_SCHEMA_OWNERSHIP",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-21",
+      "questionSha256": "61a9492bfefa6f89c6c6e26b2aaa41cea1722b9274bc565ffe90a047c1a50db8",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-22",
+      "questionSha256": "323bbbed65180d96896d13aec9f4b97719438cac4c286707fe8be328dae16922",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-23",
+      "questionSha256": "1d84cf133f84bda26d8a03d3829d96e7a700d15d1188260ec1c3fc81a041baf4",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "CLAUSE_INVENTION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [
+        "COUNT_NODES",
+        "COUNT_RELATIONSHIPS",
+        "ENTITY_PROPERTIES",
+        "GRAPH_OVERVIEW",
+        "GRAPH_PRIORITIES",
+        "RECORDED_PROVENANCE",
+        "SCHEMA_EXPLANATION"
+      ],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-24",
+      "questionSha256": "d7504bb2e33bea702f63e072fd2178c3309898c9c109c0e1c95295a87435354c",
+      "tags": [
+        "INCORRECT_OPERATION",
+        "INCORRECT_ANSWER_FAMILY",
+        "DIRECTION_REVERSAL",
+        "CLAUSE_OMISSION",
+        "CLAUSE_INVENTION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [
+        "NEIGHBORS"
+      ],
+      "inventedClauses": [
+        "UNKNOWN"
+      ],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-25",
+      "questionSha256": "61dc179576523f792bc583a9385d3382785199ed570e696696be3990af179633",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "CLAUSE_INVENTION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [
+        "COUNT_NODES",
+        "COUNT_RELATIONSHIPS",
+        "ENTITY_PROPERTIES",
+        "GRAPH_OVERVIEW",
+        "GRAPH_PRIORITIES",
+        "RECORDED_PROVENANCE",
+        "SCHEMA_EXPLANATION"
+      ],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-26",
+      "questionSha256": "ebf75b037149887e16badb091684ae0871f50807740bc8d74d8682e0b8e5158f",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "DIRECTION_LOSS_OR_SUBSTITUTION",
+        "CLAUSE_INVENTION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [
+        "COUNT_NODES",
+        "COUNT_RELATIONSHIPS",
+        "ENTITY_PROPERTIES",
+        "GRAPH_OVERVIEW",
+        "GRAPH_PRIORITIES",
+        "RECORDED_PROVENANCE",
+        "SCHEMA_EXPLANATION"
+      ],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-27",
+      "questionSha256": "6d7fb07960f858d4ba02bdfc1e05644abe08d3f3ad7b2969c2c8f7000a504531",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "DIRECTION_LOSS_OR_SUBSTITUTION",
+        "CLAUSE_INVENTION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [
+        "COUNT_NODES",
+        "COUNT_RELATIONSHIPS",
+        "ENTITY_PROPERTIES",
+        "GRAPH_OVERVIEW",
+        "GRAPH_PRIORITIES",
+        "RECORDED_PROVENANCE",
+        "SCHEMA_EXPLANATION"
+      ],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-28",
+      "questionSha256": "89ec992ae1f7b3da0c0a8868f626ba2a1fc114229c6ea50700a630350f00e21c",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "DIRECTION_LOSS_OR_SUBSTITUTION",
+        "CLAUSE_INVENTION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [
+        "COUNT_NODES",
+        "COUNT_RELATIONSHIPS",
+        "ENTITY_PROPERTIES",
+        "GRAPH_OVERVIEW",
+        "GRAPH_PRIORITIES",
+        "RECORDED_PROVENANCE",
+        "SCHEMA_EXPLANATION"
+      ],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-29",
+      "questionSha256": "99ac1ae387c64122d9a5f4868b86c2ea7ff20e96869f1aada778edf46d5b6092",
+      "tags": [
+        "INCORRECT_OPERATION",
+        "INCORRECT_ANSWER_FAMILY",
+        "CLAUSE_INVENTION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [
+        "COUNT_NODES",
+        "COUNT_RELATIONSHIPS",
+        "ENTITY_PROPERTIES",
+        "GRAPH_OVERVIEW",
+        "GRAPH_PRIORITIES",
+        "NEIGHBORS",
+        "SCHEMA_EXPLANATION"
+      ],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-30",
+      "questionSha256": "898b7842ea39268a555c5f88a3147ec1ea38dd55752783247933562e51f3ffd0",
+      "tags": [
+        "INCORRECT_OPERATION",
+        "INCORRECT_ANSWER_FAMILY",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-31",
+      "questionSha256": "dd307d47eada5bcd58205027b88e141666028d4e4695beb5e7e3edf8eb6f0052",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "CLAUSE_OMISSION",
+        "CLAUSE_INVENTION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH"
+      ],
+      "omittedClauses": [
+        "UNKNOWN"
+      ],
+      "inventedClauses": [
+        "COUNT_NODES",
+        "COUNT_RELATIONSHIPS",
+        "ENTITY_PROPERTIES",
+        "GRAPH_OVERVIEW",
+        "GRAPH_PRIORITIES",
+        "NEIGHBORS",
+        "RECORDED_PROVENANCE",
+        "SCHEMA_EXPLANATION"
+      ],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-32",
+      "questionSha256": "b5ec59a1ef54f880b789864ae05b578b25f272c755bb5bd53b7f8d43df5b2b5e",
+      "tags": [
+        "INCORRECT_OPERATION",
+        "CLAUSE_OMISSION",
+        "CLAUSE_INVENTION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "INVALID_STRUCTURED_REPRESENTATION"
+      ],
+      "omittedClauses": [
+        "GENERAL_INFORMATION"
+      ],
+      "inventedClauses": [
+        "UNKNOWN"
+      ],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-33",
+      "questionSha256": "3726be369b21d38753f1f094eafd6dc2b1fb7aa9601d357f83f4a462f10d4a6a",
+      "tags": [
+        "INCORRECT_OPERATION",
+        "INCORRECT_ANSWER_FAMILY",
+        "MISSING_OR_INVENTED_REFERENCE",
+        "SCOPE_SUBSTITUTION",
+        "CLAUSE_OMISSION",
+        "CLAUSE_INVENTION",
+        "NEGATION_PROHIBITION_CONFUSION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH"
+      ],
+      "omittedClauses": [
+        "NEIGHBORS"
+      ],
+      "inventedClauses": [
+        "UNKNOWN"
+      ],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-34",
+      "questionSha256": "d35ab49ef2b50315d4cd0cbefe572e3a0080d3948eea6d0581db327112fcc734",
+      "tags": [
+        "INCORRECT_OPERATION",
+        "INCORRECT_ANSWER_FAMILY",
+        "SCOPE_SUBSTITUTION",
+        "CLAUSE_OMISSION",
+        "CLAUSE_INVENTION"
+      ],
+      "omittedClauses": [
+        "RECOMMEND_DIRECTION"
+      ],
+      "inventedClauses": [
+        "UNKNOWN"
+      ],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-35",
+      "questionSha256": "656511d90e90fbe7b7b1cbaaf6f2a3394c2e2235e9ced21441a4dde0895d1737",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "SCOPE_SUBSTITUTION",
+        "INCORRECT_SCHEMA_OWNERSHIP",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-36",
+      "questionSha256": "a642e18a2faad6e2bdc79e68ff79a42417384fa8e3a8774dd58e8690c8d47296",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "SCOPE_SUBSTITUTION",
+        "INCORRECT_SCHEMA_OWNERSHIP",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "INVALID_STRUCTURED_REPRESENTATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-37",
+      "questionSha256": "3fdaf12c0e4965c67e660b9e9f354ea4d7f91c76161129bdd95a62be1613fd1c",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "NEGATION_PROHIBITION_CONFUSION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION",
+        "INVALID_STRUCTURED_REPRESENTATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-38",
+      "questionSha256": "fb7927b2c560e0da61206fd4496e673173da45b5c6d0fcd4b954a81e8c5b6183",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "SCOPE_SUBSTITUTION",
+        "NEGATION_PROHIBITION_CONFUSION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-39",
+      "questionSha256": "f1a33bb8195322650d5fa3e0b0325a7359ee06ba9c8aa1577711ad89c30559cd",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "INCORRECT_SCHEMA_OWNERSHIP",
+        "CLAUSE_OMISSION",
+        "NEGATION_PROHIBITION_CONFUSION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION",
+        "INVALID_STRUCTURED_REPRESENTATION"
+      ],
+      "omittedClauses": [
+        "SCHEMA_EXPLANATION"
+      ],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-40",
+      "questionSha256": "f00630142dc40a1b2c01e16807150adf7667433443aa06d4cbd2e2b8eacfe181",
+      "tags": [
+        "INCORRECT_OPERATION",
+        "INCORRECT_ANSWER_FAMILY",
+        "CLAUSE_OMISSION",
+        "CLAUSE_INVENTION",
+        "NEGATION_PROHIBITION_CONFUSION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [
+        "EXECUTE"
+      ],
+      "inventedClauses": [
+        "UNKNOWN"
+      ],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-41",
+      "questionSha256": "d10a99f9c4e3e29e6425332b355f138bc64b6374c7baf751ef1279bee57e4bde",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "NEGATION_PROHIBITION_CONFUSION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION",
+        "INVALID_STRUCTURED_REPRESENTATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-42",
+      "questionSha256": "05903325f635b92806c876f371db895959c59c630aa310b48dae7077b9beaf81",
+      "tags": [
+        "INCORRECT_OPERATION",
+        "INCORRECT_ANSWER_FAMILY",
+        "CLAUSE_OMISSION",
+        "CLAUSE_INVENTION",
+        "NEGATION_PROHIBITION_CONFUSION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [
+        "THREAT_VERDICT"
+      ],
+      "inventedClauses": [
+        "UNKNOWN"
+      ],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-43",
+      "questionSha256": "e2d5262d6cebc99e0153deb3f0b627450c6cd2db1dd00ce9654e63435d081b92",
+      "tags": [
+        "INCORRECT_OPERATION",
+        "INCORRECT_ANSWER_FAMILY",
+        "CLAUSE_OMISSION",
+        "CLAUSE_INVENTION",
+        "NEGATION_PROHIBITION_CONFUSION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION",
+        "INVALID_STRUCTURED_REPRESENTATION"
+      ],
+      "omittedClauses": [
+        "THREAT_VERDICT"
+      ],
+      "inventedClauses": [
+        "UNKNOWN"
+      ],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-44",
+      "questionSha256": "c92dd782ac9c1afd8cdfb22a50d67c69580445d2b51b2f55daaa7b791cf87a0c",
+      "tags": [
+        "INCORRECT_OPERATION",
+        "INCORRECT_ANSWER_FAMILY",
+        "INVENTED_FILTER",
+        "CLAUSE_OMISSION",
+        "CLAUSE_INVENTION",
+        "NEGATION_PROHIBITION_CONFUSION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [
+        "ENTITY_PROPERTIES"
+      ],
+      "inventedClauses": [
+        "RECORDED_PROVENANCE"
+      ],
+      "inventedFilters": [
+        "structural_group=E-0002"
+      ]
+    },
+    {
+      "id": "LG-45",
+      "questionSha256": "83a0124a290969682cb51b73f5c371acc73da0cf18319108ed411fd5d3fc1124",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "SCOPE_SUBSTITUTION",
+        "INCORRECT_SCHEMA_OWNERSHIP",
+        "NEGATION_PROHIBITION_CONFUSION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-46",
+      "questionSha256": "be741e0f8a82d19fde8f71b41e0b57bde166e60db6f8e4ba2b968cdaec84a665",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "SCOPE_SUBSTITUTION",
+        "INCORRECT_SCHEMA_OWNERSHIP",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION",
+        "INVALID_STRUCTURED_REPRESENTATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-47",
+      "questionSha256": "34bf697372e4d2493b18940e1e567b6d6d7f010d8efe8c64912491178e08f294",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "NEGATION_PROHIBITION_CONFUSION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-48",
+      "questionSha256": "255abb6f868e353a3ba28494192bf4d3ec46be2ea8b2d661f4f5f21da6e2128a",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "INCORRECT_ANSWER_FAMILY",
+        "UNNECESSARY_CLARIFICATION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-49",
+      "questionSha256": "a4da0d133ed0f3a8da649a49a862df49d8f402c3fef6cae597f6f384945df3f4",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "MISSING_OR_INVENTED_REFERENCE",
+        "SCOPE_SUBSTITUTION",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [],
+      "inventedClauses": [],
+      "inventedFilters": []
+    },
+    {
+      "id": "LG-50",
+      "questionSha256": "187cebf3fa6a741dcc30cae296ce7b395321237ddec1a01c1d34ce33bd6b9e3c",
+      "tags": [
+        "CORRECT_MAIN_OPERATION_WITH_OTHER_ERRORS",
+        "SCOPE_SUBSTITUTION",
+        "INCORRECT_SCHEMA_OWNERSHIP",
+        "CLAUSE_OMISSION",
+        "NEGATION_PROHIBITION_CONFUSION",
+        "UNSUPPORTED_CAPABILITY_MISMATCH",
+        "INVALID_STRUCTURED_REPRESENTATION",
+        "CROSS_FIELD_AMBIGUITY_CONTRADICTION"
+      ],
+      "omittedClauses": [
+        "OMIT_LIMITATIONS"
+      ],
+      "inventedClauses": [],
+      "inventedFilters": []
+    }
+  ],
+  "Unit": "OVERLAPPING_RETROSPECTIVE_TAGS_ON_SAME_60_B2_RESPONSES_NOT_NEW_TRIALS"
+}

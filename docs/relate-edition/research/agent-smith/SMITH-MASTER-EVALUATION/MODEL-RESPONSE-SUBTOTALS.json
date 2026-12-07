@@ -1,0 +1,62 @@
+[
+  {
+    "ExperimentID": "G02-VAR-01-LIVE",
+    "PlannerResponses": {
+      "recordedSum": 4,
+      "rowsWithMetric": 4,
+      "rows": 13
+    },
+    "NarratorResponses": {
+      "recordedSum": 2,
+      "rowsWithMetric": 4,
+      "rows": 13
+    },
+    "DiagnosticModelResponses": {
+      "recordedSum": null,
+      "rowsWithMetric": 0,
+      "rows": 13
+    },
+    "SourceReportedTracePhases": 0,
+    "Note": "Known subtotals only. Missing is not zero; trace phases are not production Planner/Narrator. No universal call count."
+  },
+  {
+    "ExperimentID": "SMITH-COOKBOOK-QUAL-001-LIVE",
+    "PlannerResponses": {
+      "recordedSum": 4,
+      "rowsWithMetric": 4,
+      "rows": 6
+    },
+    "NarratorResponses": {
+      "recordedSum": 2,
+      "rowsWithMetric": 4,
+      "rows": 6
+    },
+    "DiagnosticModelResponses": {
+      "recordedSum": null,
+      "rowsWithMetric": 0,
+      "rows": 6
+    },
+    "SourceReportedTracePhases": 0,
+    "Note": "Known subtotals only. Missing is not zero; trace phases are not production Planner/Narrator. No universal call count."
+  },
+  {
+    "ExperimentID": "SMITH-LANG-EVAL-001-LEVEL-B1",
+    "PlannerResponses": {
+      "recordedSum": 6,
+      "rowsWithMetric": 6,
+      "rows": 6
+    },
+    "NarratorResponses": {
+      "recordedSum": 3,
+      "rowsWithMetric": 6,
+      "rows": 6
+    },
+    "DiagnosticModelResponses": {
+      "recordedSum": null,
+      "rowsWithMetric": 0,
+      "rows": 6
+    },
+    "SourceReportedTracePhases": 0,
+    "Note": "Known subtotals only. Missing is not zero; trace phases are not production Planner/Narrator. No universal call count."
+  }
+]

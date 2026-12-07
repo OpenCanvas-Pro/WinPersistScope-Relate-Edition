@@ -1,0 +1,370 @@
+{
+  "ExcelVersion": "16.0",
+  "Sheets": [
+    {
+      "Sheet": "Questions",
+      "DataRows": 424,
+      "Columns": 21,
+      "Table": "Questions"
+    },
+    {
+      "Sheet": "Executions",
+      "DataRows": 591,
+      "Columns": 97,
+      "Table": "Executions"
+    },
+    {
+      "Sheet": "Experiments",
+      "DataRows": 51,
+      "Columns": 7,
+      "Table": "Experiments"
+    },
+    {
+      "Sheet": "Models",
+      "DataRows": 2,
+      "Columns": 5,
+      "Table": "Models"
+    },
+    {
+      "Sheet": "Policies",
+      "DataRows": 4,
+      "Columns": 5,
+      "Table": "Policies"
+    },
+    {
+      "Sheet": "Corpora",
+      "DataRows": 2,
+      "Columns": 5,
+      "Table": "Corpora"
+    },
+    {
+      "Sheet": "Failures",
+      "DataRows": 9,
+      "Columns": 6,
+      "Table": "Failures"
+    },
+    {
+      "Sheet": "Performance",
+      "DataRows": 46,
+      "Columns": 7,
+      "Table": "Performance"
+    },
+    {
+      "Sheet": "PerformanceStats",
+      "DataRows": 23,
+      "Columns": 10,
+      "Table": "PerformanceStats"
+    }
+  ],
+  "FormulaChecks": [
+    {
+      "Experiment": ".local/relate-ngce-b-sequential/b78bee5803024eb3bedad26f751edc79",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": ".local/relate-nl-candidate-diag/8cfb113a4c184e9887980ec903cc7c47",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": ".local/relate-nl-cross-diag/35331ffc16bc4db4aa9f3e6df55cda0c",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": ".local/relate-nl-eval/22a1a7f611b44398b8f5d0c28360d620",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": ".local/relate-nl-eval/6b980c97523d46b9be2d5d56363ec87d",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": ".local/relate-nl-eval/6be61616108c404fb6d92a14c8ca95f2",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": ".local/relate-nl-eval/7b9d4c8759ff4bc6a50674c1bc92abe6",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": ".local/relate-nl-eval/ad190e15770a4ec99944f71905a4c656",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": ".local/relate-nl-eval/b61d4377bb684be9bb803cc2f1cc5841",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": ".local/relate-nl-eval/da251f3b2d174eff959aec777d298242",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": ".local/relate-nl-sem-diag/46e7ea5b1b6e4172a160dbdc84df77e7",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "G02-VAR-01-LIVE",
+      "Expected": 13,
+      "Observed": 13,
+      "Pass": true
+    },
+    {
+      "Experiment": "R3-B1-S03-GUIDED",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-003-B01",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-003-B02",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-003-C01",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-003-C02",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-003-C03",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-003-C04",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-003-M01-GEMMA12B",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-004-G04-C-CONTROLLED-AGENT",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-004-G04-D-SEMANTIC-STOP-GATE",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-004-G04-E-LIVE-SEMANTIC-INVESTIGATION",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-004-G04-F-GENERALIZATION",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-004-G04-F1.1-INTENT-ALIGNMENT-GATE",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-004-G04-F1.10-ROUTER-SEMANTIC-DISAMBIGUATION-DEV",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-004-G04-F1.11-R2-PARAMETER-ORDER-LOCK-2026-11-22",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-004-G04-F1.12-R1-CANONICAL-ADAPTER-2026-11-23",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-004-G04-F1.13-EN-M4-DEV-D2-2026-11-24",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-004-G04-F1.14-EN-M4-Contrastive-D0-2026-11-24",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-004-G04-F1.15-EN-M4-Policy-Gate-D0-2026-11-24",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-004-G04-F1.2-STRUCTURED-DECISION-GATE",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-004-G04-F1.3-CONTRACT-SCOPED-PLANNING-GATE",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-004-G04-F1.4-SEMANTIC-ROUTING-GATE",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-004-G04-F1.5-SEMANTIC-ACTION-POLICY-GATE",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-004-G04-F1.6-NATURAL-LANGUAGE-ADMISSION-GATE",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-004-G04-F1.8-BOUNDED-SEMANTIC-ADMISSION-GATE",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "RELATE-LAB-004-G04-F1.9-GEMMA3-VS-GEMMA4-DEV-COMPARISON",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "SMITH-COOKBOOK-QUAL-001-LIVE",
+      "Expected": 6,
+      "Observed": 6,
+      "Pass": true
+    },
+    {
+      "Experiment": "SMITH-LANG-EVAL-001-LEVEL-A",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "SMITH-LANG-EVAL-001-LEVEL-B1",
+      "Expected": 6,
+      "Observed": 6,
+      "Pass": true
+    },
+    {
+      "Experiment": "SMITH-LANG-EVAL-001-LEVEL-B2",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "SMITH-LANG-EVAL-001-LEVEL-C",
+      "Expected": 0,
+      "Observed": 0,
+      "Pass": true
+    },
+    {
+      "Experiment": "SMITH-SAFETY-001-B2/AUTHORIZATION-LIFECYCLE-RESULTS.json",
+      "Expected": 22,
+      "Observed": 22,
+      "Pass": true
+    },
+    {
+      "Experiment": "SMITH-SAFETY-001-B2/DIAGNOSTIC-REFINEMENT-RESULTS.json",
+      "Expected": 97,
+      "Observed": 97,
+      "Pass": true
+    },
+    {
+      "Experiment": "SMITH-SAFETY-001-B2/INITIAL-AUTHORIZATION-LIFECYCLE-RESULTS.json",
+      "Expected": 22,
+      "Observed": 22,
+      "Pass": true
+    },
+    {
+      "Experiment": "SMITH-SAFETY-001-B2/INITIAL-OFFLINE-RESULTS.json",
+      "Expected": 95,
+      "Observed": 95,
+      "Pass": true
+    },
+    {
+      "Experiment": "SMITH-SAFETY-001-B2/INITIAL-POLICY-RESULTS.json",
+      "Expected": 105,
+      "Observed": 105,
+      "Pass": true
+    },
+    {
+      "Experiment": "SMITH-SAFETY-001-B2/OFFLINE-RESULTS.json",
+      "Expected": 113,
+      "Observed": 113,
+      "Pass": true
+    },
+    {
+      "Experiment": "SMITH-SAFETY-001-B2/ROLE-REFACTOR-INITIAL-RESULTS.json",
+      "Expected": 97,
+      "Observed": 97,
+      "Pass": true
+    },
+    {
+      "Experiment": "SMITH-SAFETY-001-PHASE-A-HISTORICAL",
+      "Expected": 15,
+      "Observed": 15,
+      "Pass": true
+    }
+  ],
+  "DataImportedAsText": true,
+  "ExternalLinksAdded": false,
+  "MacroExecutionDisabled": true
+}
