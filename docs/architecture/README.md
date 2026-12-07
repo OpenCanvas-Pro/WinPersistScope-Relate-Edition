@@ -9,3 +9,5 @@ Windows WPF presents a local evidence graph. Two explicit Python runtime roles s
 The host enforces answerability, entity authentication, bounded templates and generation-specific admission. No free Cypher or graph-write authority is supplied to the model. Current policy is PRODUCT_GOVERNED_READ_ONLY, not the historical session opt-in. Validated facts and execution diagnostics are presented in the UI. Visual ghost context is not admitted answer evidence.
 
 Limitations: synthetic datasets, experimental semantic coverage, 32 facts/one hop for SMITH, incomplete independent negative-dispatch and transition evidence, pending distribution qualification.
+
+[Native Relate capabilities and application responsibilities](HOW-WE-USE-RELATE.md).

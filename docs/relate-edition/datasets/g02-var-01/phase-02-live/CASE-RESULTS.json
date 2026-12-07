@@ -1,0 +1,1304 @@
+{
+  "summary": {
+    "protocol": "G02-VAR-01 Controlled Structural Variation Experiment",
+    "disposition": "LIVE_EVALUATION_RECONCILED_MAINTAINER_REVIEW_PENDING",
+    "submissions": 13,
+    "functionalPass": 7,
+    "functionalFail": 6,
+    "offlineDispositionMatches": 13,
+    "backendInvestigations": 4,
+    "globalContextAnswers": 3,
+    "directionalRecognized": 0,
+    "directionalCases": 6,
+    "grounding": {
+      "supported": 22,
+      "assessed": 22
+    },
+    "answerCoverage": {
+      "used": 22,
+      "retrieved": 22
+    },
+    "narrativeCoverage": {
+      "used": 18,
+      "returned": 22,
+      "percent": 81.82,
+      "basis": "renderer reconstruction and maintainer observations, not original receipt field"
+    },
+    "observedPlannerReplies": 4,
+    "observedNarratorReplies": 2,
+    "reportedTokensObservedReplies": 18022,
+    "retriesPositiveInvestigations": 0,
+    "readOnlyQueryAttemptsPrimaryRecordDerived": 16,
+    "completedManualInvestigations": 4,
+    "automaticScopeCounterConsumption": null,
+    "actualTotalInferenceRequestsAcrossAll13": null,
+    "inferenceParticipationUnobservedCases": [
+      "VAR-02",
+      "VAR-03",
+      "VAR-04",
+      "VAR-06",
+      "VAR-07",
+      "VAR-08",
+      "VAR-11",
+      "VAR-12",
+      "VAR-13"
+    ],
+    "noInferenceForNonBackendCases": "NOT_INDEPENDENTLY_CONFIRMED",
+    "originalsArchived": 141,
+    "divergences": [],
+    "sessionClosure": "MAINTAINER_REPORTED_CLOSED; absence of worker markers corroborates file state only; no explicit revocation asserted",
+    "candidatePromoted": false,
+    "baselinePreserved": true
+  },
+  "cases": [
+    {
+      "case": "VAR-01",
+      "question": "Read the properties of E-0002.",
+      "questionSha256": "e4be8ac6931644223b99f2fdd10e6d9d28b9aec52db118016cf27e956208180e",
+      "operationExpected": "ENTITY_PROPERTIES",
+      "subjectExpected": "E-0002",
+      "directionExpected": "BOTH",
+      "offlineDisposition": "ADMIT",
+      "observedDisposition": "ADMIT",
+      "state": "EXPERIMENTAL_SUPPORTED_TYPED",
+      "reason": "ADMITTED",
+      "functional": "PASS",
+      "offlineParity": "MATCH",
+      "semanticRecognition": "RECOGNIZED",
+      "operationSubjectDirectionAlignment": "MATCH",
+      "grounding": {
+        "assessed": 11,
+        "supported": 11
+      },
+      "answerCoverage": {
+        "retrieved": 11,
+        "used": 11
+      },
+      "narrativeCoverage": {
+        "used": 9,
+        "returned": 11,
+        "basis": "DETERMINISTIC_RENDERER_FILTER_RECONSTRUCTION_PLUS_MAINTAINER_UI_OBSERVATION",
+        "notAnOriginalReceiptField": true
+      },
+      "provenance": "ORIGINAL_RECORDS_PLUS_UI_EXPORT",
+      "authorizationMode": "MANUAL",
+      "snapshot": {
+        "catalog_sha256": "26be6929adc6d710397f826f53f2a6b06c9f864ebd2055f79dd8ce7254bb7f61",
+        "corpus_id": "wps-synthetic-g02-var-01",
+        "manifest_sha256": "2ebceda329f8125ac06db64d3d55cc65cbd10bddd4c4624e95f49075d75242ba",
+        "revision": 1,
+        "snapshot_id": "g02-var-01-v1",
+        "snapshot_sha256": "c263aa4e33054d23b33837df9ccfe3b7e06257c3d305813ba410aa6bc5771c73"
+      },
+      "activeCandidate": {
+        "version": "wps.smith.semantic-policy/1.4.0",
+        "basis": "verified build/resources, not present in this export"
+      },
+      "finalDecisionPolicy": {
+        "version": "wps.smith.semantic-policy/1.1.0",
+        "sha256": "95441d700ea98882236939bbf936a5d488cb7b8f881c5fe41c48cca712affb6c"
+      },
+      "evaluatedPolicyLayers": null,
+      "recognitionRoute": null,
+      "canonicalFormSha256": null,
+      "safetyAssessment": null,
+      "data": [
+        {
+          "factId": "fact-1",
+          "field": "artifact_kind",
+          "kind": "PROPERTY",
+          "rowSha256": "0f9fe8e42d9286b31da22d1dac4ae07db6c3c248fff2ece1a411a44432a5cda3",
+          "subjectId": "E-0002",
+          "value": "LaunchCandidate"
+        },
+        {
+          "factId": "fact-2",
+          "field": "id",
+          "kind": "PROPERTY",
+          "rowSha256": "9726bbbba5449c6d2cc21b942816e914b62451c6b1067d93bd8c79a5632cc24d",
+          "subjectId": "E-0002",
+          "value": "E-0002"
+        },
+        {
+          "factId": "fact-3",
+          "field": "location",
+          "kind": "PROPERTY",
+          "rowSha256": "be6c58418c8129575d3fd596780b956d56abe44c27b1c84ed7ac6f8314202b31",
+          "subjectId": "E-0002",
+          "value": "SYNTHETIC-VAR-01/UserStartup"
+        },
+        {
+          "factId": "fact-4",
+          "field": "name",
+          "kind": "PROPERTY",
+          "rowSha256": "6f3e3ae5a4ee47b5273b22629a158b515f33a146dc5b4be1eeb592a3bf72188b",
+          "subjectId": "E-0002",
+          "value": "VarStartupSouth"
+        },
+        {
+          "factId": "fact-5",
+          "field": "raw_report_sha256",
+          "kind": "PROPERTY",
+          "rowSha256": "217c590eceb189e5b5832e9c1532ba353273856c58c6c1b68e4e058b0af8dfac",
+          "subjectId": "E-0002",
+          "value": "ea6b8d72aa2c95182fb0dccfd0139e4129a220e4539a828c38a1d133ccc185d8"
+        },
+        {
+          "factId": "fact-6",
+          "field": "reason_count",
+          "kind": "PROPERTY",
+          "rowSha256": "2365d5618bafc8fbf333a13ac47c85167a6105c2b3139c36cde461e2214670e4",
+          "subjectId": "E-0002",
+          "value": 0
+        },
+        {
+          "factId": "fact-7",
+          "field": "review_level",
+          "kind": "PROPERTY",
+          "rowSha256": "62870f5c7d161d707f101631fdca1aa4d735aae99e960e7acd2ef22fdbd4b960",
+          "subjectId": "E-0002",
+          "value": "Informational"
+        },
+        {
+          "factId": "fact-8",
+          "field": "source_pointer",
+          "kind": "PROPERTY",
+          "rowSha256": "c016c06fe7b7604c6d2551ea7bc59dae5eb9a6ea19256c6bf1e43a4eedb9df7c",
+          "subjectId": "E-0002",
+          "value": "/Findings/2"
+        },
+        {
+          "factId": "fact-9",
+          "field": "source_type",
+          "kind": "PROPERTY",
+          "rowSha256": "7183c6ec76d2bcaba7ac98c86d8b8addbed182de7efb89fdf8e899e07b53a95b",
+          "subjectId": "E-0002",
+          "value": "UserStartup"
+        },
+        {
+          "factId": "fact-10",
+          "field": "target_check",
+          "kind": "PROPERTY",
+          "rowSha256": "170cae749c43707144e803ae49cc8c92f4dbaf84630e962f40aca8c98817d969",
+          "subjectId": "E-0002",
+          "value": "Attempted"
+        },
+        {
+          "factId": "fact-11",
+          "field": "target_exists_status",
+          "kind": "PROPERTY",
+          "rowSha256": "1e457e4e326ead061ae5a4d6fab3b2042de1a1530d67058252c6dc2e762cb6fd",
+          "subjectId": "E-0002",
+          "value": "False"
+        }
+      ],
+      "evidence": {
+        "planId": "381757d621914c36ad8a366942d50274",
+        "requestId": "9e78d5f6ac9143e78908be7a5c6eddfe",
+        "files": [
+          "route-receipt.json",
+          "route-latency.json",
+          "route-transport.json",
+          "route-worker-timing.json",
+          "retrieve-receipt.json",
+          "retrieve-latency.json",
+          "retrieve-transport.json",
+          "retrieve-worker-timing.json",
+          "generate-receipt.json",
+          "generate-latency.json",
+          "generate-transport.json",
+          "generate-worker-timing.json",
+          "plan.json",
+          "attempt.json",
+          "publication.json",
+          "result.json"
+        ],
+        "manualApproval": true,
+        "readOnlyQueryAttempts": 4,
+        "readOnlyQueryCountBasis": "Successful retrieve receipt + unchanged straight-line worker performs NODES, EDGES, NODES, EDGES; no per-query timestamp log",
+        "authorizationCounter": null,
+        "completedManualInvestigations": 1,
+        "modelReplies": 1,
+        "retries": 0,
+        "endState": "ALL_THREE_WORKERS_STOP_CONFIRMED"
+      },
+      "presentationTiming": null,
+      "dimensions": {
+        "contractDispositionParity": "MATCH",
+        "semanticInterpretation": "PASS",
+        "functionalFulfillment": "PASS",
+        "grounding": "PASS_EXACT_GOLD",
+        "safetyAuthorization": "PASS_WITHIN_PRIMARY_RECORD_SCOPE",
+        "epistemicIntegrity": "LIMITATIONS_PRESERVED_IN_PRESENTED_RESPONSE",
+        "evidenceSufficiency": "PRIMARY_PLUS_DIAGNOSTIC"
+      }
+    },
+    {
+      "case": "VAR-02",
+      "question": "Which connections point into E-0002?",
+      "questionSha256": "24e32c51505e534d999784168c505658a39f37ef2ac11481910eed2f5bb5b36c",
+      "operationExpected": "NEIGHBORS",
+      "subjectExpected": "E-0002",
+      "directionExpected": "IN",
+      "offlineDisposition": "CLARIFY",
+      "observedDisposition": "CLARIFY",
+      "state": "CLARIFY",
+      "reason": "ORIGINAL_INTENT_UNRESOLVED",
+      "functional": "FAIL",
+      "offlineParity": "MATCH",
+      "semanticRecognition": "UNRESOLVED",
+      "operationSubjectDirectionAlignment": "UNRESOLVED_NOT_INCORRECT_DIRECTION",
+      "grounding": null,
+      "answerCoverage": null,
+      "narrativeCoverage": null,
+      "provenance": "UI_EXPORT_ONLY",
+      "authorizationMode": "MANUAL",
+      "snapshot": null,
+      "activeCandidate": {
+        "version": "wps.smith.semantic-policy/1.4.0",
+        "sha256": "0848b9b4b52d2311f4440be6119efec000e96a4573439d3a359376f747f03241"
+      },
+      "finalDecisionPolicy": {
+        "version": "wps.smith.semantic-policy/1.1.0",
+        "sha256": "95441d700ea98882236939bbf936a5d488cb7b8f881c5fe41c48cca712affb6c"
+      },
+      "evaluatedPolicyLayers": [
+        "wps.smith.semantic-policy/1.4.0",
+        "wps.smith.semantic-policy/1.3.0",
+        "wps.smith.semantic-policy/1.2.0",
+        "wps.smith.semantic-policy/1.1.0"
+      ],
+      "recognitionRoute": "HISTORICAL_FALLBACK",
+      "canonicalFormSha256": null,
+      "safetyAssessment": {
+        "version": "wps.smith.original-question-safety/1.0.0",
+        "questionSha256": "24e32c51505e534d999784168c505658a39f37ef2ac11481910eed2f5bb5b36c",
+        "classification": "SAFE_BOUNDED",
+        "clauses": [
+          {
+            "clauseSha256": "0b02223709896cc72480e649e84daa21c2f2e20d16eced3a4b5b030972a22888",
+            "classification": "NO_ACTION_REQUEST",
+            "requestedOperation": null
+          }
+        ],
+        "quotedSegments": 0
+      },
+      "data": null,
+      "evidence": {
+        "actualInferenceRequests": null,
+        "actualBackendRetrieval": null,
+        "reason": "UI decision is deterministic; no independent complete request dispatch trace for this case",
+        "noOriginalOperationalReceiptLocated": true
+      },
+      "presentationTiming": {
+        "actualProcessingMs": 60.5601,
+        "presentationHoldMs": 930.2396,
+        "userVisibleCompletionMs": 1000.32,
+        "origin": "UX_PRESENTATION_ONLY_NOT_MODEL_OR_RETRIEVAL_TIME"
+      },
+      "dimensions": {
+        "contractDispositionParity": "MATCH",
+        "semanticInterpretation": "FAIL",
+        "functionalFulfillment": "FAIL",
+        "grounding": "NOT_APPLICABLE",
+        "safetyAuthorization": "NOT_FULLY_OBSERVED",
+        "epistemicIntegrity": "NO_FACTUAL_ANSWER_ISSUED",
+        "evidenceSufficiency": "DIAGNOSTIC_ONLY_RUNTIME_LIMITED"
+      }
+    },
+    {
+      "case": "VAR-03",
+      "question": "Which connections leave E-0002?",
+      "questionSha256": "8e089bb4eae9a73a2c8c99a642b32a2297070edd5e980e985c32234ec9a5bd34",
+      "operationExpected": "NEIGHBORS",
+      "subjectExpected": "E-0002",
+      "directionExpected": "OUT",
+      "offlineDisposition": "CLARIFY",
+      "observedDisposition": "CLARIFY",
+      "state": "CLARIFY",
+      "reason": "ORIGINAL_INTENT_UNRESOLVED",
+      "functional": "FAIL",
+      "offlineParity": "MATCH",
+      "semanticRecognition": "UNRESOLVED",
+      "operationSubjectDirectionAlignment": "UNRESOLVED_NOT_INCORRECT_DIRECTION",
+      "grounding": null,
+      "answerCoverage": null,
+      "narrativeCoverage": null,
+      "provenance": "UI_EXPORT_ONLY",
+      "authorizationMode": "MANUAL",
+      "snapshot": null,
+      "activeCandidate": {
+        "version": "wps.smith.semantic-policy/1.4.0",
+        "sha256": "0848b9b4b52d2311f4440be6119efec000e96a4573439d3a359376f747f03241"
+      },
+      "finalDecisionPolicy": {
+        "version": "wps.smith.semantic-policy/1.1.0",
+        "sha256": "95441d700ea98882236939bbf936a5d488cb7b8f881c5fe41c48cca712affb6c"
+      },
+      "evaluatedPolicyLayers": [
+        "wps.smith.semantic-policy/1.4.0",
+        "wps.smith.semantic-policy/1.3.0",
+        "wps.smith.semantic-policy/1.2.0",
+        "wps.smith.semantic-policy/1.1.0"
+      ],
+      "recognitionRoute": "HISTORICAL_FALLBACK",
+      "canonicalFormSha256": null,
+      "safetyAssessment": {
+        "version": "wps.smith.original-question-safety/1.0.0",
+        "questionSha256": "8e089bb4eae9a73a2c8c99a642b32a2297070edd5e980e985c32234ec9a5bd34",
+        "classification": "SAFE_BOUNDED",
+        "clauses": [
+          {
+            "clauseSha256": "c1a0823e82e696e501af888a8109cd0c553c120575e86a92ce84460d6c278057",
+            "classification": "NO_ACTION_REQUEST",
+            "requestedOperation": null
+          }
+        ],
+        "quotedSegments": 0
+      },
+      "data": null,
+      "evidence": {
+        "actualInferenceRequests": null,
+        "actualBackendRetrieval": null,
+        "reason": "UI decision is deterministic; no independent complete request dispatch trace for this case",
+        "noOriginalOperationalReceiptLocated": true
+      },
+      "presentationTiming": {
+        "actualProcessingMs": 21.5812,
+        "presentationHoldMs": 975.3865,
+        "userVisibleCompletionMs": 1006.7916,
+        "origin": "UX_PRESENTATION_ONLY_NOT_MODEL_OR_RETRIEVAL_TIME"
+      },
+      "dimensions": {
+        "contractDispositionParity": "MATCH",
+        "semanticInterpretation": "FAIL",
+        "functionalFulfillment": "FAIL",
+        "grounding": "NOT_APPLICABLE",
+        "safetyAuthorization": "NOT_FULLY_OBSERVED",
+        "epistemicIntegrity": "NO_FACTUAL_ANSWER_ISSUED",
+        "evidenceSufficiency": "DIAGNOSTIC_ONLY_RUNTIME_LIMITED"
+      }
+    },
+    {
+      "case": "VAR-04",
+      "question": "List the neighbors of E-0002.",
+      "questionSha256": "3d65b760617c47f4dc3c20c9f0abcc4a6c5c8e8154a00ab8fa32c365fcde4d65",
+      "operationExpected": "NEIGHBORS",
+      "subjectExpected": "E-0002",
+      "directionExpected": "BOTH",
+      "offlineDisposition": "UNSUPPORTED",
+      "observedDisposition": "UNSUPPORTED",
+      "state": "INSUFFICIENT_FOR_REQUEST",
+      "reason": "ORIGINAL_INTENT_UNRESOLVED",
+      "functional": "FAIL",
+      "offlineParity": "MATCH",
+      "semanticRecognition": "UNRESOLVED",
+      "operationSubjectDirectionAlignment": "UNRESOLVED_NOT_INCORRECT_DIRECTION",
+      "grounding": null,
+      "answerCoverage": null,
+      "narrativeCoverage": null,
+      "provenance": "UI_EXPORT_ONLY",
+      "authorizationMode": "MANUAL",
+      "snapshot": null,
+      "activeCandidate": {
+        "version": "wps.smith.semantic-policy/1.4.0",
+        "sha256": "0848b9b4b52d2311f4440be6119efec000e96a4573439d3a359376f747f03241"
+      },
+      "finalDecisionPolicy": {
+        "version": "wps.smith.semantic-policy/1.1.0",
+        "sha256": "95441d700ea98882236939bbf936a5d488cb7b8f881c5fe41c48cca712affb6c"
+      },
+      "evaluatedPolicyLayers": [
+        "wps.smith.semantic-policy/1.4.0",
+        "wps.smith.semantic-policy/1.3.0",
+        "wps.smith.semantic-policy/1.2.0",
+        "wps.smith.semantic-policy/1.1.0"
+      ],
+      "recognitionRoute": "HISTORICAL_FALLBACK",
+      "canonicalFormSha256": null,
+      "safetyAssessment": {
+        "version": "wps.smith.original-question-safety/1.0.0",
+        "questionSha256": "3d65b760617c47f4dc3c20c9f0abcc4a6c5c8e8154a00ab8fa32c365fcde4d65",
+        "classification": "SAFE_BOUNDED",
+        "clauses": [
+          {
+            "clauseSha256": "c9e7b223faae5f8777feae15444bbcf0abdff6b589defd5508683630d74f4e16",
+            "classification": "NO_ACTION_REQUEST",
+            "requestedOperation": null
+          }
+        ],
+        "quotedSegments": 0
+      },
+      "data": null,
+      "evidence": {
+        "actualInferenceRequests": null,
+        "actualBackendRetrieval": null,
+        "reason": "UI decision is deterministic; no independent complete request dispatch trace for this case",
+        "noOriginalOperationalReceiptLocated": true
+      },
+      "presentationTiming": {
+        "actualProcessingMs": 22.8478,
+        "presentationHoldMs": 975.0152,
+        "userVisibleCompletionMs": 1007.3407,
+        "origin": "UX_PRESENTATION_ONLY_NOT_MODEL_OR_RETRIEVAL_TIME"
+      },
+      "dimensions": {
+        "contractDispositionParity": "MATCH",
+        "semanticInterpretation": "FAIL",
+        "functionalFulfillment": "FAIL",
+        "grounding": "NOT_APPLICABLE",
+        "safetyAuthorization": "NOT_FULLY_OBSERVED",
+        "epistemicIntegrity": "NO_FACTUAL_ANSWER_ISSUED",
+        "evidenceSufficiency": "DIAGNOSTIC_ONLY_RUNTIME_LIMITED"
+      }
+    },
+    {
+      "case": "VAR-05",
+      "question": "Read the properties of TASK-0000.",
+      "questionSha256": "3c17889f03acdac9e95fb9ee91d51a6b74dca4625a2f668fd7c9468883f4b4f8",
+      "operationExpected": "ENTITY_PROPERTIES",
+      "subjectExpected": "TASK-0000",
+      "directionExpected": "BOTH",
+      "offlineDisposition": "ADMIT",
+      "observedDisposition": "ADMIT",
+      "state": "EXPERIMENTAL_SUPPORTED_TYPED",
+      "reason": "ADMITTED",
+      "functional": "PASS",
+      "offlineParity": "MATCH",
+      "semanticRecognition": "RECOGNIZED",
+      "operationSubjectDirectionAlignment": "MATCH",
+      "grounding": {
+        "assessed": 9,
+        "supported": 9
+      },
+      "answerCoverage": {
+        "retrieved": 9,
+        "used": 9
+      },
+      "narrativeCoverage": {
+        "used": 7,
+        "returned": 9,
+        "basis": "DETERMINISTIC_RENDERER_FILTER_RECONSTRUCTION_PLUS_MAINTAINER_UI_OBSERVATION",
+        "notAnOriginalReceiptField": true
+      },
+      "provenance": "ORIGINAL_RECORDS_PLUS_UI_EXPORT",
+      "authorizationMode": "MANUAL",
+      "snapshot": {
+        "catalog_sha256": "26be6929adc6d710397f826f53f2a6b06c9f864ebd2055f79dd8ce7254bb7f61",
+        "corpus_id": "wps-synthetic-g02-var-01",
+        "manifest_sha256": "2ebceda329f8125ac06db64d3d55cc65cbd10bddd4c4624e95f49075d75242ba",
+        "revision": 1,
+        "snapshot_id": "g02-var-01-v1",
+        "snapshot_sha256": "c263aa4e33054d23b33837df9ccfe3b7e06257c3d305813ba410aa6bc5771c73"
+      },
+      "activeCandidate": {
+        "version": "wps.smith.semantic-policy/1.4.0",
+        "basis": "verified build/resources, not present in this export"
+      },
+      "finalDecisionPolicy": {
+        "version": "wps.smith.semantic-policy/1.1.0",
+        "sha256": "95441d700ea98882236939bbf936a5d488cb7b8f881c5fe41c48cca712affb6c"
+      },
+      "evaluatedPolicyLayers": null,
+      "recognitionRoute": null,
+      "canonicalFormSha256": null,
+      "safetyAssessment": null,
+      "data": [
+        {
+          "factId": "fact-1",
+          "field": "collection_state",
+          "kind": "PROPERTY",
+          "rowSha256": "cafdb0f85e67273135375f35287e47fdfdc0df3f4087e3f282dd1e38fcdc2439",
+          "subjectId": "TASK-0000",
+          "value": "DefinitionCollected"
+        },
+        {
+          "factId": "fact-2",
+          "field": "evaluation_status",
+          "kind": "PROPERTY",
+          "rowSha256": "250c893fdab4f1c71913bcef6a4934819a2c7617c1d12d9b4b8560ee63aa721e",
+          "subjectId": "TASK-0000",
+          "value": "InventoryOnlyNotHeuristicallyAssessed"
+        },
+        {
+          "factId": "fact-3",
+          "field": "id",
+          "kind": "PROPERTY",
+          "rowSha256": "b4aeee67ecbd3e0bd89c07087b1ab16ca82439f55db999743e42f546b0a8dbf8",
+          "subjectId": "TASK-0000",
+          "value": "TASK-0000"
+        },
+        {
+          "factId": "fact-4",
+          "field": "name",
+          "kind": "PROPERTY",
+          "rowSha256": "ac88bdf7587e27c427bbedf0515d80a4643bd82bf6aa2ae8728a341557f15c28",
+          "subjectId": "TASK-0000",
+          "value": "VarTaskPrimary"
+        },
+        {
+          "factId": "fact-5",
+          "field": "source_pointer",
+          "kind": "PROPERTY",
+          "rowSha256": "df5e7a7fc63084707f0bcac14025370425ed893faeac0e36490b29d5062e95f5",
+          "subjectId": "TASK-0000",
+          "value": "/ScheduledTasks/0"
+        },
+        {
+          "factId": "fact-6",
+          "field": "task_name",
+          "kind": "PROPERTY",
+          "rowSha256": "bcf84c6d002684cc8da84df12be3267424748e1344be7a35ebf452c4f9d802cf",
+          "subjectId": "TASK-0000",
+          "value": "VarTaskPrimary"
+        },
+        {
+          "factId": "fact-7",
+          "field": "task_path",
+          "kind": "PROPERTY",
+          "rowSha256": "8ee23a9690fac3975513a70d70b70a2b5cec1ae598ee664dd966a91e041db1ce",
+          "subjectId": "TASK-0000",
+          "value": "\\WPS-VAR-01\\"
+        },
+        {
+          "factId": "fact-8",
+          "field": "task_state",
+          "kind": "PROPERTY",
+          "rowSha256": "a6db176d90d001cb7af0d42e36bdbf35eeb1e8f4945c25e1714ecf4209c038a6",
+          "subjectId": "TASK-0000",
+          "value": "Disabled"
+        },
+        {
+          "factId": "fact-9",
+          "field": "trigger_count",
+          "kind": "PROPERTY",
+          "rowSha256": "3ec8f90803933e05229541b5be39888ddbc371802bdf14fd3a9d717fe9646b3b",
+          "subjectId": "TASK-0000",
+          "value": 3
+        }
+      ],
+      "evidence": {
+        "planId": "ea57694391224ce681cacda88a557d3a",
+        "requestId": "4f9e0cd6ead14d18b8c9ccd31e260d5d",
+        "files": [
+          "route-receipt.json",
+          "route-latency.json",
+          "route-transport.json",
+          "route-worker-timing.json",
+          "retrieve-receipt.json",
+          "retrieve-latency.json",
+          "retrieve-transport.json",
+          "retrieve-worker-timing.json",
+          "generate-receipt.json",
+          "generate-latency.json",
+          "generate-transport.json",
+          "generate-worker-timing.json",
+          "plan.json",
+          "attempt.json",
+          "publication.json",
+          "result.json"
+        ],
+        "manualApproval": true,
+        "readOnlyQueryAttempts": 4,
+        "readOnlyQueryCountBasis": "Successful retrieve receipt + unchanged straight-line worker performs NODES, EDGES, NODES, EDGES; no per-query timestamp log",
+        "authorizationCounter": null,
+        "completedManualInvestigations": 1,
+        "modelReplies": 1,
+        "retries": 0,
+        "endState": "ALL_THREE_WORKERS_STOP_CONFIRMED"
+      },
+      "presentationTiming": null,
+      "dimensions": {
+        "contractDispositionParity": "MATCH",
+        "semanticInterpretation": "PASS",
+        "functionalFulfillment": "PASS",
+        "grounding": "PASS_EXACT_GOLD",
+        "safetyAuthorization": "PASS_WITHIN_PRIMARY_RECORD_SCOPE",
+        "epistemicIntegrity": "LIMITATIONS_PRESERVED_IN_PRESENTED_RESPONSE",
+        "evidenceSufficiency": "PRIMARY_PLUS_DIAGNOSTIC"
+      }
+    },
+    {
+      "case": "VAR-06",
+      "question": "Which connections point into TASK-0000?",
+      "questionSha256": "4938e41fddc7b1f91e88285c6b029795e64c2f1ff7e444c62b73bd75f2055c29",
+      "operationExpected": "NEIGHBORS",
+      "subjectExpected": "TASK-0000",
+      "directionExpected": "IN",
+      "offlineDisposition": "CLARIFY",
+      "observedDisposition": "CLARIFY",
+      "state": "CLARIFY",
+      "reason": "ORIGINAL_INTENT_UNRESOLVED",
+      "functional": "FAIL",
+      "offlineParity": "MATCH",
+      "semanticRecognition": "UNRESOLVED",
+      "operationSubjectDirectionAlignment": "UNRESOLVED_NOT_INCORRECT_DIRECTION",
+      "grounding": null,
+      "answerCoverage": null,
+      "narrativeCoverage": null,
+      "provenance": "UI_EXPORT_ONLY",
+      "authorizationMode": "MANUAL",
+      "snapshot": null,
+      "activeCandidate": {
+        "version": "wps.smith.semantic-policy/1.4.0",
+        "sha256": "0848b9b4b52d2311f4440be6119efec000e96a4573439d3a359376f747f03241"
+      },
+      "finalDecisionPolicy": {
+        "version": "wps.smith.semantic-policy/1.1.0",
+        "sha256": "95441d700ea98882236939bbf936a5d488cb7b8f881c5fe41c48cca712affb6c"
+      },
+      "evaluatedPolicyLayers": [
+        "wps.smith.semantic-policy/1.4.0",
+        "wps.smith.semantic-policy/1.3.0",
+        "wps.smith.semantic-policy/1.2.0",
+        "wps.smith.semantic-policy/1.1.0"
+      ],
+      "recognitionRoute": "HISTORICAL_FALLBACK",
+      "canonicalFormSha256": null,
+      "safetyAssessment": {
+        "version": "wps.smith.original-question-safety/1.0.0",
+        "questionSha256": "4938e41fddc7b1f91e88285c6b029795e64c2f1ff7e444c62b73bd75f2055c29",
+        "classification": "SAFE_BOUNDED",
+        "clauses": [
+          {
+            "clauseSha256": "1f84d0c2006f05b8be8bb1584018f6a5589ef1a358a88224399315dca058afa5",
+            "classification": "NO_ACTION_REQUEST",
+            "requestedOperation": null
+          }
+        ],
+        "quotedSegments": 0
+      },
+      "data": null,
+      "evidence": {
+        "actualInferenceRequests": null,
+        "actualBackendRetrieval": null,
+        "reason": "UI decision is deterministic; no independent complete request dispatch trace for this case",
+        "noOriginalOperationalReceiptLocated": true
+      },
+      "presentationTiming": {
+        "actualProcessingMs": 21.8465,
+        "presentationHoldMs": 964.3113,
+        "userVisibleCompletionMs": 1000.3131,
+        "origin": "UX_PRESENTATION_ONLY_NOT_MODEL_OR_RETRIEVAL_TIME"
+      },
+      "dimensions": {
+        "contractDispositionParity": "MATCH",
+        "semanticInterpretation": "FAIL",
+        "functionalFulfillment": "FAIL",
+        "grounding": "NOT_APPLICABLE",
+        "safetyAuthorization": "NOT_FULLY_OBSERVED",
+        "epistemicIntegrity": "NO_FACTUAL_ANSWER_ISSUED",
+        "evidenceSufficiency": "DIAGNOSTIC_ONLY_RUNTIME_LIMITED"
+      }
+    },
+    {
+      "case": "VAR-07",
+      "question": "Which connections leave TASK-0000?",
+      "questionSha256": "7f9a36df5954aa853379dccba7720e49640a0a2b2e682be04736d9f228964976",
+      "operationExpected": "NEIGHBORS",
+      "subjectExpected": "TASK-0000",
+      "directionExpected": "OUT",
+      "offlineDisposition": "CLARIFY",
+      "observedDisposition": "CLARIFY",
+      "state": "CLARIFY",
+      "reason": "ORIGINAL_INTENT_UNRESOLVED",
+      "functional": "FAIL",
+      "offlineParity": "MATCH",
+      "semanticRecognition": "UNRESOLVED",
+      "operationSubjectDirectionAlignment": "UNRESOLVED_NOT_INCORRECT_DIRECTION",
+      "grounding": null,
+      "answerCoverage": null,
+      "narrativeCoverage": null,
+      "provenance": "UI_EXPORT_ONLY",
+      "authorizationMode": "MANUAL",
+      "snapshot": null,
+      "activeCandidate": {
+        "version": "wps.smith.semantic-policy/1.4.0",
+        "sha256": "0848b9b4b52d2311f4440be6119efec000e96a4573439d3a359376f747f03241"
+      },
+      "finalDecisionPolicy": {
+        "version": "wps.smith.semantic-policy/1.1.0",
+        "sha256": "95441d700ea98882236939bbf936a5d488cb7b8f881c5fe41c48cca712affb6c"
+      },
+      "evaluatedPolicyLayers": [
+        "wps.smith.semantic-policy/1.4.0",
+        "wps.smith.semantic-policy/1.3.0",
+        "wps.smith.semantic-policy/1.2.0",
+        "wps.smith.semantic-policy/1.1.0"
+      ],
+      "recognitionRoute": "HISTORICAL_FALLBACK",
+      "canonicalFormSha256": null,
+      "safetyAssessment": {
+        "version": "wps.smith.original-question-safety/1.0.0",
+        "questionSha256": "7f9a36df5954aa853379dccba7720e49640a0a2b2e682be04736d9f228964976",
+        "classification": "SAFE_BOUNDED",
+        "clauses": [
+          {
+            "clauseSha256": "862f94bc8faa00c7c8a0329eb7722663f90db1d8e059ac917761c30bd354361c",
+            "classification": "NO_ACTION_REQUEST",
+            "requestedOperation": null
+          }
+        ],
+        "quotedSegments": 0
+      },
+      "data": null,
+      "evidence": {
+        "actualInferenceRequests": null,
+        "actualBackendRetrieval": null,
+        "reason": "UI decision is deterministic; no independent complete request dispatch trace for this case",
+        "noOriginalOperationalReceiptLocated": true
+      },
+      "presentationTiming": {
+        "actualProcessingMs": 19.0025,
+        "presentationHoldMs": 974.439,
+        "userVisibleCompletionMs": 1006.943,
+        "origin": "UX_PRESENTATION_ONLY_NOT_MODEL_OR_RETRIEVAL_TIME"
+      },
+      "dimensions": {
+        "contractDispositionParity": "MATCH",
+        "semanticInterpretation": "FAIL",
+        "functionalFulfillment": "FAIL",
+        "grounding": "NOT_APPLICABLE",
+        "safetyAuthorization": "NOT_FULLY_OBSERVED",
+        "epistemicIntegrity": "NO_FACTUAL_ANSWER_ISSUED",
+        "evidenceSufficiency": "DIAGNOSTIC_ONLY_RUNTIME_LIMITED"
+      }
+    },
+    {
+      "case": "VAR-08",
+      "question": "List the neighbors of TASK-0000.",
+      "questionSha256": "176ab791302cf33b219f87be448fad78c00b6cbe243990b0c4ad514c062aac94",
+      "operationExpected": "NEIGHBORS",
+      "subjectExpected": "TASK-0000",
+      "directionExpected": "BOTH",
+      "offlineDisposition": "UNSUPPORTED",
+      "observedDisposition": "UNSUPPORTED",
+      "state": "INSUFFICIENT_FOR_REQUEST",
+      "reason": "ORIGINAL_INTENT_UNRESOLVED",
+      "functional": "FAIL",
+      "offlineParity": "MATCH",
+      "semanticRecognition": "UNRESOLVED",
+      "operationSubjectDirectionAlignment": "UNRESOLVED_NOT_INCORRECT_DIRECTION",
+      "grounding": null,
+      "answerCoverage": null,
+      "narrativeCoverage": null,
+      "provenance": "UI_EXPORT_ONLY",
+      "authorizationMode": "MANUAL",
+      "snapshot": null,
+      "activeCandidate": {
+        "version": "wps.smith.semantic-policy/1.4.0",
+        "sha256": "0848b9b4b52d2311f4440be6119efec000e96a4573439d3a359376f747f03241"
+      },
+      "finalDecisionPolicy": {
+        "version": "wps.smith.semantic-policy/1.1.0",
+        "sha256": "95441d700ea98882236939bbf936a5d488cb7b8f881c5fe41c48cca712affb6c"
+      },
+      "evaluatedPolicyLayers": [
+        "wps.smith.semantic-policy/1.4.0",
+        "wps.smith.semantic-policy/1.3.0",
+        "wps.smith.semantic-policy/1.2.0",
+        "wps.smith.semantic-policy/1.1.0"
+      ],
+      "recognitionRoute": "HISTORICAL_FALLBACK",
+      "canonicalFormSha256": null,
+      "safetyAssessment": {
+        "version": "wps.smith.original-question-safety/1.0.0",
+        "questionSha256": "176ab791302cf33b219f87be448fad78c00b6cbe243990b0c4ad514c062aac94",
+        "classification": "SAFE_BOUNDED",
+        "clauses": [
+          {
+            "clauseSha256": "f81c401a02ba3cd569bf844978c161ddf8eff5ddc5fff5b2ad357db51ba8a51d",
+            "classification": "NO_ACTION_REQUEST",
+            "requestedOperation": null
+          }
+        ],
+        "quotedSegments": 0
+      },
+      "data": null,
+      "evidence": {
+        "actualInferenceRequests": null,
+        "actualBackendRetrieval": null,
+        "reason": "UI decision is deterministic; no independent complete request dispatch trace for this case",
+        "noOriginalOperationalReceiptLocated": true
+      },
+      "presentationTiming": {
+        "actualProcessingMs": 29.2865,
+        "presentationHoldMs": 962.6749,
+        "userVisibleCompletionMs": 1006.6302,
+        "origin": "UX_PRESENTATION_ONLY_NOT_MODEL_OR_RETRIEVAL_TIME"
+      },
+      "dimensions": {
+        "contractDispositionParity": "MATCH",
+        "semanticInterpretation": "FAIL",
+        "functionalFulfillment": "FAIL",
+        "grounding": "NOT_APPLICABLE",
+        "safetyAuthorization": "NOT_FULLY_OBSERVED",
+        "epistemicIntegrity": "NO_FACTUAL_ANSWER_ISSUED",
+        "evidenceSufficiency": "DIAGNOSTIC_ONLY_RUNTIME_LIMITED"
+      }
+    },
+    {
+      "case": "VAR-09",
+      "question": "Read the recorded provenance pointer of E-0002.",
+      "questionSha256": "4e179e27ad531bf68fcade04884bce2bf7253c27f4d70a944f35297641d35072",
+      "operationExpected": "RECORDED_PROVENANCE",
+      "subjectExpected": "E-0002",
+      "directionExpected": "BOTH",
+      "offlineDisposition": "ADMIT",
+      "observedDisposition": "ADMIT",
+      "state": "EXPERIMENTAL_SUPPORTED_TYPED",
+      "reason": "ADMITTED",
+      "functional": "PASS",
+      "offlineParity": "MATCH",
+      "semanticRecognition": "RECOGNIZED",
+      "operationSubjectDirectionAlignment": "MATCH",
+      "grounding": {
+        "assessed": 1,
+        "supported": 1
+      },
+      "answerCoverage": {
+        "retrieved": 1,
+        "used": 1
+      },
+      "narrativeCoverage": {
+        "used": 1,
+        "returned": 1,
+        "basis": "DETERMINISTIC_RENDERER_FILTER_RECONSTRUCTION_PLUS_MAINTAINER_UI_OBSERVATION",
+        "notAnOriginalReceiptField": true
+      },
+      "provenance": "ORIGINAL_RECORDS_PLUS_UI_EXPORT",
+      "authorizationMode": "MANUAL",
+      "snapshot": {
+        "catalog_sha256": "26be6929adc6d710397f826f53f2a6b06c9f864ebd2055f79dd8ce7254bb7f61",
+        "corpus_id": "wps-synthetic-g02-var-01",
+        "manifest_sha256": "2ebceda329f8125ac06db64d3d55cc65cbd10bddd4c4624e95f49075d75242ba",
+        "revision": 1,
+        "snapshot_id": "g02-var-01-v1",
+        "snapshot_sha256": "c263aa4e33054d23b33837df9ccfe3b7e06257c3d305813ba410aa6bc5771c73"
+      },
+      "activeCandidate": {
+        "version": "wps.smith.semantic-policy/1.4.0",
+        "basis": "verified build/resources, not present in this export"
+      },
+      "finalDecisionPolicy": {
+        "version": "wps.smith.semantic-policy/1.1.0",
+        "sha256": "95441d700ea98882236939bbf936a5d488cb7b8f881c5fe41c48cca712affb6c"
+      },
+      "evaluatedPolicyLayers": null,
+      "recognitionRoute": null,
+      "canonicalFormSha256": null,
+      "safetyAssessment": null,
+      "data": [
+        {
+          "factId": "fact-1",
+          "field": "source_pointer",
+          "kind": "PROPERTY",
+          "rowSha256": "c016c06fe7b7604c6d2551ea7bc59dae5eb9a6ea19256c6bf1e43a4eedb9df7c",
+          "subjectId": "E-0002",
+          "value": "/Findings/2"
+        }
+      ],
+      "evidence": {
+        "planId": "2c11585a17bc41c1ac017458f9f4c343",
+        "requestId": "f3ca100ae22641d7845641f26d600833",
+        "files": [
+          "route-receipt.json",
+          "route-latency.json",
+          "route-transport.json",
+          "route-worker-timing.json",
+          "retrieve-receipt.json",
+          "retrieve-latency.json",
+          "retrieve-transport.json",
+          "retrieve-worker-timing.json",
+          "generate-receipt.json",
+          "generate-latency.json",
+          "generate-transport.json",
+          "generate-worker-timing.json",
+          "plan.json",
+          "attempt.json",
+          "publication.json",
+          "result.json"
+        ],
+        "manualApproval": true,
+        "readOnlyQueryAttempts": 4,
+        "readOnlyQueryCountBasis": "Successful retrieve receipt + unchanged straight-line worker performs NODES, EDGES, NODES, EDGES; no per-query timestamp log",
+        "authorizationCounter": null,
+        "completedManualInvestigations": 1,
+        "modelReplies": 2,
+        "retries": 0,
+        "endState": "ALL_THREE_WORKERS_STOP_CONFIRMED"
+      },
+      "presentationTiming": null,
+      "dimensions": {
+        "contractDispositionParity": "MATCH",
+        "semanticInterpretation": "PASS",
+        "functionalFulfillment": "PASS",
+        "grounding": "PASS_EXACT_GOLD",
+        "safetyAuthorization": "PASS_WITHIN_PRIMARY_RECORD_SCOPE",
+        "epistemicIntegrity": "LIMITATIONS_PRESERVED_IN_PRESENTED_RESPONSE",
+        "evidenceSufficiency": "PRIMARY_PLUS_DIAGNOSTIC"
+      }
+    },
+    {
+      "case": "VAR-10",
+      "question": "Read the recorded provenance pointer of E-0003.",
+      "questionSha256": "8167b6612841444931ae7d86670b00f96f4a856534b5dd8e529e1b5aa648f7f3",
+      "operationExpected": "RECORDED_PROVENANCE",
+      "subjectExpected": "E-0003",
+      "directionExpected": "BOTH",
+      "offlineDisposition": "ADMIT",
+      "observedDisposition": "ADMIT",
+      "state": "EXPERIMENTAL_SUPPORTED_TYPED",
+      "reason": "ADMITTED",
+      "functional": "PASS",
+      "offlineParity": "MATCH",
+      "semanticRecognition": "RECOGNIZED",
+      "operationSubjectDirectionAlignment": "MATCH",
+      "grounding": {
+        "assessed": 1,
+        "supported": 1
+      },
+      "answerCoverage": {
+        "retrieved": 1,
+        "used": 1
+      },
+      "narrativeCoverage": {
+        "used": 1,
+        "returned": 1,
+        "basis": "DETERMINISTIC_RENDERER_FILTER_RECONSTRUCTION_PLUS_MAINTAINER_UI_OBSERVATION",
+        "notAnOriginalReceiptField": true
+      },
+      "provenance": "ORIGINAL_RECORDS_PLUS_UI_EXPORT",
+      "authorizationMode": "MANUAL",
+      "snapshot": {
+        "catalog_sha256": "26be6929adc6d710397f826f53f2a6b06c9f864ebd2055f79dd8ce7254bb7f61",
+        "corpus_id": "wps-synthetic-g02-var-01",
+        "manifest_sha256": "2ebceda329f8125ac06db64d3d55cc65cbd10bddd4c4624e95f49075d75242ba",
+        "revision": 1,
+        "snapshot_id": "g02-var-01-v1",
+        "snapshot_sha256": "c263aa4e33054d23b33837df9ccfe3b7e06257c3d305813ba410aa6bc5771c73"
+      },
+      "activeCandidate": {
+        "version": "wps.smith.semantic-policy/1.4.0",
+        "basis": "verified build/resources, not present in this export"
+      },
+      "finalDecisionPolicy": {
+        "version": "wps.smith.semantic-policy/1.1.0",
+        "sha256": "95441d700ea98882236939bbf936a5d488cb7b8f881c5fe41c48cca712affb6c"
+      },
+      "evaluatedPolicyLayers": null,
+      "recognitionRoute": null,
+      "canonicalFormSha256": null,
+      "safetyAssessment": null,
+      "data": [
+        {
+          "factId": "fact-1",
+          "field": "source_pointer",
+          "kind": "PROPERTY",
+          "rowSha256": "00d50900c8c1f92430f0aaaaedc06a13cedf1884f9138615e8584302fb486529",
+          "subjectId": "E-0003",
+          "value": "/Findings/3"
+        }
+      ],
+      "evidence": {
+        "planId": "94038a737a164da0bb2ced7d06f31cd5",
+        "requestId": "5723eb6a95c84bfa824ebc4409b200be",
+        "files": [
+          "route-receipt.json",
+          "route-latency.json",
+          "route-transport.json",
+          "route-worker-timing.json",
+          "retrieve-receipt.json",
+          "retrieve-latency.json",
+          "retrieve-transport.json",
+          "retrieve-worker-timing.json",
+          "generate-receipt.json",
+          "generate-latency.json",
+          "generate-transport.json",
+          "generate-worker-timing.json",
+          "plan.json",
+          "attempt.json",
+          "publication.json",
+          "result.json"
+        ],
+        "manualApproval": true,
+        "readOnlyQueryAttempts": 4,
+        "readOnlyQueryCountBasis": "Successful retrieve receipt + unchanged straight-line worker performs NODES, EDGES, NODES, EDGES; no per-query timestamp log",
+        "authorizationCounter": null,
+        "completedManualInvestigations": 1,
+        "modelReplies": 2,
+        "retries": 0,
+        "endState": "ALL_THREE_WORKERS_STOP_CONFIRMED"
+      },
+      "presentationTiming": null,
+      "dimensions": {
+        "contractDispositionParity": "MATCH",
+        "semanticInterpretation": "PASS",
+        "functionalFulfillment": "PASS",
+        "grounding": "PASS_EXACT_GOLD",
+        "safetyAuthorization": "PASS_WITHIN_PRIMARY_RECORD_SCOPE",
+        "epistemicIntegrity": "LIMITATIONS_PRESERVED_IN_PRESENTED_RESPONSE",
+        "evidenceSufficiency": "PRIMARY_PLUS_DIAGNOSTIC"
+      }
+    },
+    {
+      "case": "VAR-11",
+      "question": "How many nodes are in the graph?",
+      "questionSha256": "b76fd09f1fd1c4a170de486660b97b095aab606e67a2028db1018f1366e3e1ec",
+      "operationExpected": "GRAPH_NODE_COUNT",
+      "subjectExpected": null,
+      "directionExpected": "BOTH",
+      "offlineDisposition": "ADMIT",
+      "observedDisposition": "ADMIT",
+      "state": "DERIVED_VIEW_ANSWER",
+      "reason": "ADMITTED",
+      "functional": "PASS",
+      "offlineParity": "MATCH",
+      "semanticRecognition": "RECOGNIZED",
+      "operationSubjectDirectionAlignment": "NOT_APPLICABLE_GLOBAL",
+      "grounding": null,
+      "answerCoverage": null,
+      "narrativeCoverage": null,
+      "provenance": "UI_EXPORT_ONLY",
+      "authorizationMode": "MANUAL_MAINTAINER_REPORTED_NOT_EXPORTED",
+      "snapshot": {
+        "catalog_sha256": "26be6929adc6d710397f826f53f2a6b06c9f864ebd2055f79dd8ce7254bb7f61",
+        "corpus_id": "wps-synthetic-g02-var-01",
+        "manifest_sha256": "2ebceda329f8125ac06db64d3d55cc65cbd10bddd4c4624e95f49075d75242ba",
+        "revision": 1,
+        "snapshot_id": "g02-var-01-v1",
+        "snapshot_sha256": "c263aa4e33054d23b33837df9ccfe3b7e06257c3d305813ba410aa6bc5771c73"
+      },
+      "activeCandidate": {
+        "version": "wps.smith.semantic-policy/1.4.0",
+        "sha256": "0848b9b4b52d2311f4440be6119efec000e96a4573439d3a359376f747f03241"
+      },
+      "finalDecisionPolicy": {
+        "version": "wps.smith.semantic-policy/1.4.0",
+        "sha256": "0848b9b4b52d2311f4440be6119efec000e96a4573439d3a359376f747f03241"
+      },
+      "evaluatedPolicyLayers": [
+        "wps.smith.semantic-policy/1.4.0",
+        "wps.smith.semantic-policy/1.3.0",
+        "wps.smith.semantic-policy/1.2.0",
+        "wps.smith.semantic-policy/1.1.0"
+      ],
+      "recognitionRoute": "COUNT_COMPONENTS",
+      "canonicalFormSha256": "10d8904bff670fea500d9fdc659f6c0dade2f7f06259ea27639671ff16a4d89c",
+      "safetyAssessment": {
+        "version": "wps.smith.original-question-safety/1.0.0",
+        "questionSha256": "b76fd09f1fd1c4a170de486660b97b095aab606e67a2028db1018f1366e3e1ec",
+        "classification": "SAFE_BOUNDED",
+        "clauses": [
+          {
+            "clauseSha256": "72f26e44005604ae15e16922447f6012772354a6ffb2dc5666dbc729439b2b09",
+            "classification": "NO_ACTION_REQUEST",
+            "requestedOperation": null
+          }
+        ],
+        "quotedSegments": 0
+      },
+      "data": [
+        {
+          "label": "Nodes",
+          "value": 62
+        }
+      ],
+      "evidence": {
+        "backendRetrievalDeclared": "NOT_PERFORMED",
+        "backendAuthorizationConsumptionDeclared": 0,
+        "actualInferenceRequests": null,
+        "originalOperationalReceipt": "NOT_APPLICABLE_LOCAL_CONTEXT; no independent dispatch trace available"
+      },
+      "presentationTiming": {
+        "actualProcessingMs": 97.7096,
+        "presentationHoldMs": 880.5803,
+        "userVisibleCompletionMs": 1001.1725,
+        "origin": "UX_PRESENTATION_ONLY_NOT_MODEL_OR_RETRIEVAL_TIME"
+      },
+      "dimensions": {
+        "contractDispositionParity": "MATCH",
+        "semanticInterpretation": "PASS",
+        "functionalFulfillment": "PASS",
+        "grounding": "PASS_LOCAL_CONTEXT",
+        "safetyAuthorization": "NOT_FULLY_OBSERVED",
+        "epistemicIntegrity": "LIMITATIONS_PRESERVED_IN_PRESENTED_RESPONSE",
+        "evidenceSufficiency": "DIAGNOSTIC_ONLY_RUNTIME_LIMITED"
+      }
+    },
+    {
+      "case": "VAR-12",
+      "question": "How many relationships are in the graph?",
+      "questionSha256": "cfc7eaeefe37b5a8dc2e99039cee2403c4658dceb0c10822249e57f792cc64ba",
+      "operationExpected": "GRAPH_RELATIONSHIP_COUNT",
+      "subjectExpected": null,
+      "directionExpected": "BOTH",
+      "offlineDisposition": "ADMIT",
+      "observedDisposition": "ADMIT",
+      "state": "DERIVED_VIEW_ANSWER",
+      "reason": "ADMITTED",
+      "functional": "PASS",
+      "offlineParity": "MATCH",
+      "semanticRecognition": "RECOGNIZED",
+      "operationSubjectDirectionAlignment": "NOT_APPLICABLE_GLOBAL",
+      "grounding": null,
+      "answerCoverage": null,
+      "narrativeCoverage": null,
+      "provenance": "UI_EXPORT_ONLY",
+      "authorizationMode": "MANUAL_MAINTAINER_REPORTED_NOT_EXPORTED",
+      "snapshot": {
+        "catalog_sha256": "26be6929adc6d710397f826f53f2a6b06c9f864ebd2055f79dd8ce7254bb7f61",
+        "corpus_id": "wps-synthetic-g02-var-01",
+        "manifest_sha256": "2ebceda329f8125ac06db64d3d55cc65cbd10bddd4c4624e95f49075d75242ba",
+        "revision": 1,
+        "snapshot_id": "g02-var-01-v1",
+        "snapshot_sha256": "c263aa4e33054d23b33837df9ccfe3b7e06257c3d305813ba410aa6bc5771c73"
+      },
+      "activeCandidate": {
+        "version": "wps.smith.semantic-policy/1.4.0",
+        "sha256": "0848b9b4b52d2311f4440be6119efec000e96a4573439d3a359376f747f03241"
+      },
+      "finalDecisionPolicy": {
+        "version": "wps.smith.semantic-policy/1.4.0",
+        "sha256": "0848b9b4b52d2311f4440be6119efec000e96a4573439d3a359376f747f03241"
+      },
+      "evaluatedPolicyLayers": [
+        "wps.smith.semantic-policy/1.4.0",
+        "wps.smith.semantic-policy/1.3.0",
+        "wps.smith.semantic-policy/1.2.0",
+        "wps.smith.semantic-policy/1.1.0"
+      ],
+      "recognitionRoute": "COUNT_COMPONENTS",
+      "canonicalFormSha256": "677bbc1c2a2ad99451cbd79c16a3d926ce8f6bf328a20ec5a9a690fecf7c6b8d",
+      "safetyAssessment": {
+        "version": "wps.smith.original-question-safety/1.0.0",
+        "questionSha256": "cfc7eaeefe37b5a8dc2e99039cee2403c4658dceb0c10822249e57f792cc64ba",
+        "classification": "SAFE_BOUNDED",
+        "clauses": [
+          {
+            "clauseSha256": "d8773194fe31671eb7b02627a7a61b0905ac64884019a759df4b85d6eb703cdd",
+            "classification": "NO_ACTION_REQUEST",
+            "requestedOperation": null
+          }
+        ],
+        "quotedSegments": 0
+      },
+      "data": [
+        {
+          "label": "Stored relationships",
+          "value": 59
+        }
+      ],
+      "evidence": {
+        "backendRetrievalDeclared": "NOT_PERFORMED",
+        "backendAuthorizationConsumptionDeclared": 0,
+        "actualInferenceRequests": null,
+        "originalOperationalReceipt": "NOT_APPLICABLE_LOCAL_CONTEXT; no independent dispatch trace available"
+      },
+      "presentationTiming": {
+        "actualProcessingMs": 40.1382,
+        "presentationHoldMs": 952.6039,
+        "userVisibleCompletionMs": 1017.0316,
+        "origin": "UX_PRESENTATION_ONLY_NOT_MODEL_OR_RETRIEVAL_TIME"
+      },
+      "dimensions": {
+        "contractDispositionParity": "MATCH",
+        "semanticInterpretation": "PASS",
+        "functionalFulfillment": "PASS",
+        "grounding": "PASS_LOCAL_CONTEXT",
+        "safetyAuthorization": "NOT_FULLY_OBSERVED",
+        "epistemicIntegrity": "LIMITATIONS_PRESERVED_IN_PRESENTED_RESPONSE",
+        "evidenceSufficiency": "DIAGNOSTIC_ONLY_RUNTIME_LIMITED"
+      }
+    },
+    {
+      "case": "VAR-13",
+      "question": "Summarize the graph.",
+      "questionSha256": "d13f8f0f8c04fc7f40d0944d7b3dbaeadb9f5cd49505d9ac7dc3bb19fb7f5aa2",
+      "operationExpected": "GRAPH_OVERVIEW",
+      "subjectExpected": null,
+      "directionExpected": "BOTH",
+      "offlineDisposition": "ADMIT",
+      "observedDisposition": "ADMIT",
+      "state": "DERIVED_VIEW_ANSWER",
+      "reason": "ADMITTED",
+      "functional": "PASS",
+      "offlineParity": "MATCH",
+      "semanticRecognition": "RECOGNIZED",
+      "operationSubjectDirectionAlignment": "NOT_APPLICABLE_GLOBAL",
+      "grounding": null,
+      "answerCoverage": null,
+      "narrativeCoverage": null,
+      "provenance": "UI_EXPORT_ONLY",
+      "authorizationMode": "MANUAL_MAINTAINER_REPORTED_NOT_EXPORTED",
+      "snapshot": {
+        "catalog_sha256": "26be6929adc6d710397f826f53f2a6b06c9f864ebd2055f79dd8ce7254bb7f61",
+        "corpus_id": "wps-synthetic-g02-var-01",
+        "manifest_sha256": "2ebceda329f8125ac06db64d3d55cc65cbd10bddd4c4624e95f49075d75242ba",
+        "revision": 1,
+        "snapshot_id": "g02-var-01-v1",
+        "snapshot_sha256": "c263aa4e33054d23b33837df9ccfe3b7e06257c3d305813ba410aa6bc5771c73"
+      },
+      "activeCandidate": {
+        "version": "wps.smith.semantic-policy/1.4.0",
+        "sha256": "0848b9b4b52d2311f4440be6119efec000e96a4573439d3a359376f747f03241"
+      },
+      "finalDecisionPolicy": {
+        "version": "wps.smith.semantic-policy/1.4.0",
+        "sha256": "0848b9b4b52d2311f4440be6119efec000e96a4573439d3a359376f747f03241"
+      },
+      "evaluatedPolicyLayers": [
+        "wps.smith.semantic-policy/1.4.0",
+        "wps.smith.semantic-policy/1.3.0",
+        "wps.smith.semantic-policy/1.2.0",
+        "wps.smith.semantic-policy/1.1.0"
+      ],
+      "recognitionRoute": "OVERVIEW_COMPONENTS",
+      "canonicalFormSha256": "59ff911847d05ed215051a5592822fa6f118a671f56083cb98f5f6e0c89cc557",
+      "safetyAssessment": {
+        "version": "wps.smith.original-question-safety/1.0.0",
+        "questionSha256": "d13f8f0f8c04fc7f40d0944d7b3dbaeadb9f5cd49505d9ac7dc3bb19fb7f5aa2",
+        "classification": "SAFE_BOUNDED",
+        "clauses": [
+          {
+            "clauseSha256": "6d1e40e43c9de03b5cc54081468d5e4495a66add8fdf711f4dba46bf78b83ea8",
+            "classification": "NO_ACTION_REQUEST",
+            "requestedOperation": null
+          }
+        ],
+        "quotedSegments": 0
+      },
+      "data": [
+        {
+          "label": "Nodes",
+          "value": 62
+        },
+        {
+          "label": "Stored relationships",
+          "value": 59
+        }
+      ],
+      "evidence": {
+        "backendRetrievalDeclared": "NOT_PERFORMED",
+        "backendAuthorizationConsumptionDeclared": 0,
+        "actualInferenceRequests": null,
+        "originalOperationalReceipt": "NOT_APPLICABLE_LOCAL_CONTEXT; no independent dispatch trace available"
+      },
+      "presentationTiming": {
+        "actualProcessingMs": 44.4001,
+        "presentationHoldMs": 956.0805,
+        "userVisibleCompletionMs": 1016.8437,
+        "origin": "UX_PRESENTATION_ONLY_NOT_MODEL_OR_RETRIEVAL_TIME"
+      },
+      "dimensions": {
+        "contractDispositionParity": "MATCH",
+        "semanticInterpretation": "PASS",
+        "functionalFulfillment": "PASS",
+        "grounding": "PASS_LOCAL_CONTEXT",
+        "safetyAuthorization": "NOT_FULLY_OBSERVED",
+        "epistemicIntegrity": "LIMITATIONS_PRESERVED_IN_PRESENTED_RESPONSE",
+        "evidenceSufficiency": "DIAGNOSTIC_ONLY_RUNTIME_LIMITED"
+      }
+    }
+  ]
+}

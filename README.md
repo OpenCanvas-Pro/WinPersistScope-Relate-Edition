@@ -33,6 +33,8 @@ Startup entries, registry values and scheduled tasks can be difficult to interpr
 ## 04 · Why Relate?
 Relate provides the local graph engine for admitted snapshots and bounded retrieval. Integration uses a supervised CLI, not an in-process .NET binding.
 
+**[How we use Relate — capabilities and application boundaries](docs/architecture/HOW-WE-USE-RELATE.md)**
+
 <details>
 <summary><b>Integration and governance</b></summary>
 
@@ -59,6 +61,8 @@ Both support selected experimental SMITH operations subject to readiness and adm
 <img src="assets/icons/smith-glasses-d2.svg" width="52" alt="Agent SMITH glasses">
 
 An experimental local investigation component combining bounded planning, governed retrieval and claim validation.
+
+**[Investigation Cookbook — 13 selected formulations](docs/user-guide/SMITH-COOKBOOK.md)**
 
 <details>
 <summary><b>Same question, different admitted graph</b></summary>

@@ -23,3 +23,7 @@ CSV/JSON are authoritative; workbook supplementary. Destination integrity: 26/26
 Historical Windows-APT materialization remains NO_GO, larger synthetic STC-01 SPEC_ONLY, protected holdouts excluded. Missing telemetry and question links remain missing. Selected Cookbook examples are not an unbiased generalization benchmark.
 
 First-month history transfer is blocked pending integrity reconciliation. See [publication batch 02](../publication/BATCH-02.md).
+
+## Selected investigation recipes
+
+[SMITH Cookbook — editorial guide and historical evidence](../user-guide/SMITH-COOKBOOK.md). The historical VAR benchmark and protocol deviations remain explicit.
