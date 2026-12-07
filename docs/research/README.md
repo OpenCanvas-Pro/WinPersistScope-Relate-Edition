@@ -16,7 +16,7 @@ These are recovered coverage indicators, not independent trials or inference cal
 - [Execution matrix CSV](../relate-edition/research/agent-smith/SMITH-MASTER-EVALUATION/MASTER-EXECUTION-MATRIX.csv)
 - [Original manifest](../relate-edition/research/agent-smith/SMITH-MASTER-EVALUATION/SHA256SUMS.json)
 
-CSV/JSON are authoritative; workbook supplementary. Full transfer verification and disclosure review pending. Historical references to other source documents will be resolved in later batches.
+CSV/JSON are authoritative; workbook supplementary. Destination integrity: 26/26 manifest entries matched SHA-256; the manifest itself matches the source payload. Disclosure review remains pending. Historical references to other source documents will be resolved in later batches.
 
 ## Boundaries
 

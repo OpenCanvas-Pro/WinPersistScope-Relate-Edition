@@ -81,7 +81,7 @@ Historical consolidation: **797 distinct textual questions**, **3,246 heterogene
 <details>
 <summary><b>Methodology, negative results and reproducibility</b></summary>
 
-These counts are recovered coverage, not independent model calls or experiments. Historical NO_GO outcomes, missing telemetry and protected holdouts remain distinct. See [research overview](docs/research/README.md). Complete artifact publication is pending review.
+These counts are recovered coverage, not independent model calls or experiments. Historical NO_GO outcomes, missing telemetry and protected holdouts remain distinct. See [research overview](docs/research/README.md). The [Master Evaluation review copy](docs/relate-edition/research/agent-smith/SMITH-MASTER-EVALUATION/README.md) includes the original workbook, matrices and manifest (26/26 files verified against the original SHA-256 manifest). Public release remains pending disclosure review.
 
 </details>
 

@@ -26,7 +26,7 @@ G02 expected recorded task: SyntheticTask, Ready, one trigger. Inspect Supportin
 Neither task is a malware verdict.
 
 ## D — Verify
-Read the [research overview](docs/research/README.md) and [architecture](docs/architecture/README.md). Original artifacts and reproduction instructions will be linked after review. Negative results and limitations accompany successes.
+Read the [research overview](docs/research/README.md) and [architecture](docs/architecture/README.md). The [Master Evaluation review copy](docs/relate-edition/research/agent-smith/SMITH-MASTER-EVALUATION/README.md), including its [workbook](docs/relate-edition/research/agent-smith/SMITH-MASTER-EVALUATION/MASTER-EVALUATION-WORKBOOK.xlsx), is available in this private review branch. Reproduction instructions and public release remain pending. Negative results and limitations accompany successes.
 
 No real endpoint report or cloud AI key is required for these intended synthetic scenarios. Do not bypass Windows security controls to run an unqualified package.
 
