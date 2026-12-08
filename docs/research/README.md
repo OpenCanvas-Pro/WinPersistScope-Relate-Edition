@@ -27,3 +27,7 @@ First-month history transfer is blocked pending integrity reconciliation. See [p
 ## Selected investigation recipes
 
 [SMITH Cookbook — editorial guide and historical evidence](../user-guide/SMITH-COOKBOOK.md). The historical VAR benchmark and protocol deviations remain explicit.
+
+## Scientific literature
+
+[Historical literature review and reference index](literature/README.md) — 24 selected works and reference documents; non-systematic Stage 3 research, distinct from product evaluation.
