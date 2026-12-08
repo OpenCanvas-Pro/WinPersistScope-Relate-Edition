@@ -81,7 +81,7 @@ D-002 maintainer observations displayed 9/9 claims validated, 9/9 answer coverag
 
 ## 07 · Scientific validation
 
-[Scientific literature and technical references](docs/research/literature/README.md) — historical research foundation (24 selected works and reference documents; non-systematic review).
+[Foundational research report](docs/research/literature/RESEARCH-REPORT.md) · [BibTeX](docs/research/literature/references.bib) — historical research foundation: 24 selected works/documents and 60 technical references; non-systematic review.
 Historical consolidation: **797 distinct textual questions**, **3,246 heterogeneous evaluation records**, **51 artifact/phase groups** and **622 consulted content sources**. The publication-designated subset contains 424 questions and 591 records.
 
 <details>

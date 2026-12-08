@@ -24,4 +24,4 @@ First-month history transfer remains blocked pending integrity reconciliation; d
 
 ## Scientific literature
 
-[Historical literature review and reference index](literature/README.md) — 24 selected works and reference documents; non-systematic Stage 3 research, distinct from product evaluation.
+[Foundational research report](literature/RESEARCH-REPORT.md) · [BibTeX bibliography](literature/references.bib) — consolidated Stage 6 historical research, 24 selected works/documents and 60 technical references; non-systematic review, distinct from product evaluation.
