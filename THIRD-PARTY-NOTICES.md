@@ -1,5 +1,54 @@
-# Third-party notices — pending inventory
+# Third-Party Notices
 
-Not a complete redistribution notice. Packaging must verify versions, actual distributed artifacts, license texts and redistribution conditions for Relate 1.2.0, .NET/WPF, Python, MSAGL, Ollama and optional Gemma. Verify Relate's version-specific terms and model licensing independently.
+WinPersistScope Relate Edition, developed by OpenCanvas Pro, incorporates and interoperates with independent technologies that support its local graph investigation and AI-assisted capabilities.
 
-The [original MIT notice](licenses/ORIGINAL-WPS-MIT.txt) is retained. The existing organizational [LICENSE](LICENSE) remains unchanged; ownership and attribution must be reviewed before source transfer.
+## Core Technologies
+
+### Relate by Neo4j
+
+- **Role:** Local embedded graph database engine and governed Cypher-based evidence retrieval through the CLI.
+- **Reference version:** 1.2.0.
+- **Upstream license:** Apache License 2.0.
+
+[Official website](https://relatedb.ai/) · [Source repository](https://github.com/relatedb/relate) · [Reference release](https://github.com/relatedb/relate/releases/tag/v1.2.0)
+
+### Microsoft Automatic Graph Layout (MSAGL)
+
+- **Role:** Graph layout and visualization.
+- **Upstream license:** MIT License.
+
+[Source repository](https://github.com/microsoft/automatic-graph-layout)
+
+## Optional Local AI Technologies
+
+### Ollama
+
+- **Role:** Local model execution and inference infrastructure for Agent SMITH.
+- **Reference version:** 0.40.2.
+- **Upstream license:** MIT License.
+
+[Official website](https://ollama.com/) · [Source repository](https://github.com/ollama/ollama)
+
+### Google Gemma 4
+
+- **Role:** Local language model supporting Agent SMITH's governed investigation workflow.
+- **Reference model:** Gemma 4 E4B Instruct, Q4_K_M.
+- **Upstream license:** Apache License 2.0.
+
+[Official documentation](https://ai.google.dev/gemma) · [Model repository](https://huggingface.co/google/gemma-4-E4B-it) · [Ollama model library](https://ollama.com/library/gemma4)
+
+## Runtime Requirements
+
+WinPersistScope also relies on Microsoft .NET/WPF, Python and associated runtime packages.
+
+[.NET](https://dotnet.microsoft.com/) · [Python](https://www.python.org/)
+
+## Licensing and Attribution
+
+WinPersistScope Relate Edition uses its organizational [MIT License](LICENSE). The [original WinPersistScope MIT notice](licenses/ORIGINAL-WPS-MIT.txt) remains preserved pending ownership and attribution review.
+
+Third-party technologies remain subject to their respective licenses, copyright notices and applicable distribution conditions.
+
+This document identifies the principal technologies used by the project. Upstream license labels are not a substitute for verification of the exact distributed artifacts. Complete artifact-specific redistribution notices and required license texts must accompany the applicable distribution. Distribution qualification remains pending.
+
+WinPersistScope Relate Edition is an independent project developed by OpenCanvas Pro. References to third-party technologies do not imply sponsorship, endorsement or affiliation.
