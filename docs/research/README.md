@@ -22,7 +22,7 @@ CSV/JSON are authoritative; workbook supplementary. Destination integrity: 26/26
 
 Historical Windows-APT materialization remains NO_GO, larger synthetic STC-01 SPEC_ONLY, protected holdouts excluded. Missing telemetry and question links remain missing. Selected Cookbook examples are not an unbiased generalization benchmark.
 
-First-month history transfer is blocked pending integrity reconciliation. See [publication batch 02](../publication/BATCH-02.md).
+First-month history transfer remains blocked pending integrity reconciliation; detailed transfer records are retained in the repository history.
 
 ## Selected investigation recipes
 
