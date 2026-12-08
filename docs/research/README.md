@@ -8,15 +8,9 @@ The historical master consolidation reports 797 distinct textual questions, 3,24
 
 These are recovered coverage indicators, not independent trials or inference calls. The original consolidation remains a documentary draft pending maintainer review.
 
-## Master Evaluation — review copy
+## Agent SMITH
 
-- [Original research consolidation](../relate-edition/research/agent-smith/SMITH-MASTER-EVALUATION/README.md)
-- [Excel workbook](../relate-edition/research/agent-smith/SMITH-MASTER-EVALUATION/MASTER-EVALUATION-WORKBOOK.xlsx)
-- [Question bank](../relate-edition/research/agent-smith/SMITH-MASTER-EVALUATION/MASTER-QUESTION-BANK.csv)
-- [Execution matrix CSV](../relate-edition/research/agent-smith/SMITH-MASTER-EVALUATION/MASTER-EXECUTION-MATRIX.csv)
-- [Original manifest](../relate-edition/research/agent-smith/SMITH-MASTER-EVALUATION/SHA256SUMS.json)
-
-CSV/JSON are authoritative; workbook supplementary. Destination integrity: 26/26 manifest entries matched SHA-256; the manifest itself matches the source payload. Disclosure review remains pending. Historical references to other source documents will be resolved in later batches.
+[Consolidated research report](agent-smith/RESEARCH-REPORT.md) — research milestones, methodology, quantitative results, negative findings and provenance. The original matrices, workbook and checksum manifest are preserved in repository history; private originals remain private.
 
 ## Boundaries
 
