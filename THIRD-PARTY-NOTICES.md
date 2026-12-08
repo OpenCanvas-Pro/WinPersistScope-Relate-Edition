@@ -45,7 +45,7 @@ WinPersistScope also relies on Microsoft .NET/WPF, Python and associated runtime
 
 ## Licensing and Attribution
 
-WinPersistScope Relate Edition uses its organizational [MIT License](LICENSE). The [original WinPersistScope MIT notice](licenses/ORIGINAL-WPS-MIT.txt) remains preserved pending ownership and attribution review.
+WinPersistScope Relate Edition is an OpenCanvas Pro project licensed under the [MIT License](LICENSE). The root license consolidates the existing OpenCanvas Pro copyright notice and the original WinPersistScope copyright notice of Lucindo Tomiosso Junior. This consolidation preserves attribution and does not assert a transfer of copyright ownership.
 
 Third-party technologies remain subject to their respective licenses, copyright notices and applicable distribution conditions.
 

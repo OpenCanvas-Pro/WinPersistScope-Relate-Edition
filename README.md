@@ -115,6 +115,6 @@ Conceptual overview; not a new source audit. [Architecture details](docs/archite
 Synthetic evidence only; experimental semantic coverage. SMITH is bounded to at most 32 facts and one hop; visual exploration has separate scope. Recorded data does not establish execution, maliciousness or global absence. No production qualification, arbitrary dataset transfer or clean-VM distribution is claimed.
 
 ## 11 · Licensing and acknowledgments
-[MIT](LICENSE) · [Original MIT attribution](licenses/ORIGINAL-WPS-MIT.txt) · [Security](SECURITY.md) · [Privacy draft](PRIVACY.md) · [Contributing](CONTRIBUTING.md) · [Third-party notices status](THIRD-PARTY-NOTICES.md).
+[MIT License](LICENSE) · [Security](SECURITY.md) · [Privacy draft](PRIVACY.md) · [Contributing](CONTRIBUTING.md) · [Third-party notices](THIRD-PARTY-NOTICES.md).
 
 Relate, .NET/WPF, Python, MSAGL, Ollama and Gemma are integrated technologies, not endorsements. [OpenCanvas Pro](https://www.opencanvaspro.com). WinPersistScope website publication pending.
