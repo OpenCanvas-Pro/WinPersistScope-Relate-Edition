@@ -24,7 +24,7 @@ The integrated candidate offers deterministic Guided on G02 without Ollama; opti
 <details>
 <summary><b>Historical research and capability inventory</b></summary>
 
-The [original capability matrix](../relate-edition/RELATE-CAPABILITY-UTILIZATION-MATRIX.md) is preserved in Portuguese. It contains dated experiments, native capability IDs, application capabilities, visual features, documentary references and future research. Some links refer to the original private repository and some states are superseded. It is not a complete catalog of every Relate capability, and no global utilization percentage is claimed.
+The [capability utilization matrix](RELATE-CAPABILITY-UTILIZATION-MATRIX.md) preserves the historical inventory identifiers in English, with separate tables for native capabilities, application contributions, visual features and future research. It is not a complete catalog of Relate capabilities, and no global utilization percentage is claimed.
 
 </details>
 
