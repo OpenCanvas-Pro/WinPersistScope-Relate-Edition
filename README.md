@@ -174,4 +174,16 @@ Synthetic evidence only; experimental semantic coverage. SMITH is bounded to at 
 
 This repository is dedicated to the Neo4j Relate hackathon submission and is maintained exclusively by the project maintainer. External contributions, Issues and Pull Requests are not accepted for this edition. Community collaboration is reserved for the WinPersistScope Desktop project. This policy does not restrict the rights granted by the MIT License.
 
+### Development & Research Credits
+
+WinPersistScope Relate Edition was developed through a human-led, AI-assisted research and software engineering workflow.
+
+| Credit | Role and contribution |
+|---|---|
+| **Lucindo Tomiosso Jr.** | Project Creator, Lead Developer & Maintainer — research direction, architecture, engineering, validation and governance. |
+| **[ChatGPT — OpenAI](https://chatgpt.com/)** | AI Research & Architecture Assistant — research synthesis, architectural analysis, documentation and qualification review. |
+| **[Codex — OpenAI](https://openai.com/codex/)** | AI Software Engineering Assistant — implementation, testing, debugging and technical qualification support. |
+
+AI assistance is acknowledged for transparency. All architectural decisions, research classifications, acceptance criteria and publication approvals remain under human maintainer responsibility. These credits do not confer repository permissions, maintainer status or copyright ownership, and do not imply sponsorship or endorsement by OpenAI.
+
 Relate, .NET/WPF, Python, MSAGL, Ollama and Gemma are integrated technologies, not endorsements. [OpenCanvas Pro](https://www.opencanvaspro.com). WinPersistScope website publication pending.
