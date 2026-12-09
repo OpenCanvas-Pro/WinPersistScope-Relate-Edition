@@ -170,7 +170,7 @@ Synthetic evidence only; experimental semantic coverage. SMITH is bounded to at 
 <a name="contributing"></a>
 
 ## <img src="assets/icons/evidence.svg" width="25" height="25" alt="" /> License & Acknowledgments
-[MIT License](LICENSE) · [Security](SECURITY.md) · [Privacy draft](PRIVACY.md) · [Contribution policy](CONTRIBUTING.md) · [Third-party notices](THIRD-PARTY-NOTICES.md).
+[MIT License](LICENSE) · [Security](SECURITY.md) · [Privacy Notice](PRIVACY.md) · [Contribution policy](CONTRIBUTING.md) · [Third-party notices](THIRD-PARTY-NOTICES.md).
 
 This repository is dedicated to the Neo4j Relate hackathon submission and is maintained exclusively by the project maintainer. External contributions, Issues and Pull Requests are not accepted for this edition. Community collaboration is reserved for the WinPersistScope Desktop project. This policy does not restrict the rights granted by the MIT License.
 

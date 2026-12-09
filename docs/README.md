@@ -6,6 +6,6 @@
 - [How we use Relate](architecture/HOW-WE-USE-RELATE.md)
 - [Agent SMITH investigation recipes](user-guide/SMITH-COOKBOOK.md)
 - [Research and evaluation](research/README.md)
-- [Security](../SECURITY.md) and [Privacy draft](../PRIVACY.md)
+- [Security](../SECURITY.md) and [Privacy Notice](../PRIVACY.md)
 
 Detailed user guide, source, dataset distribution, research artifacts, build instructions and distribution evidence are pending reviewed transfer.
