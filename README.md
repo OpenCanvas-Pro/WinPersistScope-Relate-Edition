@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/brand/winpersistscope-mark.svg" width="104" height="104" alt="WinPersistScope official mark" />
+<img src="assets/brand/WinPersistScope-Relate-Hero.png" width="100%" alt="WinPersistScope Relate Edition — Research Preview. Interactive evidence graphs and governed local AI. An OpenCanvas Pro project." />
 
 # WinPersistScope
 
