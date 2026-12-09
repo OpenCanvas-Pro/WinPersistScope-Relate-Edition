@@ -63,6 +63,8 @@ Relate provides the local graph engine for admitted snapshots and bounded retrie
 
 **[How we use Relate — capabilities and application boundaries](docs/architecture/HOW-WE-USE-RELATE.md)**
 
+The [Relate Capability Utilization Matrix](docs/architecture/RELATE-CAPABILITY-UTILIZATION-MATRIX.md) provides a detailed breakdown of native Relate capabilities, WinPersistScope contributions, experimental features and future research opportunities.
+
 <details>
 <summary><b>Integration and governance</b></summary>
 
