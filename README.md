@@ -19,22 +19,34 @@ An open-source project by **OpenCanvas Pro™** · Created and maintained by Luc
 </div>
 
 > [!IMPORTANT]
-> **Research preview — admitted synthetic datasets only.** Private standard-user Core qualification has been reported for the frozen candidate and native launcher. The optional-AI successor, public package, privacy review, video and release remain pending. No production or malware-detection qualification is claimed.
+> **Research Preview · Synthetic data only.** Explore recorded evidence, not live endpoints. No malware verdicts or production qualification.
 
 <a name="overview"></a>
 
-## <img src="assets/icons/mission.svg" width="25" height="25" alt="" /> Why WinPersistScope?
-Explore recorded Windows persistence evidence as a local graph, inspect relationships and optionally ask bounded natural-language questions. This research preview uses admitted synthetic snapshots, not live endpoint telemetry or malware verdicts.
+## <img src="assets/icons/mission.svg" width="25" height="25" alt="" /> What is WinPersistScope?
+Windows programs can be configured to start automatically through startup entries, registry values or scheduled tasks. These mechanisms can support legitimate software or unwanted persistence. A recorded task may reference a command and a file path; understanding the connections matters as much as reading individual entries.
+
+WinPersistScope is a Windows research application for security researchers, analysts and learners exploring this kind of recorded evidence. It uses **Neo4j Relate** to make relationships visible in an interactive local graph, with optional evidence-grounded assistance from Agent SMITH.
+
+### Choose your experience
+
+| Path | What to do | What to look for |
+|---|---|---|
+| Watch | Follow the demonstration video (publication pending). | The problem, graph exploration and a bounded investigation. |
+| Explore without AI | After setup, open the demo dataset and Investigation Workspace. | Expand connections, compare layouts and inspect a Guided investigation receipt. |
+| Investigate with local AI | Verify and prepare the approved local model, then ask SMITH a supported question. | A response with supporting evidence and execution details. |
+
+Start with the [Judges' Guide](JUDGES-GUIDE.md). The public package and demonstration video are not yet available; no installation time is claimed.
 
 <a name="quick-start"></a>
 
 ## <img src="assets/icons/terminal.svg" width="25" height="25" alt="" /> Quick Start
-A qualified public Windows x64 package, checksums, final requirements and video will be linked after distribution review. The private native launcher has been exercised under a standard-user Restricted-policy VM; this is not public release approval. Start with the [Judges' Guide](JUDGES-GUIDE.md).
+The Windows x64 package, download checksum and installation instructions will be published after distribution approval. The application package requires external Core runtimes: .NET Desktop, two Python versions and Relate. Ollama and Gemma are optional for local AI. See [System Requirements](#requirements). Do not disable Windows security controls to run the preview.
 
 <details>
 <summary><b>Explore without AI</b></summary>
 
-Activate G02, open Investigation Workspace and explore the graph or run Guided investigation. Ollama and Gemma are not required for this path; other runtime prerequisites apply.
+Activate the demo dataset (G02), open Investigation Workspace and explore the graph or run Guided investigation. Ollama and Gemma are not required for this path; other runtime prerequisites apply.
 
 </details>
 <details>
@@ -47,12 +59,20 @@ SMITH uses the approved Gemma 4 E4B profile through Ollama. Identity verificatio
 <a name="problem"></a>
 
 ## <img src="assets/icons/findings.svg" width="25" height="25" alt="" /> The problem
-Startup entries, registry values and scheduled tasks can be difficult to interpret in isolation. Graphs connect recorded observations without treating a recorded artifact as proof of execution or maliciousness.
+A table can represent the same relationships using joins; a graph makes the relationships and traversal paths directly explorable. The following conceptual example illustrates why connected context matters. It is not a claim about a specific dataset or an observed execution.
+
+```mermaid
+flowchart LR
+ T[Recorded scheduled task] -->|references| C[Recorded command]
+ C -->|references| F[Recorded file path]
+```
+
+A connection in the graph is a recorded observation, not proof that a command ran or that a file is malicious.
 
 <a name="relate"></a>
 
 ## <img src="assets/icons/contribute.svg" width="25" height="25" alt="" /> Powered by Relate
-Relate provides the local graph engine for admitted snapshots and bounded retrieval. Integration uses a supervised CLI, not an in-process .NET binding.
+Relate provides persistent local graph storage and Cypher retrieval, so the application can inspect connected evidence without relying on a model to invent relationships. Integration uses a supervised CLI, not an in-process .NET binding. WinPersistScope supplies the investigation workspace, admission policy and evidence validation.
 
 **[How we use Relate — capabilities and application boundaries](docs/architecture/HOW-WE-USE-RELATE.md)**
 
@@ -75,8 +95,8 @@ Organic, Hierarchical and Radial layouts; Progressive Exploration; Ghosted Front
 
 | Corpus | Nodes | Directed relationships | Guided |
 |---|---:|---:|---|
-| G02 | 51 | 47 | Supported |
-| G02-VAR-01 | 62 | 59 | Unavailable |
+| Demo dataset (G02) | 51 | 47 | Supported |
+| Variant dataset (G02-VAR-01) | 62 | 59 | Unavailable |
 
 Both support selected experimental SMITH operations subject to readiness and admission.
 
@@ -100,7 +120,7 @@ An experimental local investigation component combining bounded planning, govern
 | State | Ready | Disabled |
 | Trigger count | 1 | 3 |
 
-D-002 maintainer observations displayed 9/9 claims validated, 9/9 answer coverage and 7/9 narrative coverage in both cases. Original receipt reconciliation is pending. Selected examples are not unbiased accuracy measurements.
+These are recorded attributes, not malware verdicts. See the evaluation table below for the observed results and limitations.
 
 </details>
 
@@ -109,12 +129,18 @@ D-002 maintainer observations displayed 9/9 claims validated, 9/9 answer coverag
 ## <img src="assets/icons/evidence.svg" width="25" height="25" alt="" /> Research & Scientific Evidence
 
 [Foundational research report](docs/research/literature/RESEARCH-REPORT.md) · [BibTeX](docs/research/literature/references.bib) — historical research foundation: 24 selected works/documents and 60 technical references; non-systematic review.
-Historical consolidation: **797 distinct textual questions**, **3,246 heterogeneous evaluation records**, **51 artifact/phase groups** and **622 consulted content sources**. The publication-designated subset contains 424 questions and 591 records.
+
+| Evaluation | Recorded result | What it does not establish |
+|---|---|---|
+| Same question across two datasets | 9/9 claims validated, 9/9 answer coverage and 7/9 narrative coverage per dataset | Selected maintainer observations, not an accuracy benchmark; original receipt reconciliation pending. |
+| Original variant evaluation | 7/13 functional successes; 6/13 functional failures | Limited historical population, not general accuracy. |
+| Complementary Cookbook evaluation | 6/6 functional successes | Selected cases; one historical authorization-protocol deviation. |
+| Recovered research documentation | 797 distinct textual questions, 3,246 heterogeneous records, 51 groups and 622 sources | Historical coverage, not independent experiments or inference calls. |
 
 <details>
 <summary><b>Methodology, negative results and reproducibility</b></summary>
 
-These counts are recovered coverage, not independent model calls or experiments. Historical NO_GO outcomes, missing telemetry and protected holdouts remain distinct. See [research overview](docs/research/README.md). The [Agent SMITH consolidated research report](docs/research/agent-smith/RESEARCH-REPORT.md) summarizes the methodology, milestones, quantitative results and limitations. Historical matrices and manifests remain preserved in repository history; publication and distribution review remain pending.
+The publication-designated subset contains 424 questions and 591 records. Negative results, missing telemetry and protected future tests remain distinct. The thirteen selected Cookbook formulations reuse seven successful variant cases and six complementary cases; they are not thirteen new trials. See [research overview](docs/research/README.md). The [Agent SMITH consolidated research report](docs/research/agent-smith/RESEARCH-REPORT.md) summarizes the methodology, milestones, quantitative results and limitations. Historical matrices and manifests remain preserved in repository history; publication and distribution review remain pending.
 
 </details>
 
@@ -152,7 +178,7 @@ The research preview separates Core exploration from optional local AI.
 | Ollama 0.40.2 | Not required | Required |
 | Gemma 4 E4B Instruct Q4_K_M | Not required | Required |
 
-Versions describe the private qualification baseline; final installation instructions and artifact identities remain pending. Acquisition-assistance UI is under development, not an available release feature.
+Versions describe the private qualification baseline, not a released installer. Final installation instructions and artifact identities remain pending. Private standard-user Core qualification has been reported for the native launcher; optional AI and public distribution require separate acceptance.
 
 <a name="documentation"></a>
 
@@ -160,7 +186,7 @@ Versions describe the private qualification baseline; final installation instruc
 
 **[Official Documentation Wiki](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki)** — A structured portal for getting started, interactive graph exploration, Agent SMITH, Relate integration, architecture, scientific research, safety and the roadmap.
 
-[Judges' Guide](JUDGES-GUIDE.md) · [Documentation index](docs/README.md). See the consolidated [Relate capability matrix](docs/architecture/RELATE-CAPABILITY-UTILIZATION-MATRIX.md), [foundational research](docs/research/literature/RESEARCH-REPORT.md), [Agent SMITH research report](docs/research/agent-smith/RESEARCH-REPORT.md) and [full investigation cookbook](docs/user-guide/AGENT-SMITH-INVESTIGATION-COOKBOOK.md).
+[Judges' Guide](JUDGES-GUIDE.md) · [Documentation index](docs/README.md). See the consolidated [Relate capability matrix](docs/architecture/RELATE-CAPABILITY-UTILIZATION-MATRIX.md), [foundational research](docs/research/literature/RESEARCH-REPORT.md), [Agent SMITH research report](docs/research/agent-smith/RESEARCH-REPORT.md) and [full technical investigation cookbook and evidence references](docs/user-guide/AGENT-SMITH-INVESTIGATION-COOKBOOK.md). For terminology, see the [glossary](docs/GLOSSARY.md).
 
 <a name="limitations"></a>
 

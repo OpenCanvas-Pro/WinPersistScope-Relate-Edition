@@ -1,35 +1,52 @@
 # Judges' Guide — WinPersistScope Relate Edition
 
-**Draft · 7 December 2026** · [Project overview](README.md) · [Wiki Home](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki)
+**Evaluation guide · Updated 9 December 2026** · [Project overview](README.md) · [Wiki Home](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki)
 
-Choose an evaluation path. Distribution and video are pending; time targets are editorial, not measured installation times.
+WinPersistScope explores recorded Windows persistence evidence as connected local graphs, with optional governed AI assistance. This is an independent hackathon research preview using synthetic data.
 
-## A — Watch (target: under 3 minutes)
-The forthcoming video introduces the problem, Relate, graph exploration and evidence-grounded SMITH investigation. Link pending.
+**Recommended path:** watch the demonstration, then explore the demo dataset without AI. The public package and video are pending; installation and optional model acquisition times depend on the environment.
 
-## B — Explore without AI (target: 5 minutes after setup)
-1. Open the qualified Windows package when available.
-2. Activate G02 in Datasets and open Investigation Workspace.
+## A — Watch
+
+The forthcoming demonstration introduces the problem, Relate, graph exploration and an evidence-grounded SMITH investigation. Video link pending.
+
+## B — Explore without AI
+
+1. Once the public Windows package is available, follow the installation instructions and verify the published checksum. External Core runtimes are required; see [System Requirements](README.md#requirements).
+2. Activate the demo dataset (G02) in Datasets and open Investigation Workspace.
 3. Inspect 51 nodes and 47 directed relationships; compare the three layouts.
-4. Select an eligible root and reveal successive hops. Dashed elements are unrevealed context.
+4. Select an eligible root and reveal successive hops. Dashed elements are unrevealed context, not admitted answer evidence.
 5. Run an available Guided investigation and inspect its receipt in Evidence Explorer.
 
-Guided is G02-only and requires no Ollama or Gemma. Other runtime prerequisites apply.
+Guided investigation is deterministic and available on G02 only. Neither Ollama nor Gemma is required for this path.
 
 ## C — Investigate with local AI
-Verify and prepare the approved local model. Ask SMITH:
+
+After installing, verifying and preparing the approved local model, ask SMITH:
 
 `Describe the recorded attributes of TASK-0000.`
 
-G02 expected recorded task: SyntheticTask, Ready, one trigger. Inspect Supporting evidence and Execution details. Switch to G02-VAR-01 and repeat: VarTaskPrimary, Disabled, three triggers. These selected cases previously displayed 9/9 claims and answer coverage, 7/9 narrative coverage. Live outcomes depend on admission and runtime state.
+| Recorded attribute | Demo dataset (G02) | Variant dataset (G02-VAR-01) |
+|---|---|---|
+| Task | SyntheticTask | VarTaskPrimary |
+| State | Ready | Disabled |
+| Trigger count | 1 | 3 |
 
-Neither task is a malware verdict.
+Inspect Supporting evidence and Execution details, switch datasets and repeat the question. Selected maintainer observations previously displayed 9/9 claims validated, 9/9 answer coverage and 7/9 narrative coverage per dataset; original receipt reconciliation is pending. Live outcomes depend on admission and runtime readiness. Neither task is a malware verdict.
 
-[More investigation recipes](docs/user-guide/SMITH-COOKBOOK.md) · [How we use Relate](docs/architecture/HOW-WE-USE-RELATE.md).
+[Selected investigation recipes](docs/user-guide/SMITH-COOKBOOK.md) · [Full technical cookbook](docs/user-guide/AGENT-SMITH-INVESTIGATION-COOKBOOK.md).
 
 ## D — Verify
-Read the [research overview](docs/research/README.md) and [architecture](docs/architecture/README.md). The [Agent SMITH consolidated research report](docs/research/agent-smith/RESEARCH-REPORT.md) presents the historical methodology, results and limitations, with versioned evidence references. Reproduction and distribution qualification remain pending.
 
-No real endpoint report or cloud AI key is required for these intended synthetic scenarios. Do not bypass Windows security controls to run an unqualified package.
+Read [How we use Relate](docs/architecture/HOW-WE-USE-RELATE.md) and [Architecture and governance](docs/architecture/README.md) to distinguish the graph engine from the application policy. The [Agent SMITH research report](docs/research/agent-smith/RESEARCH-REPORT.md) documents methodology, positive and negative results, and historical evidence references. The [research overview](docs/research/README.md) and [glossary](docs/GLOSSARY.md) provide further context.
 
-Installer, ZIP, checksums, video and final requirements: pending.
+## What to look for
+
+- Connected evidence: relationships and paths can be explored directly in the graph.
+- Local retrieval: Relate retrieves recorded facts; the host governs and validates the investigation.
+- Dataset sensitivity: the same question can return different recorded attributes when the admitted dataset changes.
+- Explicit limits: the original variant evaluation recorded 7/13 functional successes and 6/13 failures. Selected examples are not general accuracy measurements.
+
+No real endpoint report or cloud AI key is required for the intended synthetic scenarios. Do not bypass Windows security controls.
+
+Public package, checksums, source and dataset transfer, installation instructions and video remain pending reviewed publication. Private qualification is not public release approval.
