@@ -10,7 +10,7 @@
 [![Optional AI: Gemma 4](https://img.shields.io/badge/Optional%20AI-Gemma%204-6750A4?style=for-the-badge)](#agent-smith)
 [![Local-first](https://img.shields.io/badge/Privacy-Local%20First-047E70?style=for-the-badge)](PRIVACY.md)
 [![Research Preview](https://img.shields.io/badge/Status-Research%20Preview-64748B?style=for-the-badge)](#limitations)
-[![English](https://img.shields.io/badge/EN-English-0F766E?style=flat-square)](#readme-top)
+[![English](https://img.shields.io/badge/EN-English-0F766E?style=for-the-badge)](#readme-top)
 
 An open-source project by **OpenCanvas Pro™** · Created and maintained by Lucindo Tomiosso Jr.
 
