@@ -58,7 +58,7 @@ Startup entries, registry values and scheduled tasks can be difficult to interpr
 
 <a name="relate"></a>
 
-## <img src="assets/icons/evidence.svg" width="25" height="25" alt="" /> Powered by Relate
+## <img src="assets/icons/contribute.svg" width="25" height="25" alt="" /> Powered by Relate
 Relate provides the local graph engine for admitted snapshots and bounded retrieval. Integration uses a supervised CLI, not an in-process .NET binding.
 
 **[How we use Relate — capabilities and application boundaries](docs/architecture/HOW-WE-USE-RELATE.md)**
@@ -173,7 +173,7 @@ Synthetic evidence only; experimental semantic coverage. SMITH is bounded to at 
 
 <a name="contributing"></a>
 
-## <img src="assets/icons/contribute.svg" width="25" height="25" alt="" /> Contributing & License
+## <img src="assets/icons/evidence.svg" width="25" height="25" alt="" /> Contributing & License
 [MIT License](LICENSE) · [Security](SECURITY.md) · [Privacy draft](PRIVACY.md) · [Contributing](CONTRIBUTING.md) · [Third-party notices](THIRD-PARTY-NOTICES.md).
 
 Relate, .NET/WPF, Python, MSAGL, Ollama and Gemma are integrated technologies, not endorsements. [OpenCanvas Pro](https://www.opencanvaspro.com). WinPersistScope website publication pending.
