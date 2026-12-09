@@ -1,9 +1,11 @@
-# Contributing — Relate Edition
+# Contribution policy — Relate Edition
 
-**Draft for maintainer review.**
+WinPersistScope Relate Edition is a dedicated hackathon submission and research milestone maintained exclusively by the project maintainer under OpenCanvas Pro.
 
-After public access is enabled, feedback starts with an Issue using synthetic examples and safe reproduction steps. Report vulnerabilities privately according to [Security](SECURITY.md).
+This repository does not accept external code contributions, feature requests, public Issues or Pull Requests. Community collaboration and ongoing product development are reserved for the [WinPersistScope Desktop project](https://github.com/Lukskywalkerman/WinPersistScope), subject to its own contribution policy.
 
-Official integration is maintainer-reviewed and by invitation. Acceptance of an Issue does not authorize code submission. The maintainer defines scope, assesses contributors, authorizes collaboration and reviews changes. Technical ruleset enforcement must be configured and verified separately.
+Please report security vulnerabilities privately according to [SECURITY.md](SECURITY.md). Do not publish real endpoint reports, private paths, credentials or sensitive evidence.
 
-Preserve read-only boundaries, provenance, negative results and third-party terms. Do not add private data or unapproved networking. This policy does not restrict rights granted by the MIT license.
+This repository's contribution policy governs acceptance of changes into the official Relate Edition repository. It does not restrict the rights granted by the [MIT License](LICENSE), including use, modification, redistribution and forking of licensed material.
+
+Repository administration and branch protection are separate technical controls; this policy does not claim that GitHub prevents all external Pull Request creation.

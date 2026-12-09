@@ -16,7 +16,6 @@ Explore recorded Windows persistence evidence through interactive graphs and gov
 [![Optional AI: Gemma 4](https://img.shields.io/badge/Optional%20AI-Gemma%204-6750A4?style=for-the-badge)](#agent-smith)
 [![Local-first](https://img.shields.io/badge/Privacy-Local%20First-047E70?style=for-the-badge)](PRIVACY.md)
 [![Research Preview](https://img.shields.io/badge/Status-Research%20Preview-64748B?style=for-the-badge)](#limitations)
-[![PRs by invitation](https://img.shields.io/badge/PRs-By%20Invitation-6b7280?style=flat-square)](CONTRIBUTING.md)
 [![English](https://img.shields.io/badge/EN-English-0F766E?style=flat-square)](#readme-top)
 
 An open-source project by **OpenCanvas Pro™** · Created and maintained by Lucindo Tomiosso Jr.
@@ -173,7 +172,9 @@ Synthetic evidence only; experimental semantic coverage. SMITH is bounded to at 
 
 <a name="contributing"></a>
 
-## <img src="assets/icons/evidence.svg" width="25" height="25" alt="" /> Contributing & License
-[MIT License](LICENSE) · [Security](SECURITY.md) · [Privacy draft](PRIVACY.md) · [Contributing](CONTRIBUTING.md) · [Third-party notices](THIRD-PARTY-NOTICES.md).
+## <img src="assets/icons/evidence.svg" width="25" height="25" alt="" /> License & Acknowledgments
+[MIT License](LICENSE) · [Security](SECURITY.md) · [Privacy draft](PRIVACY.md) · [Contribution policy](CONTRIBUTING.md) · [Third-party notices](THIRD-PARTY-NOTICES.md).
+
+This repository is dedicated to the Neo4j Relate hackathon submission and is maintained exclusively by the project maintainer. External contributions, Issues and Pull Requests are not accepted for this edition. Community collaboration is reserved for the WinPersistScope Desktop project. This policy does not restrict the rights granted by the MIT License.
 
 Relate, .NET/WPF, Python, MSAGL, Ollama and Gemma are integrated technologies, not endorsements. [OpenCanvas Pro](https://www.opencanvaspro.com). WinPersistScope website publication pending.
