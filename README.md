@@ -4,12 +4,6 @@
 
 <img src="assets/brand/WinPersistScope-Relate-Hero.png" width="100%" alt="WinPersistScope Relate Edition — Research Preview. Interactive evidence graphs and governed local AI. An OpenCanvas Pro project." />
 
-# WinPersistScope
-
-**RELATE EDITION · RESEARCH PREVIEW**
-
-Explore recorded Windows persistence evidence through interactive graphs and governed local AI.
-
 [![License: MIT](https://img.shields.io/badge/License-MIT-028090?style=for-the-badge)](LICENSE)
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge)](#requirements)
 [![Graph engine: Relate 1.2.0](https://img.shields.io/badge/Graph%20Engine-Relate%201.2.0-147D64?style=for-the-badge)](docs/architecture/HOW-WE-USE-RELATE.md)
