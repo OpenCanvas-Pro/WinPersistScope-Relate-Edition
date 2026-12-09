@@ -20,7 +20,7 @@ Explore recorded Windows persistence evidence through interactive graphs and gov
 
 An open-source project by **OpenCanvas Pro™** · Created and maintained by Lucindo Tomiosso Jr.
 
-[Judges' Guide](JUDGES-GUIDE.md) · [Quick Start](#quick-start) · [Research](docs/research/README.md) · [Architecture](docs/architecture/README.md) · [Documentation](docs/README.md)
+[Judges' Guide](JUDGES-GUIDE.md) · [Quick Start](#quick-start) · [Research](docs/research/README.md) · [Architecture](docs/architecture/README.md) · [Documentation](docs/README.md) · [**Wiki**](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki)
 
 </div>
 
@@ -163,6 +163,9 @@ Versions describe the private qualification baseline; final installation instruc
 <a name="documentation"></a>
 
 ## <img src="assets/icons/book.svg" width="25" height="25" alt="" /> Documentation
+
+**[Official Documentation Wiki](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki)** — A structured portal for getting started, interactive graph exploration, Agent SMITH, Relate integration, architecture, scientific research, safety and the roadmap.
+
 [Judges' Guide](JUDGES-GUIDE.md) · [Documentation index](docs/README.md). See the consolidated [Relate capability matrix](docs/architecture/RELATE-CAPABILITY-UTILIZATION-MATRIX.md), [foundational research](docs/research/literature/RESEARCH-REPORT.md), [Agent SMITH research report](docs/research/agent-smith/RESEARCH-REPORT.md) and [full investigation cookbook](docs/user-guide/AGENT-SMITH-INVESTIGATION-COOKBOOK.md).
 
 <a name="limitations"></a>
