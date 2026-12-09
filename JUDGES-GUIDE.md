@@ -1,6 +1,6 @@
 # Judges' Guide — WinPersistScope Relate Edition
 
-**Draft · 7 December 2026** · [Project overview](README.md)
+**Draft · 7 December 2026** · [Project overview](README.md) · [Wiki Home](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki)
 
 Choose an evaluation path. Distribution and video are pending; time targets are editorial, not measured installation times.
 
