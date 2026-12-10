@@ -172,14 +172,17 @@ Conceptual overview; not a new source audit. [Architecture details](docs/archite
 
 The research preview separates Core exploration from optional local AI.
 
-| Component | Core | Optional AI |
-|---|---|---|
-| Windows x64 | Required | Required |
-| .NET Desktop 10.0.16 x64 | Required | Required |
-| Python workspace 3.14.0 and SMITH 3.13.0 | Required | Required |
-| Relate 1.2.0 | Required | Required |
-| Ollama 0.40.2 | Not required | Required |
-| Gemma 4 E4B Instruct Q4_K_M | Not required | Required |
+| Component | Core | Optional AI | Official download |
+|---|---|---|---|
+| Windows x64 | Required | Required | — |
+| .NET Desktop Runtime 10.0.16 x64 | Required | Required | [Microsoft .NET 10 downloads](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) — select 10.0.16 Desktop Runtime x64 |
+| Python Workspace 3.14.0 | Required | Required | [Python 3.14.0](https://www.python.org/downloads/release/python-3140/) |
+| Python SMITH 3.13.0 | Required | Required | [Python 3.13.0](https://www.python.org/downloads/release/python-3130/) |
+| Relate 1.2.0 | Required | Required | [Windows x64 executable](https://github.com/relatedb/relate/releases/download/v1.2.0/relate-windows-amd64.exe) · [Release v1.2.0](https://github.com/relatedb/relate/releases/tag/v1.2.0) |
+| Ollama 0.40.2 | Not required | Required | [Official Ollama releases](https://github.com/ollama/ollama/releases) — select 0.40.2 |
+| Gemma 4 E4B Instruct Q4_K_M | Not required | Required | [Exact model tag](https://ollama.com/library/gemma4:e4b-it-q4_K_M) (~6.6 GB) |
+
+Install the exact required versions, not simply the latest available releases. Follow the [step-by-step Setup guide](docs/SETUP.md) for Python package versions, local runtime paths, package integrity verification and the optional AI loopback listener at `127.0.0.1:11434`. For Gemma 4, the model tag alone is not sufficient: the pinned digest and full preflight must match.
 
 These are tested runtime versions for the portable Research Preview, not an installer. The launcher requires exact .NET Desktop 10.0.16 x64 with RollForward Disable. Core, Guided and the selected SMITH contrast were validated on a serviced Windows VM with four vCPUs and 16 GiB fixed RAM; this is not a minimum hardware specification. External runtimes and model weights are provisioned separately. Initial model loading and inference latency vary, and historical timeouts remain relevant. See [Setup](docs/SETUP.md), [Troubleshooting](docs/TROUBLESHOOTING.md) and [release status](docs/RELEASE-STATUS.md).
 
