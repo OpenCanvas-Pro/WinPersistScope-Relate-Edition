@@ -32,11 +32,13 @@ This is a portable Research Preview, not a self-contained installer. Complete th
 | .NET Desktop Runtime x64 | 10.0.16 (includes .NET Core Runtime) | [Microsoft .NET 10 downloads](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) |
 | Python for SMITH runtime | 3.13.0 | [Python 3.13.0](https://www.python.org/downloads/release/python-3130/) |
 | Python for workspace | 3.14.0 | [Python 3.14.0](https://www.python.org/downloads/release/python-3140/) |
-| Relate | 1.2.0 | Official Neo4j Relate distribution |
+| Relate | 1.2.0 | [Windows x64 executable](https://github.com/relatedb/relate/releases/download/v1.2.0/relate-windows-amd64.exe) · [Release v1.2.0](https://github.com/relatedb/relate/releases/tag/v1.2.0) · [Source tag](https://github.com/relatedb/relate/tree/v1.2.0) |
 | Ollama (optional AI only) | 0.40.2 | [Official Ollama releases](https://github.com/ollama/ollama/releases) |
-| Gemma 4 (optional AI only) | gemma4:e4b-it-q4_K_M | Approved model identity; see below |
+| Gemma 4 (optional AI only) | gemma4:e4b-it-q4_K_M | [Exact Ollama model tag](https://ollama.com/library/gemma4:e4b-it-q4_K_M) (~6.6 GB); verify the pinned digest below |
 
 Do not assume the latest release is compatible. Do not uninstall other versions needed by other projects. Install through trusted provider channels and follow local administrative policy. The .NET Desktop Runtime must be installed **before** running the launcher; otherwise its startup may fail before its own diagnostics appear.
+
+For manual Relate provisioning, download the Windows x64 executable from the pinned release, verify it against the upstream [SHA256SUMS](https://github.com/relatedb/relate/releases/download/v1.2.0/SHA256SUMS), then place it in a trusted local directory outside the WPS payload as relate.exe. Use its actual absolute path in the configuration. If it is not on PATH, resolve that path manually in step 2.
 
 Check the installed runtimes in PowerShell:
 
@@ -128,6 +130,15 @@ ollama show gemma4:e4b-it-q4_K_M --modelfile
 Get-NetTCPConnection -LocalPort 11434 -State Listen |
     Format-Table LocalAddress, LocalPort, State, OwningProcess
 ```
+
+If the exact model tag is absent, and only after reviewing the download source and available disk space, use the approved Ollama CLI:
+
+```powershell
+ollama pull gemma4:e4b-it-q4_K_M
+ollama list
+```
+
+Do not pull over an existing shared model automatically. A registry tag can change over time; if the downloaded identity differs from the pinned digest, stop optional AI setup rather than substituting or re-tagging a model. Core remains available without AI.
 
 The approved model digest is dc35e8d9c6061baa6f0fa870975ab6932e2542b579b13ea0f199fa4bb7300c9c. Metadata is necessary but not sufficient: the full preflight also verifies executable bytes, listener identity, model files and frozen profile.
 
