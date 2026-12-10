@@ -13,6 +13,7 @@ The forthcoming demonstration introduces the problem, Relate, graph exploration 
 ## B — Explore without AI
 
 1. Download the [portable Research Preview](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/releases/tag/v0.1.0-relate), verify the published checksum and follow [Setup](docs/SETUP.md) and [Quick Start](QUICK-START.md) using the native launcher. External Core runtimes are required; see [System Requirements](README.md#requirements).
+   Windows SmartScreen may display a first-launch reputation warning. Follow [checksum verification and first-launch guidance](docs/SETUP.md#windows-smartscreen--first-launch); do not disable Windows security controls.
 2. Activate the demo dataset (G02) in Datasets and open Investigation Workspace.
 3. Inspect 51 nodes and 47 directed relationships; compare the three layouts.
 4. Select an eligible root and reveal successive hops. Dashed elements are unrevealed context, not admitted answer evidence.

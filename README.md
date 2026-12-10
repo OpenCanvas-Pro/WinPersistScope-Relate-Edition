@@ -43,6 +43,9 @@ Start with the [Judges' Guide](JUDGES-GUIDE.md). The [portable Research Preview]
 ## <img src="assets/icons/terminal.svg" width="25" height="25" alt="" /> Quick Start
 Download the [Windows x64 portable package and SHA256SUMS](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/releases/tag/v0.1.0-relate), verify the checksum, extract the archive and follow the [Quick Start](QUICK-START.md) and [Setup](docs/SETUP.md) instructions to use the governed native launcher. The application package requires external Core runtimes: .NET Desktop, two Python versions and Relate. Ollama and Gemma are optional for local AI. See [System Requirements](#requirements). Do not disable Windows security controls to run the preview.
 
+> [!NOTE]
+> Windows SmartScreen may display an unrecognized application warning on first launch. Verify the downloaded ZIP before execution and follow the [first-launch guidance](docs/SETUP.md#windows-smartscreen--first-launch). A matching checksum verifies package integrity, not software safety or publisher identity.
+
 <details>
 <summary><b>Explore without AI</b></summary>
 

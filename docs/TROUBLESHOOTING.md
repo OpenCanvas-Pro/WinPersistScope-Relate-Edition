@@ -21,5 +21,8 @@ The Organic layout respects the Windows animation preference as well as Reduce
 motion. Disabled Windows animations can pause attraction even when Reduce motion
 is unchecked. Structural exploration and graph context are not answer evidence.
 
-If Windows refuses an unsigned executable, preserve the refusal and stop. Do not
-disable execution policy, reputation checks, antivirus or other protections.
+## Windows SmartScreen and security blocks
+
+On first launch, Microsoft Defender SmartScreen may warn that the launcher is an unrecognized application with an unknown publisher. This was observed on the maintainer's PC with the published v0.1.0 package. The warning alone is not a specific malware detection, and a matching checksum does not guarantee software safety.
+
+Confirm the download source and [verify the ZIP checksum](SETUP.md#verify-the-download) before considering execution. Follow the [first-launch guidance](SETUP.md#windows-smartscreen--first-launch). If the hash differs, the source is not trusted, a malware detection occurs, or Windows or organizational policy blocks execution, stop and retain the message. Consult your administrator or security team where appropriate. Do not disable execution policy, reputation checks, antivirus or other protections.
