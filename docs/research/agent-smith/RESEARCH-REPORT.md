@@ -22,16 +22,32 @@ The research evolved through controlled contract suggestion, intent alignment, s
 
 ```mermaid
 flowchart TD
-    Q[Investigator question] --> H[Host semantic policy and admitted context]
-    H --> L[Local schema or snapshot answer]
-    H --> P[Optional local model planning]
-    H --> A[Abstain or clarify when required]
-    P --> G[Host plan and authorization checks]
-    G --> R[Supervised read-only Relate retrieval]
+    Q("Investigator question") --> H{{Host semantic policy and admitted context}}
+    H --> L("Local schema or snapshot answer")
+    H --> P("Optional local model planning")
+    H --> A(["Abstain or clarify when required"])
+    P --> G{{Host plan and authorization checks}}
+    G --> R("Supervised read-only Relate retrieval")
     G --> A
-    R --> V[Evidence binding and claim validation]
-    V --> F[Typed or deterministic response]
+    R --> V("Evidence binding and claim validation")
+    V --> F("Typed or deterministic response")
     L --> F
+
+    classDef workspace fill:#102D3D,stroke:#7DF8E1,color:#ECFFFC,stroke-width:2px
+    classDef local fill:#194550,stroke:#7DF8E1,color:#ECFFFC,stroke-width:2px
+    classDef ai fill:#302744,stroke:#C4ABF0,color:#F5EFFF,stroke-width:2px
+    classDef policy fill:#382F22,stroke:#FFCA66,color:#FFF3D6,stroke-width:2px
+    classDef abstain fill:#3C2630,stroke:#FF8585,color:#FFF0F0,stroke-width:2px
+    classDef retrieval fill:#194550,stroke:#69C9ED,color:#ECFFFC,stroke-width:2px
+    classDef validated fill:#123C35,stroke:#7DF8E1,color:#ECFFFC,stroke-width:2px
+    class Q workspace
+    class L local
+    class P ai
+    class H,G policy
+    class A abstain
+    class R retrieval
+    class V,F validated
+    linkStyle default stroke:#7397A3,stroke-width:2px
 ```
 
 Conceptual architecture, not a complete execution trace. The model does not receive unrestricted Cypher or graph-write authority. SMITH retrieval is bounded to one hop and at most 32 facts. Guided investigation on G02 is a separate deterministic path.
