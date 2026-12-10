@@ -1,0 +1,17 @@
+# Preserve only the new hash-inventoried semantic contract schema bytes.
+semantic-intent-v1.schema.json -text whitespace=cr-at-eol
+semantic-binding-v1.schema.json -text whitespace=cr-at-eol
+
+semantic-intent-v1.1.schema.json -text
+semantic-binding-v1.1.schema.json -text
+graph-context-v1.schema.json -text
+
+evidence-schema-semantics-v1.schema.json -text
+semantic-intent-v1.2.schema.json -text
+schema-definition-binding-v1.schema.json -text
+semantic-intent-v1.3.schema.json -text
+schema-definition-binding-v1.1.schema.json -text
+local-language-binding-v1.schema.json -text
+semantic-intent-v1.4.schema.json -text
+language-routing-v1.schema.json -text
+compositional-binding-v1.schema.json -text

@@ -10,4 +10,4 @@
 - [Full technical investigation cookbook](user-guide/AGENT-SMITH-INVESTIGATION-COOKBOOK.md)
 - [Security](../SECURITY.md) and [Privacy Notice](../PRIVACY.md)
 
-The public repository currently provides documentation, research summaries, policies and visual assets. Source code, synthetic dataset files, persistent Relate databases, build instructions and the application package remain pending reviewed public transfer. Detailed research originals and protected materials are subject to disclosure review. See the project overview for current availability.
+The repository includes source code, build instructions, the two supported persistent Relate datasets and their integrity metadata. See [Clean Distribution](CLEAN-DISTRIBUTION.md), [Setup](SETUP.md), [release status](RELEASE-STATUS.md) and [release notes](RELEASE-NOTES.md). Portable archives are separate GitHub Release assets and are excluded from Git history. Detailed private research and validation evidence remain outside this repository.

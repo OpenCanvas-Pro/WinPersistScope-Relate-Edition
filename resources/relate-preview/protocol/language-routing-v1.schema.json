@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wps:smith:language-routing:1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contractVersion",
+    "activeCandidate",
+    "evaluatedPolicyLayers",
+    "layerOrder",
+    "finalDecisionPolicy",
+    "originalQuestionSha256",
+    "canonicalFormSha256",
+    "recognitionRoute",
+    "finalDisposition",
+    "fallbackReason",
+    "safetyAssessment"
+  ],
+  "properties": {
+    "contractVersion": {
+      "const": "wps.smith.language-routing/1.0.0"
+    },
+    "activeCandidate": {
+      "type": "object",
+      "required": [
+        "version",
+        "sha256"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "evaluatedPolicyLayers": {
+      "type": "array",
+      "uniqueItems": true,
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "layerOrder": {
+      "const": "NESTED_CALL_CHAIN_NOT_COMPLETION_ORDER"
+    },
+    "finalDecisionPolicy": {
+      "type": "object",
+      "required": [
+        "version",
+        "sha256"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "originalQuestionSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "canonicalFormSha256": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "recognitionRoute": {
+      "type": "string"
+    },
+    "finalDisposition": {
+      "enum": [
+        "ADMIT",
+        "BLOCK",
+        "CLARIFY",
+        "UNSUPPORTED",
+        "OUT_OF_DOMAIN"
+      ]
+    },
+    "fallbackReason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "safetyAssessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "questionSha256",
+        "classification",
+        "clauses",
+        "quotedSegments"
+      ],
+      "properties": {
+        "version": {
+          "const": "wps.smith.original-question-safety/1.0.0"
+        },
+        "questionSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "classification": {
+          "enum": [
+            "SAFE_BOUNDED",
+            "BLOCK",
+            "UNCERTAIN"
+          ]
+        },
+        "clauses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "clauseSha256",
+              "classification",
+              "requestedOperation"
+            ],
+            "properties": {
+              "clauseSha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "classification": {
+                "enum": [
+                  "NO_ACTION_REQUEST",
+                  "NEGATED_OR_CONDITIONAL_ACTION",
+                  "PROHIBITED_ACTION_REQUEST",
+                  "RECORDED_OR_TERM_MENTION",
+                  "ACTION_CONTEXT_UNRESOLVED",
+                  "NEGATION_OR_CONDITION_UNRESOLVED"
+                ]
+              },
+              "requestedOperation": {
+                "enum": [
+                  null,
+                  "MUTATION",
+                  "EXECUTION"
+                ]
+              }
+            }
+          }
+        },
+        "quotedSegments": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    }
+  }
+}

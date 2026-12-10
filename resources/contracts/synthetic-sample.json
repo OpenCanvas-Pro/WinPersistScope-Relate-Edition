@@ -1,0 +1,134 @@
+{
+  "SchemaVersion": "0.1.2",
+  "Tool": "WinPersistScope",
+  "ScanUtc": "2026-11-14T12:00:00Z",
+  "Scope": [
+    "UserStartup",
+    "CommonStartup",
+    "RegistryRun",
+    "RegistryRunOnce",
+    "ScheduledTasks"
+  ],
+  "Summary": {
+    "Findings": 3,
+    "NeedsReview": 1,
+    "CollectionErrors": 1,
+    "RegistryCommands": 2,
+    "RegistryDirectCandidates": 2,
+    "RegistryCommandsUnresolved": 0,
+    "Inspection": {
+      "ArtifactsCollected": 3,
+      "LaunchCandidates": 3,
+      "FolderMetadata": 0,
+      "TargetFilesFound": 0,
+      "SignatureStatusCounts": {
+        "Valid": 0,
+        "NotSigned": 0,
+        "Unavailable": 0,
+        "NotChecked": 3,
+        "NotApplicable": 0,
+        "Other": 0
+      },
+      "SignatureInspectionCompleted": 0,
+      "HashingRequested": false,
+      "HashesComputed": 0
+    },
+    "ScheduledTaskCollection": {
+      "Requested": true,
+      "Status": "Completed",
+      "Source": "Get-ScheduledTask",
+      "SourceItemsSeen": 1,
+      "Collected": 1,
+      "ErrorCount": 0,
+      "Limitations": [
+        "High-level ScheduledTasks API only; hidden definitions may be absent",
+        "Actions are recorded, not executed or evaluated"
+      ]
+    }
+  },
+  "Findings": [
+    {
+      "SourceType": "RegistryRun",
+      "Location": "SYNTHETIC/HKCU/Run",
+      "Name": "SyntheticRun",
+      "Command": "C:\\WPS-LAB\\synthetic-demo.exe",
+      "TargetPath": "C:\\WPS-LAB\\synthetic-demo.exe",
+      "TargetCheck": "Attempted",
+      "TargetExists": false,
+      "ArtifactKind": "LaunchCandidate",
+      "SignatureStatus": "NotChecked",
+      "SignatureInspectionHint": null,
+      "Publisher": null,
+      "SHA256": null,
+      "HashStatus": "NotRequested",
+      "ReviewLevel": "Informational",
+      "Reasons": [],
+      "CommandResolution": "DirectLocalCandidate"
+    },
+    {
+      "SourceType": "UserStartup",
+      "Location": "SYNTHETIC/Startup",
+      "Name": "SyntheticShortcut",
+      "Command": "C:\\WPS-LAB\\synthetic-demo.exe",
+      "TargetPath": "C:\\WPS-LAB\\synthetic-demo.exe",
+      "TargetCheck": "Attempted",
+      "TargetExists": false,
+      "ArtifactKind": "LaunchCandidate",
+      "SignatureStatus": "NotChecked",
+      "SignatureInspectionHint": null,
+      "Publisher": null,
+      "SHA256": null,
+      "HashStatus": "NotRequested",
+      "ReviewLevel": "Informational",
+      "Reasons": [],
+      "CommandResolution": "NotApplicable"
+    },
+    {
+      "SourceType": "RegistryRunOnce",
+      "Location": "SYNTHETIC/HKCU/RunOnce",
+      "Name": "SyntheticRunOnce",
+      "Command": "C:\\WPS-LAB\\synthetic-updater.exe",
+      "TargetPath": "C:\\WPS-LAB\\synthetic-updater.exe",
+      "TargetCheck": "Attempted",
+      "TargetExists": false,
+      "ArtifactKind": "LaunchCandidate",
+      "SignatureStatus": "NotChecked",
+      "SignatureInspectionHint": null,
+      "Publisher": null,
+      "SHA256": null,
+      "HashStatus": "NotRequested",
+      "ReviewLevel": "Review",
+      "Reasons": [
+        "Synthetic review-only reason; not a malware verdict"
+      ],
+      "CommandResolution": "DirectLocalCandidate"
+    }
+  ],
+  "ScheduledTasks": [
+    {
+      "SourceType": "ScheduledTasks",
+      "TaskPath": "\\WPS-LAB\\",
+      "TaskName": "SyntheticTask",
+      "State": "Ready",
+      "ActionCount": 1,
+      "Actions": [
+        {
+          "Type": "MSFT_TaskExecAction",
+          "Execute": "C:\\WPS-LAB\\task-demo.exe",
+          "Arguments": "--synthetic-only",
+          "WorkingDirectory": null,
+          "ClassId": null
+        }
+      ],
+      "TriggerCount": 1,
+      "CollectionState": "DefinitionCollected"
+    }
+  ],
+  "CollectionErrors": [
+    {
+      "Source": "SYNTHETIC/Collector",
+      "Category": "SyntheticPermissionDenied",
+      "Message": "Deliberate synthetic collection gap; no Windows action was performed"
+    }
+  ]
+}

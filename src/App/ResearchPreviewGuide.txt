@@ -1,0 +1,12 @@
+WinPersistScope — Relate Edition · Research preview user guide
+
+1. Choose a dataset in Datasets. Activation verifies and loads an existing immutable synthetic snapshot; it does not import evidence or rebuild its database.
+2. Open Investigation Workspace to inspect nodes, directed relationships and recorded properties. Layout, visual scope and node selection do not establish evidence or authorize investigation.
+3. G02 supports deterministic Guided investigation without Ollama. Evidence Explorer displays its original execution record. An empty result does not establish global absence.
+4. Agent SMITH is optional local AI. In Settings, check the local environment and review the pinned model identity and preflight. Automatic preparation can be disabled; manual preparation loads an already installed model into RAM/VRAM. First-response latency may include loading. Residency is observed, not continuously guaranteed.
+5. Submit an English question with an existing node ID. SMITH remains governed read-only with existing execution guards. Its Supporting evidence and Execution details remain in Workspace. Save JSON exports a diagnostic, not an original receipt.
+6. Use Collapse details to close a long technical section and return focus to its header. This does not run an investigation or change graph evidence.
+
+G02-VAR-01 remains experimental; Guided is unavailable and historical directional limitations remain. Recorded data does not establish execution, maliciousness or global absence. No malware verdict, arbitrary-dataset generalization, production or distribution qualification is claimed.
+
+Dependency installation and download progress are not implemented in this research-preview candidate. Setup guidance does not install or update software. Do not replace shared models or external installations silently. Packaging must verify approved artifacts, licenses, disk requirements, confirmation, progress and cancellation before any installation feature is released.

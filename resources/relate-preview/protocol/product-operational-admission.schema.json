@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "wps.smith.product-operational-admission/1",
+  "type": "object",
+  "required": ["schema", "mode", "origin", "requestId", "planId", "questionSha256", "validatedPlanSha256", "semanticBindingSha256", "sessionGeneration", "snapshot", "model", "modelDigest", "semanticPolicy", "queryLibrary", "allowedOperation", "technicalBounds", "createdEpoch", "cumulativeInvestigationQuota", "cumulativeLlmCallQuota", "sessionUsageExpiresAt"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": "wps.smith.product-operational-admission/1"},
+    "mode": {"const": "PRODUCT_GOVERNED_READ_ONLY"},
+    "origin": {"const": "HOST_PRODUCT_POLICY"},
+    "requestId": {"type": "string", "pattern": "^[a-f0-9]{32}$"},
+    "planId": {"type": "string", "pattern": "^[a-f0-9]{32}$"},
+    "questionSha256": {"$ref": "#/$defs/hash"},
+    "validatedPlanSha256": {"$ref": "#/$defs/hash"},
+    "semanticBindingSha256": {"$ref": "#/$defs/hash"},
+    "sessionGeneration": {"type": "string", "minLength": 1},
+    "snapshot": {"type": "object"},
+    "model": {"const": "gemma4:e4b-it-q4_K_M"},
+    "modelDigest": {"const": "dc35e8d9c6061baa6f0fa870975ab6932e2542b579b13ea0f199fa4bb7300c9c"},
+    "semanticPolicy": {"type": "object"},
+    "queryLibrary": {"type": "object", "required": ["path", "sha256"], "additionalProperties": false, "properties": {"path": {"enum": ["query-library-v0.1.json", "query-library-g02-var-01.json"]}, "sha256": {"$ref": "#/$defs/hash"}}},
+    "allowedOperation": {"enum": ["ENTITY_PROPERTIES", "NEIGHBORS", "RECORDED_PROVENANCE"]},
+    "technicalBounds": {"type": "object", "required": ["maxRows", "maxHops", "consistencyReadLimit", "retries", "individualPlanExpiresEpoch"], "additionalProperties": false, "properties": {"maxRows": {"const": 32}, "maxHops": {"const": 1}, "consistencyReadLimit": {"const": 64}, "retries": {"const": 0}, "individualPlanExpiresEpoch": {"type": "number"}}},
+    "createdEpoch": {"type": "number"},
+    "cumulativeInvestigationQuota": {"type": "null"},
+    "cumulativeLlmCallQuota": {"type": "null"},
+    "sessionUsageExpiresAt": {"type": "null"}
+  },
+  "$defs": {"hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"}}
+}

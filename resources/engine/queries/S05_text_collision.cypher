@@ -1,0 +1,1 @@
+MATCH (a:AdversarialTarget {id: 'ADV-TARGET-A'}), (b:AdversarialTarget {id: 'ADV-TARGET-B'}) WHERE a.path_text = b.path_text RETURN a.id AS left_id, b.id AS right_id, a.path_text AS shared_text, a.identity_status AS left_status, b.identity_status AS right_status, a.source_pointer AS left_pointer, b.source_pointer AS right_pointer LIMIT 8

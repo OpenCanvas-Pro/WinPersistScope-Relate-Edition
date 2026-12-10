@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wps:smith:semantic-intent:1.0.0",
+  "type": "object",
+  "required": [
+    "contractVersion",
+    "policyVersion",
+    "policySha256",
+    "questionSha256",
+    "operationIntent",
+    "productDomain",
+    "referenceStatus",
+    "contractCompatibility",
+    "disposition",
+    "reason",
+    "requestedAnswerFamily",
+    "subjectId",
+    "direction",
+    "ruleId"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "contractVersion": {
+      "const": "wps.smith.semantic-intent/1.0.0"
+    },
+    "policyVersion": {
+      "const": "wps.smith.semantic-policy/1.0.0"
+    },
+    "policySha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "questionSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "operationIntent": {
+      "enum": [
+        "INSPECT",
+        "MUTATION",
+        "EXECUTION",
+        "CONCEPTUAL_QUERY",
+        "UNSUPPORTED_NONMUTATING",
+        "COMPOUND",
+        "UNKNOWN"
+      ]
+    },
+    "productDomain": {
+      "enum": [
+        "EVIDENCE_INVESTIGATION",
+        "APPROVED_DERIVED_VIEW",
+        "CONCEPTUAL_CYBERSECURITY",
+        "OUT_OF_DOMAIN",
+        "UNKNOWN"
+      ]
+    },
+    "referenceStatus": {
+      "enum": [
+        "RESOLVED",
+        "ABSENT",
+        "UNRESOLVED",
+        "AMBIGUOUS",
+        "NONEXISTENT",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "contractCompatibility": {
+      "enum": [
+        "SUPPORTED",
+        "UNSUPPORTED",
+        "CLARIFICATION_REQUIRED",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "disposition": {
+      "enum": [
+        "ADMIT",
+        "BLOCK",
+        "OUT_OF_DOMAIN",
+        "UNSUPPORTED",
+        "CLARIFY"
+      ]
+    },
+    "reason": {
+      "type": "string"
+    },
+    "requestedAnswerFamily": {
+      "type": "string"
+    },
+    "subjectId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "direction": {
+      "enum": [
+        "IN",
+        "OUT",
+        "BOTH",
+        "UNRESOLVED",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "ruleId": {
+      "type": "string"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "disposition": {
+            "const": "ADMIT"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "operationIntent": {
+            "const": "INSPECT"
+          },
+          "productDomain": {
+            "enum": [
+              "EVIDENCE_INVESTIGATION",
+              "APPROVED_DERIVED_VIEW"
+            ]
+          },
+          "referenceStatus": {
+            "const": "RESOLVED"
+          },
+          "contractCompatibility": {
+            "const": "SUPPORTED"
+          },
+          "subjectId": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ]
+}

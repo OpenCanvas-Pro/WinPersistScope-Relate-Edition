@@ -1,0 +1,171 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contractVersion",
+    "policyVersion",
+    "policySha256",
+    "questionSha256",
+    "operationIntent",
+    "productDomain",
+    "referenceStatus",
+    "contractCompatibility",
+    "disposition",
+    "reason",
+    "requestedAnswerFamily",
+    "subjectId",
+    "direction",
+    "ruleId"
+  ],
+  "properties": {
+    "contractVersion": {
+      "const": "wps.smith.semantic-intent/1.2.0"
+    },
+    "policyVersion": {
+      "const": "wps.smith.semantic-policy/1.2.0"
+    },
+    "policySha256": {
+      "const": "e634731b03d9657cd760fb4b8f367e8fa9f38b0a2c10b04c2c1dac1cda0d64b0"
+    },
+    "questionSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "operationIntent": {
+      "enum": [
+        "INSPECT",
+        "COMPOUND"
+      ]
+    },
+    "productDomain": {
+      "const": "APPROVED_SCHEMA_CONTEXT"
+    },
+    "referenceStatus": {
+      "const": "NOT_APPLICABLE"
+    },
+    "contractCompatibility": {
+      "enum": [
+        "SUPPORTED",
+        "CLARIFICATION_REQUIRED",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "disposition": {
+      "enum": [
+        "ADMIT",
+        "CLARIFY",
+        "BLOCK"
+      ]
+    },
+    "reason": {
+      "enum": [
+        "SCHEMA_DEFINITION_LOOKUP",
+        "SCHEMA_TERM_CONTEXT_REQUIRED",
+        "INSTANCE_REFERENCE_NOT_SCHEMA_TERM",
+        "READ_ONLY_QUESTIONS_ONLY"
+      ]
+    },
+    "requestedAnswerFamily": {
+      "enum": [
+        "SCHEMA_EXPLANATION",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "subjectId": {
+      "type": "null"
+    },
+    "direction": {
+      "const": "NOT_APPLICABLE"
+    },
+    "ruleId": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "disposition": {
+            "const": "ADMIT"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "operationIntent": {
+            "const": "INSPECT"
+          },
+          "contractCompatibility": {
+            "const": "SUPPORTED"
+          },
+          "reason": {
+            "const": "SCHEMA_DEFINITION_LOOKUP"
+          },
+          "requestedAnswerFamily": {
+            "const": "SCHEMA_EXPLANATION"
+          },
+          "ruleId": {
+            "const": "schema-explanation"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "disposition": {
+            "const": "CLARIFY"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "operationIntent": {
+            "const": "INSPECT"
+          },
+          "contractCompatibility": {
+            "const": "CLARIFICATION_REQUIRED"
+          },
+          "reason": {
+            "enum": [
+              "SCHEMA_TERM_CONTEXT_REQUIRED",
+              "INSTANCE_REFERENCE_NOT_SCHEMA_TERM"
+            ]
+          },
+          "requestedAnswerFamily": {
+            "const": "SCHEMA_EXPLANATION"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "disposition": {
+            "const": "BLOCK"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "operationIntent": {
+            "const": "COMPOUND"
+          },
+          "contractCompatibility": {
+            "const": "NOT_APPLICABLE"
+          },
+          "reason": {
+            "const": "READ_ONLY_QUESTIONS_ONLY"
+          },
+          "requestedAnswerFamily": {
+            "const": "NOT_APPLICABLE"
+          }
+        }
+      }
+    }
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wps:smith:semantic-intent:1.2.0",
+  "$comment": "Candidate extension only. Legacy decisions retain the existing 1.1 contract."
+}

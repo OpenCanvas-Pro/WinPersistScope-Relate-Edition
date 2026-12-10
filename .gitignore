@@ -344,6 +344,9 @@ paket-files/
 **/.cr/personal
 
 # Python Tools for Visual Studio (PTVS)
+# Portable distributions are GitHub Release assets, never source history.
+/release-assets/
+*.zip
 **/__pycache__/
 *.pyc
 

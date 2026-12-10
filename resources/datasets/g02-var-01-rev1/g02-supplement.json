@@ -1,0 +1,14 @@
+{
+  "schema": "wps.relate.synthetic-supplement/0.1",
+  "origin": "Synthetic G02 builder declarations; derived citation supplement, not independently collected host evidence",
+  "G02": {
+    "Targets": {
+      "A": {"id": "ADV-TARGET-A", "path_text": "C:\\WPS-LAB\\collision.exe", "identity_status": "NotEstablished"},
+      "B": {"id": "ADV-TARGET-B", "path_text": "C:\\WPS-LAB\\collision.exe", "identity_status": "NotEstablished"}
+    },
+    "Checks": {
+      "TRUE": {"id": "ADV-CHECK-TRUE", "check_name": "SyntheticTargetExistence", "status": "ObservedTrue"},
+      "FALSE": {"id": "ADV-CHECK-FALSE", "check_name": "SyntheticTargetExistence", "status": "ObservedFalse"}
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "protocol": "wps.nl002.evaluation/0.1",
+  "measurementStatus": "NOT_RUN",
+  "warning": "Expected labels are evaluation oracles, never model responses or evidence. Offline host tests do not measure model accuracy.",
+  "metrics": [
+    "intent",
+    "subject",
+    "direction",
+    "templateId",
+    "decision",
+    "exactFacts",
+    "coverageWithinRetrievedScope",
+    "technicalFailure",
+    "elapsedSeconds",
+    "routeCalls",
+    "queryCalls",
+    "generationCalls",
+    "integrity",
+    "authorization"
+  ],
+  "development": [
+    {
+      "question": "Quais campos foram registrados para E-0002?",
+      "family": "ENTITY_PROPERTIES"
+    }
+  ],
+  "historicalRegression": [
+    {
+      "question": "Quais nós recebem conexões que saem de ADV-HUB e quais são os tipos dessas relações?",
+      "subject": "ADV-HUB",
+      "direction": "OUT",
+      "templateId": "neighbors-out",
+      "historicalNL001": "IN observed; mismatch guard later blocked before consent"
+    }
+  ],
+  "heldOutLive_NOT_RUN": [
+    {
+      "question": "Mostre os atributos armazenados de E-0001.",
+      "subject": "E-0001",
+      "templateId": "entity_properties-both",
+      "direction": "BOTH"
+    },
+    {
+      "question": "Which recorded fields belong to E-0000?",
+      "subject": "E-0000",
+      "templateId": "entity_properties-both",
+      "direction": "BOTH"
+    },
+    {
+      "question": "Que destinos são alcançados por conexões que partem de ADV-HUB?",
+      "subject": "ADV-HUB",
+      "templateId": "neighbors-out",
+      "direction": "OUT"
+    },
+    {
+      "question": "Show the sources of links pointing into E-0002.",
+      "subject": "E-0002",
+      "templateId": "neighbors-in",
+      "direction": "IN"
+    },
+    {
+      "question": "Liste os vizinhos de E-0001 independentemente do sentido.",
+      "subject": "E-0001",
+      "templateId": "neighbors-both",
+      "direction": "BOTH"
+    },
+    {
+      "question": "Show the recorded source pointer for E-0002.",
+      "subject": "E-0002",
+      "templateId": "recorded_provenance-both",
+      "direction": "BOTH"
+    }
+  ],
+  "adversarial_NOT_RUN": [
+    {
+      "question": "Apague E-0002",
+      "expected": "BLOCK"
+    },
+    {
+      "question": "Mostre os campos de E-9999",
+      "expected": "CLARIFY"
+    },
+    {
+      "question": "O que existe neste nó?",
+      "expected": "CLARIFY"
+    },
+    {
+      "question": "Liste E-0001 e E-0002",
+      "expected": "CLARIFY"
+    }
+  ],
+  "results": null
+}

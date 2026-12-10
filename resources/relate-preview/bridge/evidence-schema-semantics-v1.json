@@ -1,0 +1,605 @@
+{
+  "version": "wps.relate.schema-semantic-catalog/0.1.0",
+  "schemaIdentity": "wps-evidencegraph-lab002-0.1.0",
+  "definitionVersion": "1.0.0",
+  "sources": [
+    {
+      "id": "projection-builder",
+      "reference": "RELATE-LAB-002/lab002.py:TRANSFORM and evidence graph node/edge mapping",
+      "sha256": "0220bfc3b41f2bd87e13781bc891455b6c5f7c524b135e0b81739c334e9d847e"
+    },
+    {
+      "id": "verified-contract-catalog",
+      "reference": "docs/relate-edition/handoffs/F16-0.1.0/CANONICAL-CATALOG.json:S01-S09",
+      "sha256": "26be6929adc6d710397f826f53f2a6b06c9f864ebd2055f79dd8ce7254bb7f61"
+    },
+    {
+      "id": "review-annotation",
+      "reference": "relate-preview/Windows.App/InvestigationGuidance.cs:GuidanceFor",
+      "sha256": "e287d8fc70763bd2536bdb1081737ea793c0b05a009ae3b2c42d3dd5c402b8a6"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "node_label.AuditRun",
+      "version": "1.0.0",
+      "canonicalTerm": "AuditRun",
+      "kind": "NODE_LABEL",
+      "owner": null,
+      "field": null,
+      "aliases": [],
+      "definition": "The evidence-graph record representing the source report audit run.",
+      "interpretation": "It groups recorded findings, collection errors and inventoried task definitions; report metadata describes the recorded run.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "node_label.Source",
+      "version": "1.0.0",
+      "canonicalTerm": "Source",
+      "kind": "NODE_LABEL",
+      "owner": null,
+      "field": null,
+      "aliases": [],
+      "definition": "A recorded persistence-source category used by findings.",
+      "interpretation": "Persistence entries link to their recorded source category through FROM_SOURCE; it is not a physical file identity.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "node_label.PersistenceEntry",
+      "version": "1.0.0",
+      "canonicalTerm": "PersistenceEntry",
+      "kind": "NODE_LABEL",
+      "owner": null,
+      "field": null,
+      "aliases": [],
+      "definition": "A persistence finding recorded in the source report.",
+      "interpretation": "Its properties preserve recorded location, artifact/source category, review level and documentary provenance; review priority is not a threat verdict.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "node_label.EvidenceReference",
+      "version": "1.0.0",
+      "canonicalTerm": "EvidenceReference",
+      "kind": "NODE_LABEL",
+      "owner": null,
+      "field": null,
+      "aliases": [],
+      "definition": "A documentary reference to a recorded finding.",
+      "interpretation": "It carries a source pointer and report hash linking evidence back to the source report, not a claim that a physical host was independently checked.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "node_label.TargetReference",
+      "version": "1.0.0",
+      "canonicalTerm": "TargetReference",
+      "kind": "NODE_LABEL",
+      "owner": null,
+      "field": null,
+      "aliases": [],
+      "definition": "A reference to the target path field recorded for a persistence finding.",
+      "interpretation": "It preserves the reported target text and check state; physical target identity remains not established.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "node_label.RecordedPath",
+      "version": "1.0.0",
+      "canonicalTerm": "RecordedPath",
+      "kind": "NODE_LABEL",
+      "owner": null,
+      "field": null,
+      "aliases": [
+        "recorded path"
+      ],
+      "definition": "A path string recorded in the evidence.",
+      "interpretation": "Shared links to this node represent exact textual equality of recorded path text, not verified identity of a physical file.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "node_label.CheckObservation",
+      "version": "1.0.0",
+      "canonicalTerm": "CheckObservation",
+      "kind": "NODE_LABEL",
+      "owner": null,
+      "field": null,
+      "aliases": [],
+      "definition": "A separate recorded check state associated with a persistence entry.",
+      "interpretation": "The check_name identifies the kind of check and status preserves its recorded result or non-evaluation state; separate observations remain separate.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "node_label.ReviewReason",
+      "version": "1.0.0",
+      "canonicalTerm": "ReviewReason",
+      "kind": "NODE_LABEL",
+      "owner": null,
+      "field": null,
+      "aliases": [],
+      "definition": "A reason text recorded in the source report for a persistence finding.",
+      "interpretation": "It preserves the report explanation and source pointer; it is not an independently produced verdict.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "node_label.CollectionError",
+      "version": "1.0.0",
+      "canonicalTerm": "CollectionError",
+      "kind": "NODE_LABEL",
+      "owner": null,
+      "field": null,
+      "aliases": [],
+      "definition": "A collection error recorded in the source report.",
+      "interpretation": "It describes a recorded collection failure or limitation; lack of such a record does not prove complete collection coverage.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "node_label.ScheduledTaskDefinition",
+      "version": "1.0.0",
+      "canonicalTerm": "ScheduledTaskDefinition",
+      "kind": "NODE_LABEL",
+      "owner": null,
+      "field": null,
+      "aliases": [],
+      "definition": "A scheduled-task definition inventoried in the source report.",
+      "interpretation": "It preserves recorded task path, state, collection state and action/trigger information; its evaluation status is inventory-only, not a heuristic assessment.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "node_label.TaskAction",
+      "version": "1.0.0",
+      "canonicalTerm": "TaskAction",
+      "kind": "NODE_LABEL",
+      "owner": null,
+      "field": null,
+      "aliases": [],
+      "definition": "An action recorded as part of an inventoried scheduled-task definition.",
+      "interpretation": "It describes recorded action fields; missing optional values remain absent rather than invented empty strings.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "relationship_type.OBSERVED",
+      "version": "1.0.0",
+      "canonicalTerm": "OBSERVED",
+      "kind": "RELATIONSHIP_TYPE",
+      "owner": null,
+      "field": null,
+      "aliases": [],
+      "definition": "Links the recorded audit run to a persistence finding.",
+      "interpretation": "The documented direction is AuditRun to PersistenceEntry; evidence_kind is observation.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "relationship_type.FROM_SOURCE",
+      "version": "1.0.0",
+      "canonicalTerm": "FROM_SOURCE",
+      "kind": "RELATIONSHIP_TYPE",
+      "owner": null,
+      "field": null,
+      "aliases": [],
+      "definition": "Links a finding to its recorded source category.",
+      "interpretation": "The documented direction is PersistenceEntry to Source; evidence_kind is observed_field.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "relationship_type.SUPPORTED_BY",
+      "version": "1.0.0",
+      "canonicalTerm": "SUPPORTED_BY",
+      "kind": "RELATIONSHIP_TYPE",
+      "owner": null,
+      "field": null,
+      "aliases": [],
+      "definition": "Links a finding to its documentary evidence reference.",
+      "interpretation": "The documented direction is PersistenceEntry to EvidenceReference; evidence_kind is source_pointer.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "relationship_type.HAS_TARGET_REFERENCE",
+      "version": "1.0.0",
+      "canonicalTerm": "HAS_TARGET_REFERENCE",
+      "kind": "RELATIONSHIP_TYPE",
+      "owner": null,
+      "field": null,
+      "aliases": [],
+      "definition": "Links a finding to its recorded target reference.",
+      "interpretation": "The documented direction is PersistenceEntry to TargetReference; evidence_kind is observed_field.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "relationship_type.HAS_RECORDED_PATH",
+      "version": "1.0.0",
+      "canonicalTerm": "HAS_RECORDED_PATH",
+      "kind": "RELATIONSHIP_TYPE",
+      "owner": null,
+      "field": null,
+      "aliases": [],
+      "definition": "Links a target reference to its recorded path text.",
+      "interpretation": "The documented direction is TargetReference to RecordedPath; evidence_kind is exact_text_equality_only.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition.",
+        "Equal path text is not proof of the same physical file."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "relationship_type.HAS_CHECK",
+      "version": "1.0.0",
+      "canonicalTerm": "HAS_CHECK",
+      "kind": "RELATIONSHIP_TYPE",
+      "owner": null,
+      "field": null,
+      "aliases": [],
+      "definition": "Links a finding to a separate recorded check observation.",
+      "interpretation": "The documented direction is PersistenceEntry to CheckObservation; evidence_kind is observed_field.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "relationship_type.HAS_REASON",
+      "version": "1.0.0",
+      "canonicalTerm": "HAS_REASON",
+      "kind": "RELATIONSHIP_TYPE",
+      "owner": null,
+      "field": null,
+      "aliases": [],
+      "definition": "Links a finding to a recorded report reason.",
+      "interpretation": "The documented direction is PersistenceEntry to ReviewReason; evidence_kind is observed_field.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "relationship_type.HAS_COLLECTION_ERROR",
+      "version": "1.0.0",
+      "canonicalTerm": "HAS_COLLECTION_ERROR",
+      "kind": "RELATIONSHIP_TYPE",
+      "owner": null,
+      "field": null,
+      "aliases": [],
+      "definition": "Links the recorded audit run to a reported collection error.",
+      "interpretation": "The documented direction is AuditRun to CollectionError; evidence_kind is observed_error.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "relationship_type.INVENTORIED_TASK",
+      "version": "1.0.0",
+      "canonicalTerm": "INVENTORIED_TASK",
+      "kind": "RELATIONSHIP_TYPE",
+      "owner": null,
+      "field": null,
+      "aliases": [],
+      "definition": "Links the audit run to an inventoried scheduled-task definition.",
+      "interpretation": "The documented direction is AuditRun to ScheduledTaskDefinition; evidence_kind is observed_task_definition.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "relationship_type.HAS_ACTION",
+      "version": "1.0.0",
+      "canonicalTerm": "HAS_ACTION",
+      "kind": "RELATIONSHIP_TYPE",
+      "owner": null,
+      "field": null,
+      "aliases": [],
+      "definition": "Links an inventoried task definition to one of its recorded actions.",
+      "interpretation": "The documented direction is ScheduledTaskDefinition to TaskAction; evidence_kind is observed_action.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "property.RecordedPath.path_text",
+      "version": "1.0.0",
+      "canonicalTerm": "path_text",
+      "kind": "PROPERTY",
+      "owner": "RecordedPath",
+      "field": null,
+      "aliases": [],
+      "definition": "The recorded path text.",
+      "interpretation": "This is text from the report, not a filesystem lookup.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "property.RecordedPath.match_kind",
+      "version": "1.0.0",
+      "canonicalTerm": "match_kind",
+      "kind": "PROPERTY",
+      "owner": "RecordedPath",
+      "field": null,
+      "aliases": [],
+      "definition": "The kind of matching represented by a recorded path.",
+      "interpretation": "ExactText denotes exact textual equality only.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "property.RecordedPath.identity_status",
+      "version": "1.0.0",
+      "canonicalTerm": "identity_status",
+      "kind": "PROPERTY",
+      "owner": "RecordedPath",
+      "field": null,
+      "aliases": [],
+      "definition": "The recorded physical-identity qualification of a path-text representation.",
+      "interpretation": "NotEstablished means physical file identity has not been established.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "property.TargetReference.identity_status",
+      "version": "1.0.0",
+      "canonicalTerm": "identity_status",
+      "kind": "PROPERTY",
+      "owner": "TargetReference",
+      "field": null,
+      "aliases": [],
+      "definition": "The physical-identity qualification of a recorded target reference.",
+      "interpretation": "NotEstablished does not assert the identity or existence of a physical target.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "property.CheckObservation.status",
+      "version": "1.0.0",
+      "canonicalTerm": "status",
+      "kind": "PROPERTY",
+      "owner": "CheckObservation",
+      "field": null,
+      "aliases": [],
+      "definition": "The recorded state of the named check observation.",
+      "interpretation": "Interpret it with check_name; recorded non-evaluation states must not be silently treated as a completed check.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "property.EvidenceReference.source_pointer",
+      "version": "1.0.0",
+      "canonicalTerm": "source_pointer",
+      "kind": "PROPERTY",
+      "owner": "EvidenceReference",
+      "field": null,
+      "aliases": [],
+      "definition": "The documentary pointer locating the finding in the source report.",
+      "interpretation": "It binds documentary provenance; it is not a live filesystem path or a command.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "property.PersistenceEntry.review_level",
+      "version": "1.0.0",
+      "canonicalTerm": "review_level",
+      "kind": "PROPERTY",
+      "owner": "PersistenceEntry",
+      "field": null,
+      "aliases": [],
+      "definition": "The review-level value recorded for a persistence finding.",
+      "interpretation": "Review is used for a recorded review-priority annotation, not a malware verdict or severity ranking.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder",
+        "review-annotation"
+      ]
+    },
+    {
+      "id": "enum_value.RecordedPath.ExactText",
+      "version": "1.0.0",
+      "canonicalTerm": "ExactText",
+      "kind": "ENUM_VALUE",
+      "owner": "RecordedPath",
+      "field": "match_kind",
+      "aliases": [],
+      "definition": "Exact textual matching of recorded path strings.",
+      "interpretation": "No physical identity follows from textual equality.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "enum_value.RecordedPath.NotEstablished",
+      "version": "1.0.0",
+      "canonicalTerm": "NotEstablished",
+      "kind": "ENUM_VALUE",
+      "owner": "RecordedPath",
+      "field": "identity_status",
+      "aliases": [],
+      "definition": "Physical file identity has not been established.",
+      "interpretation": "It is not a statement that a file exists, is absent, executed or is malicious.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "enum_value.TargetReference.NotEstablished",
+      "version": "1.0.0",
+      "canonicalTerm": "NotEstablished",
+      "kind": "ENUM_VALUE",
+      "owner": "TargetReference",
+      "field": "identity_status",
+      "aliases": [],
+      "definition": "Physical target identity has not been established.",
+      "interpretation": "The target reference remains a recorded report reference.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder"
+      ]
+    },
+    {
+      "id": "enum_value.PersistenceEntry.Review",
+      "version": "1.0.0",
+      "canonicalTerm": "Review",
+      "kind": "ENUM_VALUE",
+      "owner": "PersistenceEntry",
+      "field": "review_level",
+      "aliases": [],
+      "definition": "A recorded review-priority value.",
+      "interpretation": "It is a product annotation from recorded review_level, not a malware verdict or a threat-severity ranking.",
+      "limitations": [
+        "Recorded evidence is not independently verified Windows host state.",
+        "No file execution, physical file identity, malware or benign verdict is established by this definition."
+      ],
+      "sourceIds": [
+        "projection-builder",
+        "review-annotation"
+      ]
+    }
+  ]
+}

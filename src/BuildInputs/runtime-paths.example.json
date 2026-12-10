@@ -1,0 +1,7 @@
+{
+  "smithPython": "dependencies/python313/python.exe",
+  "workspacePython": "dependencies/python314/python.exe",
+  "relate": "dependencies/relate/relate.exe",
+  "dotnetRoot": "",
+  "stateRoot": ""
+}

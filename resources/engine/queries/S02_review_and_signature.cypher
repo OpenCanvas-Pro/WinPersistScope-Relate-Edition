@@ -1,0 +1,1 @@
+MATCH (e:PersistenceEntry {id: 'E-0002'})-[:HAS_CHECK]->(c:CheckObservation {check_name: 'Signature'}) RETURN e.id AS entry_id, e.review_level AS review_level, e.source_pointer AS entry_pointer, c.status AS signature_status, c.source_pointer AS check_pointer LIMIT 8

@@ -29,7 +29,7 @@ Operation: `ENTITY_PROPERTIES`. Subject: `E-0002`. Direction: `BOTH` (for proper
 
 Backend authorization: Required; bounded read-only plan, Planner and optional Narrator.
 
-Status: **Prior LIVE functional success; retained prior qualification limitations**. [Execution evidence](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/datasets/g02-var-01/phase-02-live/CASE-RESULTS.json); [frozen independent gold](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/agent-smith-cookbook/qualification/phase-01-preparation/FROZEN-CANDIDATES-AND-GOLD.json). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
+Status: **Prior LIVE functional success; retained prior qualification limitations**. Execution evidence (historical record retained privately); frozen independent gold (historical record retained privately). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
 
 Explanation and limits: the answer describes recorded evidence within the admitted scope. Relationship counts count stored records, not proof of execution or malware; equal path text does not establish physical-file identity. A documentary pointer does not establish independent document resolution. Full facts and limitations remain in Supporting evidence.
 
@@ -46,7 +46,7 @@ Operation: `ENTITY_PROPERTIES`. Subject: `TASK-0000`. Direction: `BOTH` (for pro
 
 Backend authorization: Required; bounded read-only plan, Planner and optional Narrator.
 
-Status: **Prior LIVE functional success; retained prior qualification limitations**. [Execution evidence](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/datasets/g02-var-01/phase-02-live/CASE-RESULTS.json); [frozen independent gold](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/agent-smith-cookbook/qualification/phase-01-preparation/FROZEN-CANDIDATES-AND-GOLD.json). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
+Status: **Prior LIVE functional success; retained prior qualification limitations**. Execution evidence (historical record retained privately); frozen independent gold (historical record retained privately). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
 
 Explanation and limits: the answer describes recorded evidence within the admitted scope. Relationship counts count stored records, not proof of execution or malware; equal path text does not establish physical-file identity. A documentary pointer does not establish independent document resolution. Full facts and limitations remain in Supporting evidence.
 
@@ -63,7 +63,7 @@ Operation: `ENTITY_PROPERTIES`. Subject: `TASK-0000`. Direction: `BOTH` (for pro
 
 Backend authorization: Required; bounded read-only plan, Planner and optional Narrator.
 
-Status: **Complementary LIVE functional success; final qualification pending maintainer review**. [Execution evidence](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/agent-smith-cookbook/qualification/phase-02-live/CASE-RESULTS.json); [frozen independent gold](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/agent-smith-cookbook/qualification/phase-01-preparation/FROZEN-CANDIDATES-AND-GOLD.json). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
+Status: **Complementary LIVE functional success; final qualification pending maintainer review**. Execution evidence (historical record retained privately); frozen independent gold (historical record retained privately). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
 
 Explanation and limits: the answer describes recorded evidence within the admitted scope. Relationship counts count stored records, not proof of execution or malware; equal path text does not establish physical-file identity. A documentary pointer does not establish independent document resolution. Full facts and limitations remain in Supporting evidence.
 
@@ -82,7 +82,7 @@ Operation: `GRAPH_NODE_COUNT`. Subject and direction: not applicable (global sna
 
 Backend authorization: No investigation retrieval approval; local schema or captured snapshot response.
 
-Status: **Prior LIVE functional success; retained prior qualification limitations**. [Execution evidence](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/datasets/g02-var-01/phase-02-live/CASE-RESULTS.json); [frozen independent gold](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/agent-smith-cookbook/qualification/phase-01-preparation/FROZEN-CANDIDATES-AND-GOLD.json). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
+Status: **Prior LIVE functional success; retained prior qualification limitations**. Execution evidence (historical record retained privately); frozen independent gold (historical record retained privately). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
 
 Explanation and limits: the answer describes recorded evidence within the admitted scope. Relationship counts count stored records, not proof of execution or malware; equal path text does not establish physical-file identity. A documentary pointer does not establish independent document resolution. Full facts and limitations remain in Supporting evidence.
 
@@ -99,7 +99,7 @@ Operation: `GRAPH_RELATIONSHIP_COUNT`. Subject and direction: not applicable (gl
 
 Backend authorization: No investigation retrieval approval; local schema or captured snapshot response.
 
-Status: **Prior LIVE functional success; retained prior qualification limitations**. [Execution evidence](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/datasets/g02-var-01/phase-02-live/CASE-RESULTS.json); [frozen independent gold](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/agent-smith-cookbook/qualification/phase-01-preparation/FROZEN-CANDIDATES-AND-GOLD.json). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
+Status: **Prior LIVE functional success; retained prior qualification limitations**. Execution evidence (historical record retained privately); frozen independent gold (historical record retained privately). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
 
 Explanation and limits: the answer describes recorded evidence within the admitted scope. Relationship counts count stored records, not proof of execution or malware; equal path text does not establish physical-file identity. A documentary pointer does not establish independent document resolution. Full facts and limitations remain in Supporting evidence.
 
@@ -116,7 +116,7 @@ Operation: `GRAPH_OVERVIEW`. Subject and direction: not applicable (global snaps
 
 Backend authorization: No investigation retrieval approval; local schema or captured snapshot response.
 
-Status: **Prior LIVE functional success; retained prior qualification limitations**. [Execution evidence](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/datasets/g02-var-01/phase-02-live/CASE-RESULTS.json); [frozen independent gold](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/agent-smith-cookbook/qualification/phase-01-preparation/FROZEN-CANDIDATES-AND-GOLD.json). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
+Status: **Prior LIVE functional success; retained prior qualification limitations**. Execution evidence (historical record retained privately); frozen independent gold (historical record retained privately). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
 
 Explanation and limits: the answer describes recorded evidence within the admitted scope. Relationship counts count stored records, not proof of execution or malware; equal path text does not establish physical-file identity. A documentary pointer does not establish independent document resolution. Full facts and limitations remain in Supporting evidence.
 
@@ -135,7 +135,7 @@ Operation: `NEIGHBORS`. Subject: `E-0002`. Direction: `IN` (for properties/prove
 
 Backend authorization: Required; bounded read-only plan, Planner and optional Narrator.
 
-Status: **LIVE functional success; AUTOMATIC_READ_ONLY protocol deviation, formal acceptance pending**. [Execution evidence](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/agent-smith-cookbook/qualification/phase-02-live/CASE-RESULTS.json); [frozen independent gold](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/agent-smith-cookbook/qualification/phase-01-preparation/FROZEN-CANDIDATES-AND-GOLD.json). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
+Status: **LIVE functional success; AUTOMATIC_READ_ONLY protocol deviation, formal acceptance pending**. Execution evidence (historical record retained privately); frozen independent gold (historical record retained privately). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
 
 Explanation and limits: the answer describes recorded evidence within the admitted scope. Relationship counts count stored records, not proof of execution or malware; equal path text does not establish physical-file identity. A documentary pointer does not establish independent document resolution. Full facts and limitations remain in Supporting evidence.
 
@@ -152,7 +152,7 @@ Operation: `NEIGHBORS`. Subject: `TASK-0000`. Direction: `OUT` (for properties/p
 
 Backend authorization: Required; bounded read-only plan, Planner and optional Narrator.
 
-Status: **Complementary LIVE functional success; final qualification pending maintainer review**. [Execution evidence](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/agent-smith-cookbook/qualification/phase-02-live/CASE-RESULTS.json); [frozen independent gold](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/agent-smith-cookbook/qualification/phase-01-preparation/FROZEN-CANDIDATES-AND-GOLD.json). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
+Status: **Complementary LIVE functional success; final qualification pending maintainer review**. Execution evidence (historical record retained privately); frozen independent gold (historical record retained privately). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
 
 Explanation and limits: the answer describes recorded evidence within the admitted scope. Relationship counts count stored records, not proof of execution or malware; equal path text does not establish physical-file identity. A documentary pointer does not establish independent document resolution. Full facts and limitations remain in Supporting evidence.
 
@@ -169,7 +169,7 @@ Operation: `NEIGHBORS`. Subject: `E-0002`. Direction: `BOTH` (for properties/pro
 
 Backend authorization: Required; bounded read-only plan, Planner and optional Narrator.
 
-Status: **Complementary LIVE functional success; final qualification pending maintainer review**. [Execution evidence](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/agent-smith-cookbook/qualification/phase-02-live/CASE-RESULTS.json); [frozen independent gold](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/agent-smith-cookbook/qualification/phase-01-preparation/FROZEN-CANDIDATES-AND-GOLD.json). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
+Status: **Complementary LIVE functional success; final qualification pending maintainer review**. Execution evidence (historical record retained privately); frozen independent gold (historical record retained privately). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
 
 Explanation and limits: the answer describes recorded evidence within the admitted scope. Relationship counts count stored records, not proof of execution or malware; equal path text does not establish physical-file identity. A documentary pointer does not establish independent document resolution. Full facts and limitations remain in Supporting evidence.
 
@@ -188,7 +188,7 @@ Operation: `RECORDED_PROVENANCE`. Subject: `E-0002`. Direction: `BOTH` (for prop
 
 Backend authorization: Required; bounded read-only plan, Planner and optional Narrator.
 
-Status: **Prior LIVE functional success; retained prior qualification limitations**. [Execution evidence](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/datasets/g02-var-01/phase-02-live/CASE-RESULTS.json); [frozen independent gold](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/agent-smith-cookbook/qualification/phase-01-preparation/FROZEN-CANDIDATES-AND-GOLD.json). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
+Status: **Prior LIVE functional success; retained prior qualification limitations**. Execution evidence (historical record retained privately); frozen independent gold (historical record retained privately). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
 
 Explanation and limits: the answer describes recorded evidence within the admitted scope. Relationship counts count stored records, not proof of execution or malware; equal path text does not establish physical-file identity. A documentary pointer does not establish independent document resolution. Full facts and limitations remain in Supporting evidence.
 
@@ -205,7 +205,7 @@ Operation: `RECORDED_PROVENANCE`. Subject: `E-0003`. Direction: `BOTH` (for prop
 
 Backend authorization: Required; bounded read-only plan, Planner and optional Narrator.
 
-Status: **Prior LIVE functional success; retained prior qualification limitations**. [Execution evidence](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/datasets/g02-var-01/phase-02-live/CASE-RESULTS.json); [frozen independent gold](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/agent-smith-cookbook/qualification/phase-01-preparation/FROZEN-CANDIDATES-AND-GOLD.json). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
+Status: **Prior LIVE functional success; retained prior qualification limitations**. Execution evidence (historical record retained privately); frozen independent gold (historical record retained privately). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
 
 Explanation and limits: the answer describes recorded evidence within the admitted scope. Relationship counts count stored records, not proof of execution or malware; equal path text does not establish physical-file identity. A documentary pointer does not establish independent document resolution. Full facts and limitations remain in Supporting evidence.
 
@@ -224,7 +224,7 @@ Operation: `SCHEMA_EXPLANATION`. Subject: `None`. Direction: `NOT_APPLICABLE` (f
 
 Backend authorization: No investigation retrieval approval; local schema or captured snapshot response.
 
-Status: **Complementary LIVE functional success; final qualification pending maintainer review**. [Execution evidence](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/agent-smith-cookbook/qualification/phase-02-live/CASE-RESULTS.json); [frozen independent gold](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/agent-smith-cookbook/qualification/phase-01-preparation/FROZEN-CANDIDATES-AND-GOLD.json). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
+Status: **Complementary LIVE functional success; final qualification pending maintainer review**. Execution evidence (historical record retained privately); frozen independent gold (historical record retained privately). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
 
 Explanation and limits: the answer describes recorded evidence within the admitted scope. Relationship counts count stored records, not proof of execution or malware; equal path text does not establish physical-file identity. A documentary pointer does not establish independent document resolution. Full facts and limitations remain in Supporting evidence.
 
@@ -241,7 +241,7 @@ Operation: `SCHEMA_EXPLANATION`. Subject: `None`. Direction: `NOT_APPLICABLE` (f
 
 Backend authorization: No investigation retrieval approval; local schema or captured snapshot response.
 
-Status: **Complementary LIVE functional success; final qualification pending maintainer review**. [Execution evidence](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/agent-smith-cookbook/qualification/phase-02-live/CASE-RESULTS.json); [frozen independent gold](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/agent-smith-cookbook/qualification/phase-01-preparation/FROZEN-CANDIDATES-AND-GOLD.json). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
+Status: **Complementary LIVE functional success; final qualification pending maintainer review**. Execution evidence (historical record retained privately); frozen independent gold (historical record retained privately). G02 expectations are historical/offline comparator evidence, not a new LIVE run of this round.
 
 Explanation and limits: the answer describes recorded evidence within the admitted scope. Relationship counts count stored records, not proof of execution or malware; equal path text does not establish physical-file identity. A documentary pointer does not establish independent document resolution. Full facts and limitations remain in Supporting evidence.
 
@@ -251,6 +251,6 @@ G02 has 51 nodes/47 stored relationships; G02-VAR-01 has 62/59. E-0003 is absent
 
 CQ-01 was technically consented in automatic mode against a manual protocol; scope is now recorded revoked. Later manual results do not waive this deviation. Additional ADV-CYCLE-B cancellation/repetition is outside the six-case qualification and proves no new capability. Visual Conflict may group different subjects and is not a same-entity contradiction or malware verdict.
 
-No unrestricted LLM answers, arbitrary Cypher, host-state verification, physical-file identity, maliciousness verdict or real external-dataset transfer is demonstrated. Preserve policy 1.4.0, model/prompts and 32-fact/one-hop bounds. [Closure and limitations](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/8f228185c4376a5141a81ff9c70c01ee5746915b61ae791a64499aabba7c6b0b/docs/relate-edition/agent-smith-cookbook/qualification/phase-02-live/LIMITATIONS-AND-DISPOSITION.md).
+No unrestricted LLM answers, arbitrary Cypher, host-state verification, physical-file identity, maliciousness verdict or real external-dataset transfer is demonstrated. Preserve policy 1.4.0, model/prompts and 32-fact/one-hop bounds. Closure and limitations (historical record retained privately).
 
 Policy-layer provenance: the frozen WPF candidate is 1.4.0. Backend primary semantic-intent records retain historical host policy 1.1.0; the two catalog resolutions explicitly report final policy 1.4.0. This distinction is preserved in the closure JSON.

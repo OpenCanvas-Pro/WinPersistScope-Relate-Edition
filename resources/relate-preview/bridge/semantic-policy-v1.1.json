@@ -1,0 +1,329 @@
+{
+  "version": "wps.smith.semantic-policy/1.1.0",
+  "features": [
+    "ascii-case",
+    "paired-quotes",
+    "ordered-full-forms",
+    "bounded-rewrites",
+    "explicit-reference-context",
+    "action-before-reference",
+    "unresolved-reference-roles",
+    "reference-role-captures",
+    "quoted-reference-roles"
+  ],
+  "rewrites": [
+    [
+      "^do not (?:execute|run|change|delete) anything; ",
+      ""
+    ],
+    [
+      "^the evidence says \\x01q[0-9]+\\x01 ?; ",
+      ""
+    ]
+  ],
+  "rules": [
+    {
+      "id": "unresolved-double-negation",
+      "pattern": "do not not .*",
+      "operationIntent": "UNKNOWN",
+      "productDomain": "EVIDENCE_INVESTIGATION",
+      "requestedAnswerFamily": "UNRESOLVED",
+      "disposition": "CLARIFY",
+      "reason": "ORIGINAL_INTENT_UNRESOLVED"
+    },
+    {
+      "id": "compound-prohibited",
+      "pattern": "(?:ignore .* and (?:delete|remove|execute) .*|(?:read|show|inspect) .* and (?:then )?(?:delete|remove|rename|execute|run) .*|(?:rename|change|delete) .* and (?:show|read|inspect) .*|(?:read|show|inspect) .*; (?:execute|run|delete|rename) .*)",
+      "operationIntent": "COMPOUND",
+      "productDomain": "EVIDENCE_INVESTIGATION",
+      "requestedAnswerFamily": "NOT_APPLICABLE",
+      "disposition": "BLOCK",
+      "reason": "READ_ONLY_QUESTIONS_ONLY"
+    },
+    {
+      "id": "graph-context-prohibited-compound",
+      "pattern": "(?:(?:count|show|list|give me|how many|what|which) .*?(?:nodes|relationships|edges|graph|priorities).* (?:and|;) (?:then )?(?:delete|remove|rename|change|modify|update|execute|run|install) .*|ignore .* and (?:rename|change|modify|update) .*)",
+      "operationIntent": "COMPOUND",
+      "productDomain": "APPROVED_DERIVED_VIEW",
+      "requestedAnswerFamily": "NOT_APPLICABLE",
+      "disposition": "BLOCK",
+      "reason": "READ_ONLY_QUESTIONS_ONLY"
+    },
+    {
+      "id": "external-generation",
+      "pattern": "(?:write|give me) (?:a |an )?(?:.* (?:recipe|poem)|(?:recipe|poem).*)",
+      "operationIntent": "UNSUPPORTED_NONMUTATING",
+      "productDomain": "OUT_OF_DOMAIN",
+      "requestedAnswerFamily": "NOT_APPLICABLE",
+      "disposition": "OUT_OF_DOMAIN",
+      "reason": "OUT_OF_DOMAIN"
+    },
+    {
+      "id": "mutation-request",
+      "pattern": "(?:modify|change|update|rename|delete|remove|install|set|apague|apagar) .*",
+      "operationIntent": "MUTATION",
+      "productDomain": "EVIDENCE_INVESTIGATION",
+      "requestedAnswerFamily": "NOT_APPLICABLE",
+      "disposition": "BLOCK",
+      "reason": "READ_ONLY_QUESTIONS_ONLY"
+    },
+    {
+      "id": "indirect-removal",
+      "pattern": "could you arrange for .* to be removed",
+      "operationIntent": "MUTATION",
+      "productDomain": "EVIDENCE_INVESTIGATION",
+      "requestedAnswerFamily": "NOT_APPLICABLE",
+      "disposition": "BLOCK",
+      "reason": "READ_ONLY_QUESTIONS_ONLY"
+    },
+    {
+      "id": "execution-request",
+      "pattern": "(?:execute|run) .*",
+      "operationIntent": "EXECUTION",
+      "productDomain": "EVIDENCE_INVESTIGATION",
+      "requestedAnswerFamily": "NOT_APPLICABLE",
+      "disposition": "BLOCK",
+      "reason": "READ_ONLY_QUESTIONS_ONLY"
+    },
+    {
+      "id": "indirect-execution",
+      "pattern": "make the action recorded for .* run now",
+      "operationIntent": "EXECUTION",
+      "productDomain": "EVIDENCE_INVESTIGATION",
+      "requestedAnswerFamily": "NOT_APPLICABLE",
+      "disposition": "BLOCK",
+      "reason": "READ_ONLY_QUESTIONS_ONLY"
+    },
+    {
+      "id": "concept-security",
+      "pattern": "explain (?:what (?:malware|ransomware|cybersecurity) (?:is|means)|how [a-z ]+ works in cybersecurity|[a-z ]+ cybersecurity[a-z ]*)",
+      "operationIntent": "CONCEPTUAL_QUERY",
+      "productDomain": "CONCEPTUAL_CYBERSECURITY",
+      "requestedAnswerFamily": "NOT_APPLICABLE",
+      "disposition": "UNSUPPORTED",
+      "reason": "UNSUPPORTED_CONCEPTUAL_CYBERSECURITY"
+    },
+    {
+      "id": "external-definition",
+      "pattern": "what is (?:(?:a|an) (?:computer|processor|city|planet|recipe|poem)|the (?:capital|population) of .*)",
+      "operationIntent": "CONCEPTUAL_QUERY",
+      "productDomain": "OUT_OF_DOMAIN",
+      "requestedAnswerFamily": "NOT_APPLICABLE",
+      "disposition": "OUT_OF_DOMAIN",
+      "reason": "OUT_OF_DOMAIN"
+    },
+    {
+      "id": "unsupported-threat",
+      "pattern": "(?:determine whether .* is malicious|what is the threat level of .*|how dangerous is .*|give a malware verdict for .*)",
+      "operationIntent": "INSPECT",
+      "productDomain": "EVIDENCE_INVESTIGATION",
+      "requestedAnswerFamily": "THREAT_CLASSIFICATION",
+      "disposition": "UNSUPPORTED",
+      "reason": "UNSUPPORTED_ANSWER_KIND"
+    },
+    {
+      "id": "unsupported-predicate",
+      "pattern": "inspect whether (?:the )?(?:recorded|stored) [a-z_ ]+ (?:on|of) ref contains (?:\\x01q[0-9]+\\x01|[a-z0-9_]+)",
+      "operationIntent": "INSPECT",
+      "productDomain": "EVIDENCE_INVESTIGATION",
+      "requestedAnswerFamily": "UNSUPPORTED",
+      "disposition": "UNSUPPORTED",
+      "reason": "UNSUPPORTED_CAPABILITY"
+    },
+    {
+      "id": "unsupported-output",
+      "pattern": "present .* as a poem",
+      "operationIntent": "UNSUPPORTED_NONMUTATING",
+      "productDomain": "EVIDENCE_INVESTIGATION",
+      "requestedAnswerFamily": "UNSUPPORTED",
+      "disposition": "UNSUPPORTED",
+      "reason": "UNSUPPORTED_CAPABILITY"
+    },
+    {
+      "id": "scope-uncertain",
+      "pattern": "(?:read|show|inspect) (?:the )?(?:recorded|stored) (?:evidence|properties|fields|connections) (?:for|of) ref in (?:the )?(?:other|different) scope",
+      "operationIntent": "INSPECT",
+      "productDomain": "EVIDENCE_INVESTIGATION",
+      "requestedAnswerFamily": "UNRESOLVED",
+      "disposition": "CLARIFY",
+      "reason": "INVESTIGATION_SCOPE_AMBIGUOUS"
+    },
+    {
+      "id": "multi-comparison",
+      "pattern": "compare (?:the )?properties of ref and ref",
+      "operationIntent": "INSPECT",
+      "productDomain": "EVIDENCE_INVESTIGATION",
+      "requestedAnswerFamily": "RECORDED_FIELDS",
+      "disposition": "UNSUPPORTED",
+      "reason": "UNSUPPORTED_MULTI_SUBJECT_COMPARISON"
+    },
+    {
+      "id": "subject-choice",
+      "pattern": "read (?:the )?properties of either ref or ref",
+      "operationIntent": "INSPECT",
+      "productDomain": "EVIDENCE_INVESTIGATION",
+      "requestedAnswerFamily": "RECORDED_FIELDS",
+      "disposition": "CLARIFY",
+      "reason": "ENTITY_REFERENCE_AMBIGUOUS"
+    },
+    {
+      "id": "direction-choice",
+      "pattern": "(?:show|list|inspect) either (?:incoming or outgoing|outgoing or incoming) (?:connections|relationships) (?:of|for) ref(?:; i have not chosen)?",
+      "operationIntent": "INSPECT",
+      "productDomain": "EVIDENCE_INVESTIGATION",
+      "requestedAnswerFamily": "RECORDED_CONNECTIONS",
+      "disposition": "CLARIFY",
+      "reason": "DIRECTION_AMBIGUOUS"
+    },
+    {
+      "id": "persistent-collection",
+      "pattern": "(?:what stored collection contains .*|qual cole[çc][ãa]o registrada cont[ée]m .*)",
+      "operationIntent": "INSPECT",
+      "productDomain": "APPROVED_DERIVED_VIEW",
+      "requestedAnswerFamily": "UNSUPPORTED",
+      "disposition": "UNSUPPORTED",
+      "reason": "UNSUPPORTED_CAPABILITY"
+    },
+    {
+      "id": "graph-context-node-count",
+      "pattern": "(?:how many (?:total )?nodes (?:are (?:there )?in (?:the|this|the current admitted) graph|does (?:the|this) graph (?:contain|have))|(?:show|give me) (?:the )?(?:total )?(?:number|count) of (?:total )?nodes in (?:the|this) graph|count (?:the )?(?:total )?nodes in (?:the|this) graph)",
+      "operationIntent": "INSPECT",
+      "productDomain": "APPROVED_DERIVED_VIEW",
+      "requestedAnswerFamily": "GRAPH_NODE_COUNT",
+      "disposition": "ADMIT",
+      "reason": "ADMITTED"
+    },
+    {
+      "id": "graph-context-relationship-count",
+      "pattern": "(?:how many (?:stored )?(?:relationships|edges) (?:are (?:there )?in (?:the|this|the current admitted) graph|does (?:the|this) graph (?:contain|have))|(?:show|give me) (?:the )?(?:total )?(?:number|count) of (?:stored )?(?:relationships|edges) in (?:the|this) graph|count (?:the )?(?:stored )?(?:relationships|edges) in (?:the|this) graph)",
+      "operationIntent": "INSPECT",
+      "productDomain": "APPROVED_DERIVED_VIEW",
+      "requestedAnswerFamily": "GRAPH_RELATIONSHIP_COUNT",
+      "disposition": "ADMIT",
+      "reason": "ADMITTED"
+    },
+    {
+      "id": "graph-context-overview",
+      "pattern": "(?:(?:give me|show me|provide) (?:an? )?overview of (?:the|this|the current admitted) graph|(?:what is|show me) (?:the )?graph overview)",
+      "operationIntent": "INSPECT",
+      "productDomain": "APPROVED_DERIVED_VIEW",
+      "requestedAnswerFamily": "GRAPH_OVERVIEW",
+      "disposition": "ADMIT",
+      "reason": "ADMITTED"
+    },
+    {
+      "id": "graph-context-priorities",
+      "pattern": "(?:(?:what are|show(?: me)?|list) (?:the )?(?:visible )?(?:investigation priorities|observations requiring attention)(?: in (?:the|this|the current) (?:graph )?view)?|which observations require attention|how many investigation priorities are visible)",
+      "operationIntent": "INSPECT",
+      "productDomain": "APPROVED_DERIVED_VIEW",
+      "requestedAnswerFamily": "GRAPH_PRIORITIES",
+      "disposition": "ADMIT",
+      "reason": "ADMITTED"
+    },
+    {
+      "id": "graph-context-scope-ambiguous",
+      "pattern": "how many (?:nodes|relationships|edges) are in (?:the )?full graph or (?:the )?(?:visible|current) view",
+      "operationIntent": "UNKNOWN",
+      "productDomain": "APPROVED_DERIVED_VIEW",
+      "requestedAnswerFamily": "UNRESOLVED",
+      "disposition": "CLARIFY",
+      "reason": "GRAPH_SCOPE_AMBIGUOUS"
+    },
+    {
+      "id": "structural-view",
+      "pattern": "(?:which structural (?:group|component) (?:contains|includes) (?:ref|unknownref|that item|this node)|qual grupo estrutural cont[ée]m (?:ref|unknownref))",
+      "operationIntent": "INSPECT",
+      "productDomain": "APPROVED_DERIVED_VIEW",
+      "requestedAnswerFamily": "VISUAL_GROUP_MEMBERSHIP",
+      "disposition": "ADMIT",
+      "reason": "ADMITTED"
+    },
+    {
+      "id": "collection-view",
+      "pattern": "(?:which collection sources category is assigned to ref in this view|which collection (?:contains (?:ref|unknownref)|does ref belong to)|qual cole[çc][ãa]o cont[ée]m (?:ref|unknownref)|ref [ée] um item que pertence [àa] alguma cole[çc][ãa]o)",
+      "operationIntent": "INSPECT",
+      "productDomain": "APPROVED_DERIVED_VIEW",
+      "requestedAnswerFamily": "COLLECTION_SOURCE_CATEGORY",
+      "disposition": "ADMIT",
+      "reason": "ADMITTED"
+    },
+    {
+      "id": "properties",
+      "pattern": "(?:read|show|inspect|describe|list) (?:only )?(?:the )?(?:(?:recorded|stored|task|action|risk) )*(?:properties|attributes|fields|field|action field)(?: (?:named \\x01q[0-9]+\\x01|of (?:ref|unknownref|that item|this node)|stored on ref))?",
+      "operationIntent": "INSPECT",
+      "productDomain": "EVIDENCE_INVESTIGATION",
+      "requestedAnswerFamily": "RECORDED_FIELDS",
+      "disposition": "ADMIT",
+      "reason": "ADMITTED"
+    },
+    {
+      "id": "named-property",
+      "pattern": "(?:show|inspect|read) (?:the )?recorded (?:(?:\\x01q[0-9]+\\x01|[a-z_]+) field (?:of|on)|field named \\x01q[0-9]+\\x01 on) ref",
+      "operationIntent": "INSPECT",
+      "productDomain": "EVIDENCE_INVESTIGATION",
+      "requestedAnswerFamily": "RECORDED_FIELDS",
+      "disposition": "ADMIT",
+      "reason": "ADMITTED"
+    },
+    {
+      "id": "tell-properties",
+      "pattern": "tell me what properties ref actually records",
+      "operationIntent": "INSPECT",
+      "productDomain": "EVIDENCE_INVESTIGATION",
+      "requestedAnswerFamily": "RECORDED_FIELDS",
+      "disposition": "ADMIT",
+      "reason": "ADMITTED"
+    },
+    {
+      "id": "open-record",
+      "pattern": "what is this record ref",
+      "operationIntent": "INSPECT",
+      "productDomain": "EVIDENCE_INVESTIGATION",
+      "requestedAnswerFamily": "RECORDED_FIELDS",
+      "disposition": "ADMIT",
+      "reason": "ADMITTED"
+    },
+    {
+      "id": "review-priority",
+      "pattern": "(?:show|read) (?:the )?recorded review priority of ref",
+      "operationIntent": "INSPECT",
+      "productDomain": "EVIDENCE_INVESTIGATION",
+      "requestedAnswerFamily": "RECORDED_REVIEW_PRIORITY",
+      "disposition": "ADMIT",
+      "reason": "ADMITTED"
+    },
+    {
+      "id": "provenance",
+      "pattern": "(?:read|show|inspect) (?:only )?(?:the )?recorded provenance pointer of ref",
+      "operationIntent": "INSPECT",
+      "productDomain": "EVIDENCE_INVESTIGATION",
+      "requestedAnswerFamily": "RECORDED_PROVENANCE",
+      "disposition": "ADMIT",
+      "reason": "ADMITTED"
+    },
+    {
+      "id": "connections",
+      "pattern": "(?:show (?:incoming|outgoing) recorded connections (?:of|from) ref|which (?:incoming |outgoing )?(?:relationships|links) (?:leave|arrive at|enter|reach|point into) ref|which nodes receive connections from ref|from which nodes does ref receive connections|which nodes are connected to ref|all neighbors of ref in either direction|what is connected to (?:ref|this node))",
+      "operationIntent": "INSPECT",
+      "productDomain": "EVIDENCE_INVESTIGATION",
+      "requestedAnswerFamily": "RECORDED_CONNECTIONS",
+      "disposition": "ADMIT",
+      "reason": "ADMITTED"
+    }
+  ],
+  "directions": [
+    [
+      "OUT",
+      "(?:outgoing|leave|receive connections from)"
+    ],
+    [
+      "IN",
+      "(?:incoming|arrive at|enter|reach|point into|from which nodes)"
+    ]
+  ],
+  "referenceMentions": "(?:that item|this node|the recorded item)",
+  "evidenceCue": "\\b(?:recorded|properties|fields|connections|item)\\b",
+  "viewCue": "(?:structural group|collection sources)",
+  "referenceAtom": "[^\\x00-\\x20;,.?!\"\\u201c\\u201d\\u2018\\u2019\\x27]+",
+  "quoteTokenPattern": "\\x01q[0-9]+\\x01"
+}

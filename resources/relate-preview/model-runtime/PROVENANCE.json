@@ -1,0 +1,150 @@
+{
+  "excluded": "Experimental datasets, gold, holdouts, research archives and benchmark execution functions",
+  "files": [
+    {
+      "path": "fallback.py",
+      "sha256": "e8de21e8cae0b4aa5ecabc2acbd7fb7da7e78b206c0ea60e6b982c1124368969"
+    },
+    {
+      "path": "gate.py",
+      "sha256": "158bb65b74c9eb58b4db3dcd3363047426c75d79b3507affe70df3063bc48f52"
+    },
+    {
+      "path": "identity.py",
+      "sha256": "186c99f9a9fc492ff7f5ef371775db68b96c265c4e1df0eaffb5dd01dae295cc"
+    },
+    {
+      "path": "model-lock.json",
+      "sha256": "e0c931d545432385b05b39e7c1aaecb3a8d17a76d71eba6a2df5846b9673ed47"
+    },
+    {
+      "path": "portability.py",
+      "role": "APPROVED_DQ001_008_PORTABILITY_EXTENSION",
+      "sha256": "25c9cab2a7ae72130824e0eedfc23e77fea3ce4db91bc4559d06264cd6a7bb9b"
+    }
+  ],
+  "parentProvenanceSha256": "6074645cc95695555f3cdfdf3a87188582baf8186006dc2824a143fc69a7a9e9",
+  "portabilityContract": "wps.m4.content-attested-portability/1",
+  "publicProjection": {
+    "contract": "wps.public-reference-projection/1",
+    "historicalLockSha256": "3248734c856bc288bcfda26a8af732af9b6f63962554561f14e4d8010a26ebb4",
+    "rule": "Only historically bound absolute blob directories replaced by C:/model-store/blobs; exact directive, basename and all nonlocation metadata retained."
+  },
+  "publicReferenceDerivation": {
+    "referenceMapping": {
+      "M3": {
+        "historicalReferenceFullShowSha256": "9202a95f2651225b71738ebcecbc8a0dc6c9b5f1e06948c171997e420216ad7d",
+        "publicReferenceFullShowSha256": "3534c5c12fca719edb7b90a694e876cb4ae9777776fbc01787ef8bea57768cec"
+      },
+      "M4": {
+        "historicalReferenceFullShowSha256": "0fb9144cccf39a00f99e5af4a608cf8005c61c1523e2f2d1ea8ab8d5141a6933",
+        "publicReferenceFullShowSha256": "07c08faef46857b08c15137bc06c7636a20eecc3afee663f639377eeb44f17e0"
+      }
+    },
+    "rule": "Canonical full-show hashes after only the same role-bound location projection; frozen F110 input hashes independently verified.",
+    "sourceFileSha256": "01c9568bc663fdb3aeb69b5276097c0b7976bf3af9741730854d35ead8674c94"
+  },
+  "schema": "wps.model-runtime-extraction-and-portability/2",
+  "sources": [
+    {
+      "nodes": [
+        {
+          "astSha256": "306081b3954c3eb18b7425dcab0e696379b3f00aa5b58de25348e6ab03227b87",
+          "name": "MODELS"
+        },
+        {
+          "astSha256": "24f75bce769d1d18ae7bcaab3b5767cde6b1882652236c6827fb2da3daa27537",
+          "name": "EXPECTED"
+        },
+        {
+          "astSha256": "2aa691d557b6f67e490f2646b3af5da3d5f3a56b72bb4b79b6c66c27d35e6f1a",
+          "name": "F111_REVISION"
+        },
+        {
+          "astSha256": "4acf056a79b8042aad45276d5fa0c14f17c32c4c0dea878549b4e7f18c0c55e7",
+          "name": "EXPECTED_STABLE"
+        },
+        {
+          "astSha256": "0f26c343c2df5ca0a882d6bba282a7b2d7402e5ccc7b6ef3a39206f0c56431eb",
+          "name": "OPTIONS"
+        },
+        {
+          "astSha256": "08fdd26240041bab8bcd5f1c5b8699d48b97736c43c78c71b5897105c05f8558",
+          "name": "Failure"
+        },
+        {
+          "astSha256": "4ab2437fba6c617259a17ba10aea0910df2cacfedbd918ed75f2b56408698405",
+          "name": "NoRedirect"
+        },
+        {
+          "astSha256": "e4d374d67edbd3f6af5058ba7020e9f688101f16e5a0d3cf04e087063fe543b4",
+          "name": "CLIENT"
+        },
+        {
+          "astSha256": "70a6b73c3a8ea78953cbc23a2df544bd5dceda3651db24f865cce590fffc7c6c",
+          "name": "canonical"
+        },
+        {
+          "astSha256": "8dd59cc3f8cc05d94f8689155fda233b399aa85eb1de78c3e6bc595c1021df51",
+          "name": "sha"
+        },
+        {
+          "astSha256": "81f212864f166cfc92683cc40f35c57c7c1e67c1ccb9f448987dcd60ec9a6b5c",
+          "name": "h"
+        },
+        {
+          "astSha256": "404056ac701f27f2ae3d8fb5ab5cb358b74eb7a6b7b580e2a9593b8eaaf4b50c",
+          "name": "strict"
+        },
+        {
+          "astSha256": "81ce77319b71b2384144694448f80a510f12e870aaf0cc86b85aea54ea2732ec",
+          "name": "load"
+        },
+        {
+          "astSha256": "8eda308b3987695f8cd56c9c219cc1da33d167c46dc84b92b23fa4c81d5951d6",
+          "name": "endpoint"
+        },
+        {
+          "astSha256": "df1797be28d5131174ba753e2d6896f383fc3bb74b464a064774fa094c799e20",
+          "name": "digest"
+        },
+        {
+          "astSha256": "edcbf537bff8f5f4eb7c73b1f1bab6b45a24c9c5b8b2d67f63cb189cba180664",
+          "name": "F110_M4_PARAMETERS"
+        },
+        {
+          "astSha256": "65776ee2b92085537cf5c656cfb4ecee55ac3f174a596c592b8bdb96372bef5f",
+          "name": "show_core"
+        },
+        {
+          "astSha256": "b7ea6bfdecb2ea8da9de38fa31ad29b3c04e3401f010496ffcccc5ea3e43f6f6",
+          "name": "core_for_identity"
+        },
+        {
+          "astSha256": "d9f8f56f169e7832b50d70aab5892fa885a3eb86066968731111b43ab47ae9ee",
+          "name": "session_identity_view"
+        },
+        {
+          "astSha256": "8fb795f5e97aebb888889a325c8b02765b4367a0a34181172a5d4d1ea3091cfa",
+          "name": "verify_model_identity"
+        }
+      ],
+      "source": "RELATE-LAB-004-G04-F1.15-EN-M4-Policy-Gate-D0-2026-11-24\\vendor\\f111-r2\\f111.py",
+      "sourceSha256": "ddf28dac51f5c297bf6c8819b4e2f8f3ffdf80c45d6957041bcd99eaf886aebc"
+    },
+    {
+      "nodes": [
+        {
+          "astSha256": "53d54ab10c11d96e1d9a9bdb9f85d15313b13b0830f705758d87620fcc77c158",
+          "name": "reconcile_m4_modelfile"
+        },
+        {
+          "astSha256": "1812b827e4530148d97f5384e469ff12d849d1976954ca9e9133f41309a1d69d",
+          "name": "locked_m4_runtime"
+        }
+      ],
+      "source": "RELATE-LAB-004-G04-F1.15-EN-M4-Policy-Gate-D0-2026-11-24\\src\\f114_m4_bridge.py",
+      "sourceSha256": "bc49823be80fd14eac5dee907209b56289655fd733a6ed5190e3e5da30b0cb2c"
+    }
+  ]
+}

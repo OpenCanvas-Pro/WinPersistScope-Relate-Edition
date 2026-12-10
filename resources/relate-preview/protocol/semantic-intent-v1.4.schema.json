@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wps:smith:semantic-intent:1.4.0",
+  "type": "object",
+  "required": [
+    "contractVersion",
+    "policyVersion",
+    "policySha256",
+    "questionSha256",
+    "operationIntent",
+    "productDomain",
+    "referenceStatus",
+    "contractCompatibility",
+    "disposition",
+    "reason",
+    "requestedAnswerFamily",
+    "subjectId",
+    "direction",
+    "ruleId"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "contractVersion": {
+      "const": "wps.smith.semantic-intent/1.4.0"
+    },
+    "policyVersion": {
+      "const": "wps.smith.semantic-policy/1.4.0"
+    },
+    "policySha256": {
+      "const": "0848b9b4b52d2311f4440be6119efec000e96a4573439d3a359376f747f03241"
+    },
+    "questionSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "operationIntent": {
+      "enum": [
+        "INSPECT",
+        "MUTATION",
+        "EXECUTION",
+        "CONCEPTUAL_QUERY",
+        "UNSUPPORTED_NONMUTATING",
+        "COMPOUND",
+        "UNKNOWN"
+      ]
+    },
+    "productDomain": {
+      "enum": [
+        "EVIDENCE_INVESTIGATION",
+        "APPROVED_DERIVED_VIEW",
+        "CONCEPTUAL_CYBERSECURITY",
+        "OUT_OF_DOMAIN",
+        "UNKNOWN",
+        "APPROVED_SCHEMA_CONTEXT"
+      ]
+    },
+    "referenceStatus": {
+      "enum": [
+        "RESOLVED",
+        "ABSENT",
+        "UNRESOLVED",
+        "AMBIGUOUS",
+        "NONEXISTENT",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "contractCompatibility": {
+      "enum": [
+        "SUPPORTED",
+        "UNSUPPORTED",
+        "CLARIFICATION_REQUIRED",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "disposition": {
+      "enum": [
+        "ADMIT",
+        "BLOCK",
+        "OUT_OF_DOMAIN",
+        "UNSUPPORTED",
+        "CLARIFY"
+      ]
+    },
+    "reason": {
+      "type": "string"
+    },
+    "requestedAnswerFamily": {
+      "type": "string"
+    },
+    "subjectId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "direction": {
+      "enum": [
+        "IN",
+        "OUT",
+        "BOTH",
+        "UNRESOLVED",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "ruleId": {
+      "type": "string"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "disposition": {
+            "const": "ADMIT"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "operationIntent": {
+            "const": "INSPECT"
+          },
+          "referenceStatus": {
+            "const": "NOT_APPLICABLE"
+          },
+          "subjectId": {
+            "type": "null"
+          },
+          "direction": {
+            "const": "NOT_APPLICABLE"
+          },
+          "contractCompatibility": {
+            "const": "SUPPORTED"
+          }
+        },
+        "oneOf": [
+          {
+            "properties": {
+              "productDomain": {
+                "const": "APPROVED_DERIVED_VIEW"
+              },
+              "requestedAnswerFamily": {
+                "enum": [
+                  "GRAPH_NODE_COUNT",
+                  "GRAPH_RELATIONSHIP_COUNT",
+                  "GRAPH_OVERVIEW",
+                  "GRAPH_PRIORITIES"
+                ]
+              }
+            }
+          },
+          {
+            "properties": {
+              "productDomain": {
+                "const": "APPROVED_SCHEMA_CONTEXT"
+              },
+              "requestedAnswerFamily": {
+                "const": "SCHEMA_EXPLANATION"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "$comment": "Explicit compositional candidate. Unmodified backend admissions retain their historical contract."
+}

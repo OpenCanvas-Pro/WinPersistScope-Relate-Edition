@@ -1,0 +1,27 @@
+{
+  "version": "wps.smith.semantic-policy/1.2.0",
+  "intentVersion": "wps.smith.semantic-intent/1.2.0",
+  "bindingVersion": "wps.smith.schema-definition-binding/1.0.0",
+  "status": "CANDIDATE_EXPLICIT_OPT_IN_ONLY",
+  "extends": {
+    "version": "wps.smith.semantic-policy/1.1.0",
+    "sha256": "95441d700ea98882236939bbf936a5d488cb7b8f881c5fe41c48cca712affb6c"
+  },
+  "catalogVersion": "wps.relate.schema-semantic-catalog/0.1.0",
+  "catalogSha256": "91c8a1283aba6021709db667bc20c98ce2b905dfddca4d117b93c4be63679a62",
+  "schemaIdentity": "wps-evidencegraph-lab002-0.1.0",
+  "recognitionPrefix": "(?:what does|what is|explain)\\b",
+  "mutationExecutionPattern": "\\b(?:delete|remove|drop|create|merge|detach|write|rename|change|modify|update|execute|run|install|launch|erase|apagar|excluir|executar)\\b",
+  "grammar": [
+    "what does (?:the )?(?:(node label|relationship type|property|enumeration value|item) )?((?:[a-z][a-z0-9_.:-]{0,79}|\"[a-z0-9_.: -]{1,80}\"|'[a-z0-9_.: -]{1,80}'|“[a-z0-9_.: -]{1,80}”|‘[a-z0-9_.: -]{1,80}’))(?: (?:of|on) ((?:[a-z][a-z0-9_.:-]{0,79}|\"[a-z0-9_.: -]{1,80}\"|'[a-z0-9_.: -]{1,80}'|“[a-z0-9_.: -]{1,80}”|‘[a-z0-9_.: -]{1,80}’)))? mean",
+    "what is (?:(?:a|an|the) )?(?:(node label|relationship type|property|enumeration value|item) )?((?:[a-z][a-z0-9_.:-]{0,79}|\"[a-z0-9_.: -]{1,80}\"|'[a-z0-9_.: -]{1,80}'|“[a-z0-9_.: -]{1,80}”|‘[a-z0-9_.: -]{1,80}’))(?: (?:of|on) ((?:[a-z][a-z0-9_.:-]{0,79}|\"[a-z0-9_.: -]{1,80}\"|'[a-z0-9_.: -]{1,80}'|“[a-z0-9_.: -]{1,80}”|‘[a-z0-9_.: -]{1,80}’)))?",
+    "explain (?:the )?(?:(node label|relationship type|property|enumeration value|item) )?((?:[a-z][a-z0-9_.:-]{0,79}|\"[a-z0-9_.: -]{1,80}\"|'[a-z0-9_.: -]{1,80}'|“[a-z0-9_.: -]{1,80}”|‘[a-z0-9_.: -]{1,80}’))(?: (?:of|on) ((?:[a-z][a-z0-9_.:-]{0,79}|\"[a-z0-9_.: -]{1,80}\"|'[a-z0-9_.: -]{1,80}'|“[a-z0-9_.: -]{1,80}”|‘[a-z0-9_.: -]{1,80}’)))?"
+  ],
+  "kinds": {
+    "node label": "NODE_LABEL",
+    "relationship type": "RELATIONSHIP_TYPE",
+    "property": "PROPERTY",
+    "enumeration value": "ENUM_VALUE",
+    "item": "ANY"
+  }
+}

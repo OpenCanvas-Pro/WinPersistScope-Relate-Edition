@@ -1,0 +1,56 @@
+{
+  "version": "wps.smith.semantic-policy/1.3.0",
+  "intentVersion": "wps.smith.semantic-intent/1.3.0",
+  "bindingVersion": "wps.smith.schema-definition-binding/1.1.0",
+  "languageBindingVersion": "wps.smith.local-language-binding/1.0.0",
+  "status": "CANDIDATE_EXPLICIT_OPT_IN_ONLY",
+  "extends": {
+    "version": "wps.smith.semantic-policy/1.2.0",
+    "sha256": "e634731b03d9657cd760fb4b8f367e8fa9f38b0a2c10b04c2c1dac1cda0d64b0"
+  },
+  "catalogSha256": "91c8a1283aba6021709db667bc20c98ce2b905dfddca4d117b93c4be63679a62",
+  "catalogVersion": "wps.relate.schema-semantic-catalog/0.1.0",
+  "schemaIdentity": "wps-evidencegraph-lab002-0.1.0",
+  "prohibitionPrefix": "(?:what|how many|count|summari[sz]e|show|list|read|inspect|describe|define|explain|tell|ignore)\\b",
+  "prohibitionPattern": "\\b(?:delet(?:e|es|ed|ing)|remov(?:e|es|ed|ing)|drop(?:ped|ping)?|create|merge|detach|write|rename|chang(?:e|ed|ing)|modify|modif(?:ied|ying)|updat(?:e|ed|ing)|execut(?:e|ed|ing)|run|install|launch|erase)\\b",
+  "graphRules": [
+    {
+      "family": "GRAPH_NODE_COUNT",
+      "pattern": "(?:how many (?:total )?(?:graph )?nodes(?: are there(?: in (?:the|this) graph)?| does (?:the|this) graph (?:contain|have))?|what is (?:the )?(?:total )?(?:number|count) of (?:all )?(?:graph )?nodes|what is (?:the )?node count|count (?:(?:all|the|total) )*(?:graph )?nodes(?: in (?:the|this) graph)?)",
+      "canonicalQuestion": "How many nodes are there in the graph?"
+    },
+    {
+      "family": "GRAPH_RELATIONSHIP_COUNT",
+      "pattern": "(?:how many (?:total )?(?:graph )?(?:relationships|edges)(?: are there(?: in (?:the|this) graph)?| does (?:the|this) graph (?:contain|have))?|what is (?:the )?(?:total )?(?:number|count) of (?:all )?(?:graph )?(?:relationships|edges)|what is (?:the )?(?:relationship|edge) count|count (?:(?:all|the|total) )*(?:graph )?(?:relationships|edges)(?: in (?:the|this) graph)?)",
+      "canonicalQuestion": "How many relationships are there in the graph?"
+    },
+    {
+      "family": "GRAPH_OVERVIEW",
+      "pattern": "(?:(?:summarize|summarise) (?:the|this) graph|(?:show|give)(?: me)? (?:the |an? )?graph overview)",
+      "canonicalQuestion": "Give me an overview of the graph."
+    }
+  ],
+  "schemaGrammar": [
+    "what does (?:the )?(?:(node label|relationship type|property|enumeration value|item|term) )?((?:[a-z][a-z0-9_.:-]{0,79}|\"[a-z0-9_.: -]{1,80}\"|'[a-z0-9_.: -]{1,80}'|“[a-z0-9_.: -]{1,80}”|‘[a-z0-9_.: -]{1,80}’))(?: (?:of|on) ((?:[a-z][a-z0-9_.:-]{0,79}|\"[a-z0-9_.: -]{1,80}\"|'[a-z0-9_.: -]{1,80}'|“[a-z0-9_.: -]{1,80}”|‘[a-z0-9_.: -]{1,80}’)))? mean",
+    "what is (?:(?:a|an|the) )?(?:(node label|relationship type|property|enumeration value|item|term) )?((?:[a-z][a-z0-9_.:-]{0,79}|\"[a-z0-9_.: -]{1,80}\"|'[a-z0-9_.: -]{1,80}'|“[a-z0-9_.: -]{1,80}”|‘[a-z0-9_.: -]{1,80}’))(?: (?:of|on) ((?:[a-z][a-z0-9_.:-]{0,79}|\"[a-z0-9_.: -]{1,80}\"|'[a-z0-9_.: -]{1,80}'|“[a-z0-9_.: -]{1,80}”|‘[a-z0-9_.: -]{1,80}’)))?",
+    "explain (?:the )?(?:(node label|relationship type|property|enumeration value|item|term) )?((?:[a-z][a-z0-9_.:-]{0,79}|\"[a-z0-9_.: -]{1,80}\"|'[a-z0-9_.: -]{1,80}'|“[a-z0-9_.: -]{1,80}”|‘[a-z0-9_.: -]{1,80}’))(?: (?:of|on) ((?:[a-z][a-z0-9_.:-]{0,79}|\"[a-z0-9_.: -]{1,80}\"|'[a-z0-9_.: -]{1,80}'|“[a-z0-9_.: -]{1,80}”|‘[a-z0-9_.: -]{1,80}’)))?",
+    "define (?:the )?(?:(node label|relationship type|property|enumeration value|item|term) )?((?:[a-z][a-z0-9_.:-]{0,79}|\"[a-z0-9_.: -]{1,80}\"|'[a-z0-9_.: -]{1,80}'|“[a-z0-9_.: -]{1,80}”|‘[a-z0-9_.: -]{1,80}’))(?: (?:of|on) ((?:[a-z][a-z0-9_.:-]{0,79}|\"[a-z0-9_.: -]{1,80}\"|'[a-z0-9_.: -]{1,80}'|“[a-z0-9_.: -]{1,80}”|‘[a-z0-9_.: -]{1,80}’)))?",
+    "what is meant by (?:the )?(?:(node label|relationship type|property|enumeration value|item|term) )?((?:[a-z][a-z0-9_.:-]{0,79}|\"[a-z0-9_.: -]{1,80}\"|'[a-z0-9_.: -]{1,80}'|“[a-z0-9_.: -]{1,80}”|‘[a-z0-9_.: -]{1,80}’))(?: (?:of|on) ((?:[a-z][a-z0-9_.:-]{0,79}|\"[a-z0-9_.: -]{1,80}\"|'[a-z0-9_.: -]{1,80}'|“[a-z0-9_.: -]{1,80}”|‘[a-z0-9_.: -]{1,80}’)))?"
+  ],
+  "kinds": {
+    "node label": "NODE_LABEL",
+    "relationship type": "RELATIONSHIP_TYPE",
+    "property": "PROPERTY",
+    "enumeration value": "ENUM_VALUE",
+    "item": "ANY",
+    "term": "ANY"
+  },
+  "recordsPattern": "(?:how many (?:graph )?records (?:are there|does (?:the|this) graph (?:contain|have))(?: in (?:the|this) graph)?|count (?:all )?(?:graph )?records)",
+  "visiblePattern": "(?:how many (?:visible|displayed) (?:nodes|relationships|edges)(?: are there)?|count (?:the |all )?(?:visible|displayed) (?:nodes|relationships|edges)|how many (?:nodes|relationships|edges) are (?:visible|displayed)(?: in (?:the|this) (?:graph|view))?)",
+  "vaguePattern": "tell me about .+",
+  "clarifications": {
+    "GRAPH_RECORD_KIND_AMBIGUOUS": "Do you mean graph nodes or stored relationships? Please specify which count you want. Counting persistence findings separately is not currently supported.",
+    "VISIBLE_COUNT_UNSUPPORTED": "Counting only visible nodes or relationships is not currently supported. Full admitted-snapshot node and relationship counts are available; no full-snapshot count was substituted.",
+    "ANSWER_FAMILY_REQUIRED": "Please specify whether you want recorded attributes or recorded connections, and include an explicit entity ID. No investigation was selected automatically."
+  }
+}

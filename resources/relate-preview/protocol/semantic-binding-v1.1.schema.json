@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wps:smith:semantic-binding:1.1.0",
+  "type": "object",
+  "required": [
+    "contractVersion",
+    "requestId",
+    "questionSha256",
+    "meaningSha256",
+    "planSha256",
+    "snapshot",
+    "policy",
+    "assessment"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "contractVersion": {
+      "const": "wps.smith.semantic-binding/1.1.0"
+    },
+    "requestId": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{32}$"
+    },
+    "questionSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "meaningSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "planSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "snapshot": {
+      "type": "object"
+    },
+    "policy": {
+      "type": "object",
+      "required": [
+        "contractVersion",
+        "policyVersion",
+        "policySha256"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "contractVersion": {
+          "const": "wps.smith.semantic-intent/1.1.0"
+        },
+        "policyVersion": {
+          "const": "wps.smith.semantic-policy/1.1.0"
+        },
+        "policySha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "assessment": {
+      "type": "object",
+      "required": [
+        "intentPreservation",
+        "meaningSha256"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "intentPreservation": {
+          "const": "PRESERVED"
+        },
+        "meaningSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    }
+  }
+}

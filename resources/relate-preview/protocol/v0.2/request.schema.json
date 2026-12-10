@@ -1,0 +1,745 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wps:relate:bridge:0.2:request",
+  "title": "WPS Relate bridge 0.2 request",
+  "$comment": "Version 0.1 retained unchanged. Process exit is a parent observation outside this child-produced payload.",
+  "$defs": {
+    "action": {
+      "type": "object",
+      "properties": {
+        "sequence": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 32
+        },
+        "kind": {
+          "enum": [
+            "TemplateRead",
+            "GraphGuard"
+          ]
+        },
+        "templateId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "querySha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "rowsSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "minProperties": 1,
+            "maxProperties": 32,
+            "additionalProperties": {
+              "type": [
+                "string",
+                "number",
+                "boolean",
+                "null"
+              ],
+              "maxLength": 262144
+            },
+            "propertyNames": {
+              "type": "string",
+              "maxLength": 128
+            }
+          },
+          "minItems": 0,
+          "maxItems": 64
+        },
+        "status": {
+          "const": "VERIFIED"
+        },
+        "technicalTruncated": {
+          "const": false
+        }
+      },
+      "required": [
+        "sequence",
+        "kind",
+        "templateId",
+        "querySha256",
+        "rowsSha256",
+        "rows",
+        "status",
+        "technicalTruncated"
+      ],
+      "additionalProperties": false
+    },
+    "evidence": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "evidenceId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+            },
+            "snapshotId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+            },
+            "snapshotSha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "actionSequence": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 32
+            },
+            "querySha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "rowsSha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "kind": {
+              "const": "Documentary"
+            },
+            "sourceDocumentId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+            },
+            "sourceDocumentSha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "jsonPointer": {
+              "type": "string",
+              "pattern": "^/",
+              "maxLength": 2048
+            },
+            "resolutionStatus": {
+              "const": "RESOLVED"
+            }
+          },
+          "required": [
+            "evidenceId",
+            "snapshotId",
+            "snapshotSha256",
+            "actionSequence",
+            "querySha256",
+            "rowsSha256",
+            "kind",
+            "sourceDocumentId",
+            "sourceDocumentSha256",
+            "jsonPointer",
+            "resolutionStatus"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "evidenceId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+            },
+            "snapshotId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+            },
+            "snapshotSha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "actionSequence": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 32
+            },
+            "querySha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "rowsSha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "kind": {
+              "const": "Structural"
+            },
+            "documentaryClaim": {
+              "const": false
+            }
+          },
+          "required": [
+            "evidenceId",
+            "snapshotId",
+            "snapshotSha256",
+            "actionSequence",
+            "querySha256",
+            "rowsSha256",
+            "kind",
+            "documentaryClaim"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "evidenceId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+            },
+            "snapshotId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+            },
+            "snapshotSha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "actionSequence": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 32
+            },
+            "querySha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "rowsSha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "kind": {
+              "const": "MissingProvenance"
+            },
+            "reason": {
+              "enum": [
+                "SOURCE_POINTER_ABSENT",
+                "SOURCE_NOT_RESOLVED"
+              ]
+            },
+            "documentaryClaim": {
+              "const": false
+            }
+          },
+          "required": [
+            "evidenceId",
+            "snapshotId",
+            "snapshotSha256",
+            "actionSequence",
+            "querySha256",
+            "rowsSha256",
+            "kind",
+            "reason",
+            "documentaryClaim"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  },
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "protocol": {
+          "const": "wps.relate.bridge/0.2"
+        },
+        "messageType": {
+          "const": "request"
+        },
+        "requestId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+        },
+        "operation": {
+          "const": "preflight"
+        }
+      },
+      "required": [
+        "protocol",
+        "messageType",
+        "requestId",
+        "operation"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "protocol": {
+          "const": "wps.relate.bridge/0.2"
+        },
+        "messageType": {
+          "const": "request"
+        },
+        "requestId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+        },
+        "operation": {
+          "const": "import_corpus"
+        },
+        "authorization": {
+          "type": "object",
+          "properties": {
+            "authorizationId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+            },
+            "binding": {
+              "type": "object",
+              "properties": {
+                "requestId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+                },
+                "operation": {
+                  "const": "import_corpus"
+                },
+                "contractId": {
+                  "anyOf": [
+                    {
+                      "enum": [
+                        "S01",
+                        "S02",
+                        "S03",
+                        "S04",
+                        "S05",
+                        "S06",
+                        "S07",
+                        "S08",
+                        "S09"
+                      ]
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "corpusId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+                },
+                "snapshotId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+                },
+                "snapshotSha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "catalogSha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "manifestSha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "activeRevision": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 2147483647
+                },
+                "issuedAtEpochMs": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "expiresAtEpochMs": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                }
+              },
+              "required": [
+                "requestId",
+                "operation",
+                "contractId",
+                "corpusId",
+                "snapshotId",
+                "snapshotSha256",
+                "catalogSha256",
+                "manifestSha256",
+                "activeRevision",
+                "issuedAtEpochMs",
+                "expiresAtEpochMs"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "authorizationId",
+            "binding"
+          ],
+          "additionalProperties": false
+        },
+        "corpusId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+        }
+      },
+      "required": [
+        "protocol",
+        "messageType",
+        "requestId",
+        "operation",
+        "authorization",
+        "corpusId"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "protocol": {
+          "const": "wps.relate.bridge/0.2"
+        },
+        "messageType": {
+          "const": "request"
+        },
+        "requestId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+        },
+        "operation": {
+          "const": "investigate_guided"
+        },
+        "authorization": {
+          "type": "object",
+          "properties": {
+            "authorizationId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+            },
+            "binding": {
+              "type": "object",
+              "properties": {
+                "requestId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+                },
+                "operation": {
+                  "const": "investigate_guided"
+                },
+                "contractId": {
+                  "enum": [
+                    "S01",
+                    "S02",
+                    "S03",
+                    "S04",
+                    "S05",
+                    "S06",
+                    "S07",
+                    "S08",
+                    "S09"
+                  ]
+                },
+                "corpusId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+                },
+                "snapshotId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+                },
+                "snapshotSha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "catalogSha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "manifestSha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "activeRevision": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 2147483647
+                },
+                "issuedAtEpochMs": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "expiresAtEpochMs": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                }
+              },
+              "required": [
+                "requestId",
+                "operation",
+                "contractId",
+                "corpusId",
+                "snapshotId",
+                "snapshotSha256",
+                "catalogSha256",
+                "manifestSha256",
+                "activeRevision",
+                "issuedAtEpochMs",
+                "expiresAtEpochMs"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "authorizationId",
+            "binding"
+          ],
+          "additionalProperties": false
+        },
+        "corpusId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+        },
+        "intent": {
+          "type": "object",
+          "properties": {
+            "mode": {
+              "const": "GuidedInvestigation"
+            },
+            "contractId": {
+              "enum": [
+                "S01",
+                "S02",
+                "S03",
+                "S04",
+                "S05",
+                "S06",
+                "S07",
+                "S08",
+                "S09"
+              ]
+            },
+            "selectionSource": {
+              "const": "UserSelectedCatalogQuestion"
+            },
+            "catalogSha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            }
+          },
+          "required": [
+            "mode",
+            "contractId",
+            "selectionSource",
+            "catalogSha256"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "protocol",
+        "messageType",
+        "requestId",
+        "operation",
+        "authorization",
+        "corpusId",
+        "intent"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "protocol": {
+          "const": "wps.relate.bridge/0.2"
+        },
+        "messageType": {
+          "const": "request"
+        },
+        "requestId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+        },
+        "operation": {
+          "const": "get_evidence"
+        },
+        "authorization": {
+          "type": "object",
+          "properties": {
+            "authorizationId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+            },
+            "binding": {
+              "type": "object",
+              "properties": {
+                "requestId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+                },
+                "operation": {
+                  "const": "get_evidence"
+                },
+                "contractId": {
+                  "anyOf": [
+                    {
+                      "enum": [
+                        "S01",
+                        "S02",
+                        "S03",
+                        "S04",
+                        "S05",
+                        "S06",
+                        "S07",
+                        "S08",
+                        "S09"
+                      ]
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "corpusId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+                },
+                "snapshotId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+                },
+                "snapshotSha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "catalogSha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "manifestSha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "activeRevision": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 2147483647
+                },
+                "issuedAtEpochMs": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "expiresAtEpochMs": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                }
+              },
+              "required": [
+                "requestId",
+                "operation",
+                "contractId",
+                "corpusId",
+                "snapshotId",
+                "snapshotSha256",
+                "catalogSha256",
+                "manifestSha256",
+                "activeRevision",
+                "issuedAtEpochMs",
+                "expiresAtEpochMs"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "authorizationId",
+            "binding"
+          ],
+          "additionalProperties": false
+        },
+        "corpusId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+        },
+        "evidenceId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+        }
+      },
+      "required": [
+        "protocol",
+        "messageType",
+        "requestId",
+        "operation",
+        "authorization",
+        "corpusId",
+        "evidenceId"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

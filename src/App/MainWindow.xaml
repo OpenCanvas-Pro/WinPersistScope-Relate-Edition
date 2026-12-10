@@ -1,0 +1,813 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:local="clr-namespace:RelatePreview" xmlns:sys="clr-namespace:System;assembly=System.Runtime" xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="RelatePreview.MainWindow" Icon="Assets/WinPersistScope.ico" Title="WinPersistScope — Relate Edition | Research Preview" Width="1520" Height="960" MinWidth="900" MinHeight="600" Background="{DynamicResource Canvas}" FontFamily="Segoe UI" FontSize="14" WindowStartupLocation="CenterScreen" UseLayoutRounding="True" ResizeMode="CanResize">
+  <shell:WindowChrome.WindowChrome>
+    <shell:WindowChrome CaptionHeight="100" ResizeBorderThickness="6" GlassFrameThickness="0" CornerRadius="0" UseAeroCaptionButtons="False" />
+  </shell:WindowChrome.WindowChrome>
+  <Window.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="Resources/Theme.xaml" />
+        <ResourceDictionary Source="Resources/SmithGlassesIcon.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+    <Style TargetType="ToolTip" BasedOn="{StaticResource ApprovedToolTip}"><Style.Resources><DataTemplate DataType="{x:Type sys:String}"><TextBlock Text="{Binding}" TextWrapping="Wrap" MaxWidth="336"/></DataTemplate></Style.Resources><Setter Property="MaxWidth" Value="360"/></Style>
+
+      <Style x:Key="PageTitle" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="28" />
+        <Setter Property="FontWeight" Value="SemiBold" />
+        <Setter Property="Foreground" Value="{StaticResource Ink}" />
+        <Setter Property="Margin" Value="0,0,0,12" />
+      </Style>
+      <Style x:Key="Metric" TargetType="TextBlock">
+        <Setter Property="TextWrapping" Value="Wrap" />
+        <Setter Property="FontSize" Value="20" />
+        <Setter Property="Foreground" Value="{StaticResource Mint}" />
+        <Setter Property="Margin" Value="0,6,0,0" />
+      </Style>
+      <Style x:Key="NavigationItem" TargetType="TabItem">
+        <Setter Property="Foreground" Value="{StaticResource Muted}" />
+        <Setter Property="Margin" Value="4,4" />
+        <Setter Property="MinHeight" Value="48" />
+        <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+        <Setter Property="Template">
+          <Setter.Value>
+            <ControlTemplate TargetType="TabItem">
+              <Border x:Name="NavSurface" Background="Transparent" BorderBrush="Transparent" BorderThickness="1" CornerRadius="9" Padding="{TemplateBinding Padding}">
+                <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="Center" ContentSource="Header" />
+              </Border>
+              <ControlTemplate.Triggers>
+                <Trigger Property="IsSelected" Value="True">
+                  <Setter TargetName="NavSurface" Property="Background" Value="{StaticResource Selected}" />
+                  <Setter Property="Foreground" Value="{StaticResource Mint}" />
+                </Trigger>
+                <Trigger Property="IsMouseOver" Value="True">
+                  <Setter TargetName="NavSurface" Property="BorderBrush" Value="{StaticResource Line}" />
+                </Trigger>
+                <Trigger Property="IsKeyboardFocused" Value="True">
+                  <Setter TargetName="NavSurface" Property="BorderBrush" Value="{StaticResource Mint}" />
+                </Trigger>
+              </ControlTemplate.Triggers>
+            </ControlTemplate>
+          </Setter.Value>
+        </Setter>
+      </Style>
+      <Style x:Key="NodeMenuQuadrant" TargetType="Button">
+        <Setter Property="Background" Value="{StaticResource Sidebar}"/><Setter Property="Foreground" Value="{StaticResource Ink}"/><Setter Property="BorderBrush" Value="{StaticResource Line}"/><Setter Property="Cursor" Value="Hand"/>
+        <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button"><Grid>
+          <Path x:Name="Sector" Data="{Binding Tag,RelativeSource={RelativeSource TemplatedParent}}" Fill="{TemplateBinding Background}" Stroke="{TemplateBinding BorderBrush}" StrokeThickness="1.5"/>
+          <ContentPresenter HorizontalAlignment="Left" VerticalAlignment="Top" Margin="{TemplateBinding Padding}" IsHitTestVisible="False"/>
+        </Grid><ControlTemplate.Triggers>
+          <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Sector" Property="Fill" Value="{StaticResource Selected}"/><Setter TargetName="Sector" Property="Stroke" Value="{StaticResource Mint}"/></Trigger>
+          <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="Sector" Property="Fill" Value="{StaticResource Selected}"/><Setter TargetName="Sector" Property="Stroke" Value="{StaticResource Ink}"/></Trigger>
+          <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value=".4"/></Trigger>
+        </ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter>
+      </Style>
+      <Style x:Key="GraphBackgroundSwatch" TargetType="Button">
+        <Setter Property="Padding" Value="0"/><Setter Property="Cursor" Value="Hand"/>
+        <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button">
+          <Grid Background="Transparent"><Ellipse x:Name="Swatch" Margin="3" Fill="{TemplateBinding Background}" Stroke="{TemplateBinding BorderBrush}" StrokeThickness="{TemplateBinding BorderThickness}"/></Grid>
+          <ControlTemplate.Triggers><Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="Swatch" Property="Stroke" Value="{StaticResource Ink}"/><Setter TargetName="Swatch" Property="StrokeThickness" Value="3"/></Trigger></ControlTemplate.Triggers>
+        </ControlTemplate></Setter.Value></Setter>
+      </Style>
+      <Style x:Key="GraphNode" TargetType="Button">
+        <Setter Property="Template">
+          <Setter.Value>
+            <ControlTemplate TargetType="Button">
+              <Grid>
+                <Ellipse x:Name="Halo" Margin="-7" Stroke="{TemplateBinding BorderBrush}" StrokeThickness="2" Opacity=".35" Visibility="Collapsed" />
+                <Ellipse x:Name="NeonGlow" Stroke="{TemplateBinding BorderBrush}" StrokeThickness="4.5" Visibility="Collapsed" IsHitTestVisible="False">
+                  <Ellipse.Effect><DropShadowEffect BlurRadius="20" ShadowDepth="0" Opacity="1" Color="{Binding BorderBrush.Color, RelativeSource={RelativeSource TemplatedParent}}"/></Ellipse.Effect>
+                </Ellipse>
+                <Ellipse x:Name="Ring" Fill="{TemplateBinding Background}" Stroke="{TemplateBinding BorderBrush}" StrokeThickness="{TemplateBinding BorderThickness}">
+                  <Ellipse.Effect>
+                    <DropShadowEffect BlurRadius="9" ShadowDepth="2" Opacity=".3" Color="#000000" />
+                  </Ellipse.Effect>
+                </Ellipse>
+                <Ellipse Margin="2" IsHitTestVisible="False">
+                  <Ellipse.Fill>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint=".8,1">
+                      <GradientStop Color="#60FFFFFF" />
+                      <GradientStop Color="#00FFFFFF" Offset=".5" />
+                      <GradientStop Color="#40000000" Offset="1" />
+                    </LinearGradientBrush>
+                  </Ellipse.Fill>
+                </Ellipse>
+                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" Margin="5" />
+              </Grid>
+              <ControlTemplate.Triggers>
+                <Trigger Property="BorderThickness" Value="3">
+                  <Setter TargetName="NeonGlow" Property="Visibility" Value="Visible" />
+                </Trigger>
+                <Trigger Property="BorderThickness" Value="4">
+                  <Setter TargetName="NeonGlow" Property="Visibility" Value="Visible" />
+                  <Setter TargetName="Halo" Property="Visibility" Value="Visible" />
+                </Trigger>
+                <Trigger Property="IsKeyboardFocused" Value="True">
+                  <Setter TargetName="Halo" Property="Visibility" Value="Visible" />
+                  <Setter TargetName="Halo" Property="Stroke" Value="#F5C76D" />
+                </Trigger>
+                <Trigger Property="IsMouseOver" Value="True">
+                  <Setter TargetName="Ring" Property="StrokeThickness" Value="3" />
+                </Trigger>
+              </ControlTemplate.Triggers>
+            </ControlTemplate>
+          </Setter.Value>
+        </Setter>
+      </Style>
+      <Style x:Key="GraphToolbarButton" TargetType="Button">
+        <Setter Property="Width" Value="40" />
+        <Setter Property="Height" Value="40" />
+        <Setter Property="Margin" Value="1" />
+        <Setter Property="Padding" Value="9" />
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="Foreground" Value="{StaticResource Ink}" />
+        <Setter Property="BorderBrush" Value="Transparent" />
+        <Setter Property="BorderThickness" Value="2" />
+        <Setter Property="Cursor" Value="Hand" />
+        <Setter Property="ToolTipService.ShowOnDisabled" Value="True" />
+        <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+        <Setter Property="Template">
+          <Setter.Value>
+            <ControlTemplate TargetType="Button">
+              <Border x:Name="Surface" CornerRadius="8" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" Padding="{TemplateBinding Padding}">
+                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+              </Border>
+              <ControlTemplate.Triggers>
+                <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Surface" Property="Background" Value="{StaticResource Selected}" /><Setter Property="Foreground" Value="{StaticResource Mint}" /></Trigger>
+                <Trigger Property="IsPressed" Value="True"><Setter TargetName="Surface" Property="Background" Value="#235965" /><Setter TargetName="Surface" Property="BorderBrush" Value="{StaticResource Mint}" /></Trigger>
+                <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="Surface" Property="BorderBrush" Value="{StaticResource Mint}" /></Trigger>
+                <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value=".38" /><Setter Property="Cursor" Value="Arrow" /></Trigger>
+              </ControlTemplate.Triggers>
+            </ControlTemplate>
+          </Setter.Value>
+        </Setter>
+      </Style>
+      <Style x:Key="CaptionButton" TargetType="Button">
+        <Setter Property="Width" Value="46" />
+        <Setter Property="Height" Value="36" />
+        <Setter Property="Padding" Value="0" />
+        <Setter Property="Foreground" Value="{StaticResource Ink}" />
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="Cursor" Value="Arrow" />
+        <Setter Property="Template">
+          <Setter.Value>
+            <ControlTemplate TargetType="Button">
+              <Border x:Name="CaptionSurface" Background="{TemplateBinding Background}" BorderThickness="1" BorderBrush="Transparent">
+                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+              </Border>
+              <ControlTemplate.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                  <Setter TargetName="CaptionSurface" Property="Background" Value="{StaticResource Selected}" />
+                </Trigger>
+                <Trigger Property="Tag" Value="NativeHover">
+                  <Setter TargetName="CaptionSurface" Property="Background" Value="{StaticResource Selected}" />
+                </Trigger>
+                <Trigger Property="Tag" Value="NativePressed">
+                  <Setter TargetName="CaptionSurface" Property="Background" Value="{StaticResource Line}" />
+                </Trigger>
+                <Trigger Property="IsPressed" Value="True">
+                  <Setter TargetName="CaptionSurface" Property="Background" Value="{StaticResource Line}" />
+                </Trigger>
+                <Trigger Property="IsKeyboardFocused" Value="True">
+                  <Setter TargetName="CaptionSurface" Property="BorderBrush" Value="{StaticResource Mint}" />
+                </Trigger>
+              </ControlTemplate.Triggers>
+            </ControlTemplate>
+          </Setter.Value>
+        </Setter>
+      </Style>
+      <Style x:Key="CloseCaptionButton" TargetType="Button" BasedOn="{StaticResource CaptionButton}">
+        <Setter Property="Template">
+          <Setter.Value>
+            <ControlTemplate TargetType="Button">
+              <Border x:Name="CloseSurface" Background="Transparent" BorderThickness="1" BorderBrush="Transparent">
+                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+              </Border>
+              <ControlTemplate.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                  <Setter TargetName="CloseSurface" Property="Background" Value="#C42B1C" />
+                </Trigger>
+                <Trigger Property="IsPressed" Value="True">
+                  <Setter TargetName="CloseSurface" Property="Background" Value="#8F1D18" />
+                </Trigger>
+                <Trigger Property="IsKeyboardFocused" Value="True">
+                  <Setter TargetName="CloseSurface" Property="BorderBrush" Value="{StaticResource Mint}" />
+                </Trigger>
+              </ControlTemplate.Triggers>
+            </ControlTemplate>
+          </Setter.Value>
+        </Setter>
+      </Style>
+    </ResourceDictionary>
+  </Window.Resources>
+  <Grid x:Name="WindowRoot">
+    <Grid.RowDefinitions>
+      <RowDefinition Height="100" />
+      <RowDefinition Height="*" />
+      <RowDefinition Height="Auto" />
+    </Grid.RowDefinitions>
+    <Border Grid.RowSpan="3" Background="{StaticResource WorkspaceDots}" IsHitTestVisible="False" />
+    <Grid x:Name="AppHeader" Margin="0,14,24,14">
+      <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="80" />
+        <ColumnDefinition Width="*" />
+        <ColumnDefinition Width="Auto" />
+      </Grid.ColumnDefinitions>
+      <local:BrandMark x:Name="HeaderLogo" Width="58" Height="58" />
+      <Grid Grid.Column="1" Grid.ColumnSpan="2" Margin="26,6,0,6">
+        <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+        <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+        <TextBlock Text="WinPersistScope" FontSize="25" FontWeight="SemiBold" />
+        <TextBlock Grid.Row="1" Text="RELATE EDITION" Style="{StaticResource Eyebrow}" Margin="0,7,0,0" VerticalAlignment="Top" />
+        <StackPanel Grid.Row="1" Grid.Column="1" VerticalAlignment="Top" Margin="0,7,0,0" x:Name="HeaderIndicators">
+          <TextBlock Text="🔒 READ-ONLY" Style="{StaticResource Eyebrow}" />
+          <TextBlock Visibility="Collapsed" x:Name="EngineSummary" Text="Local engines: not checked" Foreground="{StaticResource Muted}" FontSize="12" Margin="0,8,0,0" />
+        </StackPanel>
+      </Grid>
+    </Grid>
+    <AdornerDecorator Grid.Row="1">
+    <TabControl x:Name="Tabs" Grid.Row="1" TabStripPlacement="Left" SelectionChanged="PageChanged">
+      <TabControl.Template>
+        <ControlTemplate TargetType="TabControl">
+          <Grid>
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="Auto" />
+              <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Border x:Name="Sidebar" Width="260" Background="{StaticResource Sidebar}" CornerRadius="0,14,14,0">
+              <DockPanel Margin="8,14">
+                <Button DockPanel.Dock="Top" Content="☰" Click="ToggleSidebar" HorizontalAlignment="Left" Margin="8,0,8,14" Padding="0" ToolTip="Expand or collapse navigation" AutomationProperties.Name="Toggle navigation" x:Name="NavToggle" Width="48" Height="44" />
+                <TextBlock DockPanel.Dock="Bottom" Text="Research Preview" Foreground="{StaticResource Muted}" FontSize="11" Margin="20,20,12,10" x:Name="NavFooter" />
+                <StackPanel IsItemsHost="True" Orientation="Vertical" />
+              </DockPanel>
+            </Border>
+            <Grid Grid.Column="1" Margin="22,4,22,12">
+              <ContentPresenter x:Name="PART_SelectedContentHost" ContentSource="SelectedContent" />
+            </Grid>
+          </Grid>
+        </ControlTemplate>
+      </TabControl.Template>
+      <TabItem Header="Overview" Tag="⌂" ToolTip="Overview">
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+          <StackPanel Margin="4,10">
+            <TextBlock Text="Your evidence investigation starts here" Style="{StaticResource PageTitle}" />
+
+            <TextBlock Text="Explore a verified synthetic dataset immediately. Prepare local AI only when you want to ask Agent SMITH." Style="{StaticResource MutedText}" Margin="0,0,0,24" />
+            <UniformGrid x:Name="OverviewCards" Columns="3">
+              <Border Style="{StaticResource Card}" Margin="0,0,12,12">
+                <StackPanel>
+                  <TextBlock Text="Relate Engine" />
+                  <TextBlock x:Name="RelateState" Text="Not checked" Style="{StaticResource Metric}" />
+                </StackPanel>
+              </Border>
+              <Border Style="{StaticResource Card}" Margin="0,0,12,12">
+                <StackPanel>
+                  <TextBlock Text="Local AI Engine · optional" />
+                  <TextBlock Text="Google Gemma 4 E4B" FontSize="19" FontWeight="SemiBold" Foreground="{StaticResource Mint}" Margin="0,8,0,4"/><TextBlock x:Name="AiRuntimeIdentity" TextWrapping="Wrap" Foreground="{StaticResource Muted}" FontSize="12"/><TextBlock x:Name="AiState" Text="Not checked" Style="{StaticResource Metric}" />
+                </StackPanel>
+              </Border>
+              <Border Style="{StaticResource Card}" Margin="0,0,0,12">
+                <StackPanel>
+                  <TextBlock Text="Active Dataset" />
+                  <TextBlock x:Name="DatasetState" Text="No active dataset" Style="{StaticResource Metric}" />
+                </StackPanel>
+              </Border>
+              <Border Style="{StaticResource Card}" Margin="0,0,12,12">
+                <StackPanel>
+                  <TextBlock Text="Evidence Graph" />
+                  <TextBlock x:Name="GraphState" Text="Not loaded" Style="{StaticResource Metric}" />
+                </StackPanel>
+              </Border>
+              <Border Style="{StaticResource Card}" Margin="0,0,12,12">
+                <StackPanel>
+                  <TextBlock Text="Investigation Readiness" />
+                  <TextBlock x:Name="ReadyState" Text="Preparation required" Style="{StaticResource Metric}" />
+                </StackPanel>
+              </Border>
+              <Border Background="{StaticResource Selected}" CornerRadius="8" Padding="18" Margin="0,0,0,12" Style="{StaticResource Card}">
+                <StackPanel>
+                  <TextBlock Text="RECOMMENDED NEXT STEP" Style="{StaticResource Eyebrow}" />
+                  <TextBlock x:Name="NextStep" TextWrapping="Wrap" Text="Check your local environment" FontSize="19" FontWeight="SemiBold" Margin="0,8" />
+                  <Button x:Name="NextAction" Content="Check environment →" Click="NextStepClick" HorizontalAlignment="Left" Style="{StaticResource PrimaryButton}" />
+                </StackPanel>
+              </Border>
+            </UniformGrid>
+            <Border Style="{StaticResource Card}" Margin="0,12">
+              <StackPanel>
+                <TextBlock Text="Getting started" FontSize="20" FontWeight="SemiBold" />
+                <TextBlock x:Name="PreparationState" Text="Environment: not checked. Model: not verified. Dataset: not imported. Graph: not built." Style="{StaticResource MutedText}" Margin="0,12" Visibility="Collapsed" />
+                <StackPanel x:Name="PreparationSteps" Margin="0,12" />
+                <TextBlock Text="Agent SMITH · Optional local AI" FontSize="16" FontWeight="SemiBold" Foreground="{StaticResource Mint}" Margin="0,8,0,8"/><WrapPanel>
+                  <Button x:Name="CheckButton" Content="Check local AI environment" Click="CheckClick" Margin="0,0,10,10" />
+                  <Button Content="Prepare optional local AI" Click="GoSettings" Margin="0,0,10,10" />
+
+
+                </WrapPanel>
+                <TextBlock Text="Graph exploration is available without local AI. G02 also supports Guided investigation. To use SMITH, check the local environment in Settings; automatic model preparation can be disabled there. Preparing a model does not run an investigation." Style="{StaticResource MutedText}" FontSize="12" />
+              </StackPanel>
+            </Border>
+          </StackPanel>
+        </ScrollViewer>
+      </TabItem>
+      <TabItem Header="Datasets" Tag="▤" ToolTip="Datasets">
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+          <StackPanel Margin="4,10">
+            <TextBlock Text="Datasets" Style="{StaticResource PageTitle}" />
+            <StackPanel x:Name="IntegratedDatasetCards" Visibility="Collapsed" />
+
+            <TextBlock x:Name="LegacyDatasetDescription" Text="Import evidence into a new, verified snapshot." Style="{StaticResource MutedText}" Margin="0,0,0,24" />
+            <Border x:Name="LegacyDatasetCard" Style="{StaticResource Card}">
+              <StackPanel>
+                <TextBlock Text="WPS Synthetic Evidence · G02" FontSize="24" FontWeight="SemiBold" />
+                <TextBlock Text="KNOWN SYNTHETIC CORPUS" Style="{StaticResource Eyebrow}" Margin="0,12" />
+                <TextBlock Text="Windows persistence relationships and controlled adversarial cases. Report schema 0.1.2; frozen LAB-002 + G02 baseline." Style="{StaticResource MutedText}" />
+                <TextBlock Text="9 guided contracts · textual path correlation, provenance, checks, conflicts, bounded traversal and truncation" Margin="0,16" />
+                <TextBlock x:Name="DatasetIntegrity" Text="Manifest integrity: not checked in this session" Style="{StaticResource MutedText}" />
+                                <WrapPanel Margin="0,22,0,12">
+                  <Button x:Name="ImportButton" Content="Import and Build Graph" Click="ImportClick" Style="{StaticResource PrimaryButton}" HorizontalAlignment="Left" Margin="0" />
+                  <StackPanel x:Name="ImportProgress" Orientation="Horizontal" Visibility="Collapsed" VerticalAlignment="Center" Margin="14,0,0,0" AutomationProperties.Name="Import in progress" AutomationProperties.LiveSetting="Polite">
+                    <Grid Width="20" Height="20" Margin="0,0,9,0" IsHitTestVisible="False">
+                      <Ellipse Stroke="{StaticResource Mint}" StrokeThickness="2" Opacity=".18" />
+                      <Path Data="M10,1 A9,9 0 0 1 19,10" Stroke="{StaticResource Mint}" StrokeThickness="2.5" StrokeStartLineCap="Round" StrokeEndLineCap="Round" RenderTransformOrigin=".5,.5">
+                        <Path.RenderTransform><RotateTransform x:Name="ImportSpinnerRotation" /></Path.RenderTransform>
+                      </Path>
+                    </Grid>
+                    <TextBlock Text="Importing and building graph…" Foreground="{StaticResource Mint}" VerticalAlignment="Center" />
+                  </StackPanel>
+                </WrapPanel>
+                <TextBlock x:Name="ImportDetails" Text="Not imported in this session." TextWrapping="Wrap" />
+                <TextBlock Text="The existing snapshot remains active if the new import fails. No Windows audit is performed." Style="{StaticResource MutedText}" Margin="0,16,0,0" />
+              </StackPanel>
+            </Border>
+          </StackPanel>
+        </ScrollViewer>
+      </TabItem>
+      <TabItem Header="Investigation Workspace" Tag="◎">
+        <Grid>
+          <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+          </Grid.RowDefinitions>
+          <Grid Margin="0,0,0,14">
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <StackPanel>
+              <TextBlock Text="Investigation Workspace" Style="{StaticResource PageTitle}" />
+              <TextBlock x:Name="IntegratedCorpusBadge" Visibility="Collapsed" FontSize="12" FontWeight="SemiBold" Margin="0,4,0,6" />
+              <TextBlock x:Name="WorkspaceMetrics" TextWrapping="Wrap" Text="Nodes —  ·  Relationships —  ·  Contracts 9  ·  No active snapshot" Foreground="{StaticResource Muted}" />
+            </StackPanel>
+            <Button Grid.Column="1" Content="◧" Click="TogglePanel" ToolTip="Expand or collapse investigation panel" AutomationProperties.Name="Toggle investigation panel" Padding="14,8" VerticalAlignment="Top" />
+          </Grid>
+          <WrapPanel Grid.Row="1" Margin="0,0,0,12">
+            <CheckBox x:Name="ReduceMotion" Content="Reduce motion" Foreground="{StaticResource Muted}" VerticalAlignment="Center" Margin="0,0,12,0" Checked="MotionPreferenceChanged" Unchecked="MotionPreferenceChanged" ToolTip="Pause Organic node physics for manual positioning. Priority halos continue when Windows animations are enabled." AutomationProperties.HelpText="Pauses automatic node physics, not Review or Conflict attention halos. Windows animation preference is respected." />
+            <CheckBox x:Name="ProgressiveToggle" IsEnabled="False" Content="Progressive exploration" Checked="ProgressiveChanged" Unchecked="ProgressiveChanged" Foreground="{StaticResource Mint}" VerticalAlignment="Center" Margin="0,0,12,0" ToolTip="Reveal eligible structural neighbors manually. Visual exploration is not investigation." />
+            <ComboBox x:Name="GraphLayout" Width="140" SelectedIndex="0" SelectionChanged="LayoutChanged" Margin="0,0,8,0" ToolTip="Presentation layout; changes positions only">
+              <ComboBoxItem Content="Organic" />
+              <ComboBoxItem Content="Radial" />
+              <ComboBoxItem Content="Hierarchical" />
+            </ComboBox>
+            <ComboBox x:Name="GraphMode" SelectedIndex="0" SelectionChanged="FilterChanged" Width="150" Margin="0,0,8,0">
+              <ComboBoxItem Content="Full Graph" />
+              <ComboBoxItem Content="Investigation Focus" />
+            </ComboBox>
+            <ComboBox x:Name="CategoryFilter" Width="150" SelectionChanged="FilterChanged" Margin="0,0,8,0" ToolTip="Visual category filter" />
+            <TextBlock Text="Groups" Foreground="{StaticResource Muted}" Margin="4,10,6,0" />
+            <ComboBox x:Name="ClusterMode" Width="170" SelectedIndex="0" SelectionChanged="GroupModeChanged" Margin="0,0,8,0" AutomationProperties.Name="Graph grouping presentation">
+              <ComboBoxItem Content="Off" /><ComboBoxItem Content="Structural Groups" />
+              <ComboBoxItem x:Name="CollectionSourcesMode" Content="Collection Sources" IsEnabled="False" ToolTipService.ShowOnDisabled="True" />
+            </ComboBox>
+            <TextBlock x:Name="GraphCounts" Visibility="Collapsed" FontSize="11" Margin="12,8" Foreground="{StaticResource Muted}" />
+            <TextBlock Text="Center" Foreground="{StaticResource Muted}" Margin="12,10,6,0" />
+            <ComboBox x:Name="RadialCenter" Width="170" SelectionChanged="LayoutChanged" Margin="0,0,8,0" ToolTip="Choose a real node as radial center" />
+            <Button x:Name="RadialFocusButton" Content="Focus selected radially" Click="FocusSelectedRadially" IsEnabled="False" Padding="12,8" />
+          </WrapPanel>
+          <StackPanel Grid.Row="2">
+            <TextBlock x:Name="Status" Text="Ready to check the local environment." FontSize="12" Foreground="{StaticResource Muted}" TextWrapping="Wrap" Margin="0,0,0,6">
+              <TextBlock.Style><Style TargetType="TextBlock"><Style.Triggers><Trigger Property="Text" Value=""><Setter Property="Visibility" Value="Collapsed"/></Trigger></Style.Triggers></Style></TextBlock.Style>
+            </TextBlock>
+            <Border x:Name="ProgressiveStatusHost" Visibility="Collapsed" Background="{StaticResource Sidebar}" BorderBrush="{StaticResource Line}" BorderThickness="1" CornerRadius="8" Padding="12,8" Margin="0,0,0,10" AutomationProperties.Name="Exploration status" AutomationProperties.LiveSetting="Polite">
+              <WrapPanel x:Name="ExplorationStatusItems" VerticalAlignment="Center">
+                <TextBlock x:Name="ProgressiveContext" Text="Choose a real eligible root in Explore." Foreground="{StaticResource Mint}" FontSize="12" TextWrapping="Wrap" />
+                <StackPanel x:Name="ExplorationRootGroup" Orientation="Horizontal" Margin="0,2,18,2">
+                  <TextBlock Text="Root: " Foreground="{StaticResource Muted}" FontSize="12" />
+                  <TextBlock x:Name="ExplorationRoot" Foreground="{StaticResource Mint}" FontSize="12" MaxWidth="190" TextTrimming="CharacterEllipsis" ToolTipService.ShowDuration="30000" />
+                </StackPanel>
+                <TextBlock x:Name="ExplorationDepth" Foreground="{StaticResource Ink}" FontSize="12" Margin="0,2,18,2" />
+                <TextBlock x:Name="ExplorationNodes" Foreground="{StaticResource Ink}" FontSize="12" Margin="0,2,18,2" />
+                <TextBlock x:Name="ExplorationRelations" Foreground="{StaticResource Ink}" FontSize="12" Margin="0,2,18,2" />
+                <TextBlock x:Name="ExplorationHidden" Foreground="{StaticResource Muted}" FontSize="12" Margin="0,2,0,2" ToolTip="Hidden by visual exploration, not missing evidence." />
+              </WrapPanel>
+            </Border>
+          <WrapPanel Margin="0,0,0,10">
+            <StackPanel Orientation="Horizontal" Margin="0,0,14,4">
+              <Ellipse x:Name="ContextLegendMarker" Width="8" Height="8" Fill="#4D6B81" Margin="0,0,6,0" />
+              <TextBlock Text="Context" FontSize="11" Foreground="{StaticResource Muted}" />
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,0,14,4">
+              <Ellipse Width="8" Height="8" Fill="#98EDAB" Margin="0,0,6,0" />
+              <TextBlock Text="Retrieved ID" FontSize="11" Foreground="{StaticResource Muted}" />
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,0,14,4">
+              <Ellipse Width="8" Height="8" Fill="#9AD6F2" Margin="0,0,6,0" />
+              <TextBlock Text="Documentary link" FontSize="11" Foreground="{StaticResource Muted}" />
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,0,14,4">
+              <Ellipse Width="8" Height="8" Fill="#F5C76D" Margin="0,0,6,0" />
+              <TextBlock Text="Selection" FontSize="11" Foreground="{StaticResource Muted}" />
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,0,14,4">
+              <Ellipse Width="8" Height="8" Fill="#FFA500" Margin="0,0,6,0" />
+              <TextBlock Text="! Review priority" FontSize="11" Foreground="{StaticResource Muted}" />
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,0,14,4">
+              <Ellipse Width="8" Height="8" Fill="#FA8072" Margin="0,0,6,0" />
+              <TextBlock Text="≠ Conflicting observations" FontSize="11" Foreground="{StaticResource Muted}" />
+            </StackPanel>
+
+                  <TextBlock x:Name="LayoutNotice" Text="Organic · global exploration" Foreground="{StaticResource Muted}" FontSize="11" Margin="0,0,12,4" TextWrapping="Wrap" />
+          </WrapPanel>
+          </StackPanel>
+          <Grid Grid.Row="3">
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="*" MinWidth="240" />
+              <ColumnDefinition Width="8" />
+              <ColumnDefinition x:Name="InspectorWidth" Width="440" MinWidth="320" />
+            </Grid.ColumnDefinitions>
+            <Border x:Name="GraphViewport" SizeChanged="GraphViewportSizeChanged" Background="Black" ClipToBounds="True" BorderBrush="{StaticResource Line}" BorderThickness="1" CornerRadius="10">
+              <Grid>
+                <Border x:Name="ProductScopeActions" Panel.ZIndex="10" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="14" Padding="10,8" Background="{StaticResource Sidebar}" BorderBrush="{StaticResource Line}" BorderThickness="1" CornerRadius="10" Visibility="Collapsed" MaxWidth="280">
+                  <StackPanel>
+                    <TextBlock x:Name="ProductScopeCount" Foreground="{StaticResource Muted}" FontSize="11" TextWrapping="Wrap"/>
+                    <Button x:Name="ProductRestoreView" Content="Back to full graph" Click="RestoreProductViewClick" Margin="0,6,0,0" Padding="10,6" ToolTip="Restore the previous graph view, or return to the full graph · Esc" AutomationProperties.Name="Restore graph view" AutomationProperties.HelpText="Available only for a scoped view. Escape also restores the view when no higher-priority interaction is active."/>
+                  </StackPanel>
+                </Border>
+                <Border x:Name="GraphToolbar" Loaded="GraphToolbarLoaded" Panel.ZIndex="10" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="16" Padding="5" Background="{StaticResource Sidebar}" BorderBrush="{StaticResource Line}" BorderThickness="1" CornerRadius="12" IsEnabled="False" KeyboardNavigation.TabNavigation="Continue" AutomationProperties.Name="Graph navigation toolbar">
+                  <Border.Effect><DropShadowEffect BlurRadius="12" ShadowDepth="3" Opacity=".28" Color="#000000" /></Border.Effect>
+                  <StackPanel x:Name="GraphToolbarActions" Orientation="Horizontal">
+                    <Button x:Name="ToolbarZoomIn" Style="{StaticResource GraphToolbarButton}" Click="ZoomIn" ToolTip="Zoom in" AutomationProperties.Name="Zoom in" AutomationProperties.HelpText="Increase zoom around the viewport center.">
+                      <Path Width="16" Height="16" Data="M12,7 A5,5 0 1 1 2,7 A5,5 0 1 1 12,7 M11,11 L16,16 M7,4 V10 M4,7 H10" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" StrokeThickness="1.6" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Stretch="Uniform" />
+                    </Button>
+                    <Button x:Name="ToolbarZoomOut" Style="{StaticResource GraphToolbarButton}" Click="ZoomOut" ToolTip="Zoom out" AutomationProperties.Name="Zoom out" AutomationProperties.HelpText="Decrease zoom around the viewport center.">
+                      <Path Width="16" Height="16" Data="M12,7 A5,5 0 1 1 2,7 A5,5 0 1 1 12,7 M11,11 L16,16 M4,7 H10" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" StrokeThickness="1.6" StrokeStartLineCap="Round" StrokeEndLineCap="Round" />
+                    </Button>
+                    <Button x:Name="ToolbarFit" Style="{StaticResource GraphToolbarButton}" Click="ResetGraph" ToolTip="Fit to view" AutomationProperties.Name="Fit to view" AutomationProperties.HelpText="Frame the visible graph without changing node positions or restarting the layout.">
+                      <Path Width="16" Height="16" Data="M2,7 V2 H7 M13,2 H18 V7 M18,13 V18 H13 M7,18 H2 V13" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" StrokeThickness="1.6" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Stretch="Uniform" />
+                    </Button>
+                    <Button x:Name="ToolbarResetLayout" Style="{StaticResource GraphToolbarButton}" Click="ResetLayout" ToolTip="Reset layout" AutomationProperties.Name="Reset layout" AutomationProperties.HelpText="Restore the current layout and clear node selection using the existing reset behavior.">
+                      <Path Width="16" Height="16" Data="M4,6 A7,7 0 1 1 3,12 M4,2 V6 H8" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" StrokeThickness="1.6" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Stretch="Uniform" />
+                    </Button>
+                    <Button x:Name="ToolbarExpand" Style="{StaticResource GraphToolbarButton}" Click="ToggleExpandedGraph" ToolTip="Expand graph" AutomationProperties.Name="Expand graph" AutomationProperties.HelpText="Fill the application window with the graph. Press Escape to return to the workspace.">
+                      <Path x:Name="GraphExpandGlyph" Width="16" Height="16" Data="M6,2 H2 V6 M2,2 L7,7 M12,2 H16 V6 M16,2 L11,7 M16,12 V16 H12 M16,16 L11,11 M6,16 H2 V12 M2,16 L7,11" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}" StrokeThickness="1.6" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Stretch="Uniform" />
+                    </Button>
+                  </StackPanel>
+                </Border>
+                <Border x:Name="GuidanceSummary" Visibility="Collapsed" Panel.ZIndex="6" HorizontalAlignment="Left" VerticalAlignment="Bottom" Margin="16" Padding="12,9" MaxWidth="300" Background="{StaticResource Sidebar}" BorderBrush="{StaticResource Line}" BorderThickness="1" CornerRadius="8" SizeChanged="PriorityCardSizeChanged" AutomationProperties.Name="Investigation Priorities navigator">
+                  <Border.Resources>
+                    <Style x:Key="PriorityNavButton" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+                      <Setter Property="FontSize" Value="11"/><Setter Property="Padding" Value="8,4"/><Setter Property="MinHeight" Value="28"/>
+                    </Style>
+                  </Border.Resources>
+                  <StackPanel>
+                    <TextBlock Text="Investigation Priorities" FontSize="12" FontWeight="SemiBold" />
+                    <TextBlock x:Name="GuidanceCount" FontSize="11" Margin="0,4,0,0" />
+                    <Grid Margin="0,5,0,0">
+                      <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                      <TextBlock x:Name="PriorityIndex" FontSize="11" VerticalAlignment="Center" ToolTip="Ordered by node ID, not severity."/>
+                      <Button x:Name="PriorityPrevious" Grid.Column="1" Content="‹ Prev" Style="{StaticResource PriorityNavButton}" Click="PreviousPriorityClick" Margin="4,0" AutomationProperties.Name="Previous visible priority" AutomationProperties.HelpText="Select the previous visible Review or Conflict node in ID order. Stops at the beginning; does not reveal hidden nodes."/>
+                      <Button x:Name="PriorityNext" Grid.Column="2" Content="Next ›" Style="{StaticResource PriorityNavButton}" Click="NextPriorityClick" AutomationProperties.Name="Next visible priority" AutomationProperties.HelpText="Select the next visible Review or Conflict node in ID order. Stops at the end; does not reveal hidden nodes."/>
+                    </Grid>
+                    <TextBlock x:Name="PriorityTarget" FontSize="11" Margin="0,4,0,0" MaxWidth="260" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap"/>
+                    <Button x:Name="PriorityFocus" Content="⌖ Focus selected priority" Style="{StaticResource PriorityNavButton}" Click="FocusPriorityClick" Margin="0,5,0,0" Background="{StaticResource Selected}" Foreground="{StaticResource Mint}" AutomationProperties.Name="Focus selected visible priority"/>
+                    <TextBlock Text="ID order · Not a severity ranking" FontSize="10" Foreground="{StaticResource Muted}" Margin="0,4,0,0"/>
+                    <TextBlock x:Name="GuidanceCategories" FontSize="11" Margin="0,5,0,0" />
+                    <TextBlock Text="Visible scope only · No malware verdict" FontSize="10" Foreground="{StaticResource Muted}" Margin="0,3,0,0" />
+                  </StackPanel>
+                </Border>
+                <Canvas x:Name="GraphCanvas" Width="2200" Height="1400" HorizontalAlignment="Left" VerticalAlignment="Top" Background="Transparent" MouseWheel="GraphWheel" MouseDown="GraphDown" MouseMove="GraphMove" MouseUp="GraphUp">
+                  <Canvas.RenderTransform>
+                    <TransformGroup>
+                      <ScaleTransform x:Name="GraphScale" ScaleX="1" ScaleY="1" />
+                      <TranslateTransform x:Name="GraphTranslate" />
+                    </TransformGroup>
+                  </Canvas.RenderTransform>
+                </Canvas>
+                <Border x:Name="GraphBackgroundPicker" Panel.ZIndex="10" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="14,12" Padding="4" Background="{StaticResource Sidebar}" BorderBrush="{StaticResource Line}" BorderThickness="1" CornerRadius="20" SizeChanged="BackgroundPickerSizeChanged" PreviewKeyDown="BackgroundPickerKeyDown" AutomationProperties.Name="Graph background colors">
+                  <StackPanel>
+                    <Button x:Name="BackgroundCurrent" Width="28" Height="28" Style="{StaticResource GraphBackgroundSwatch}" Background="Black" BorderBrush="{StaticResource Mint}" BorderThickness="3" Click="ToggleGraphBackground" ToolTip="Graph background: Black" AutomationProperties.Name="Graph background: Black. Choose background color."/>
+                    <StackPanel x:Name="BackgroundOptions" Visibility="Collapsed"/>
+                  </StackPanel>
+                </Border>
+                <Canvas x:Name="GraphLabelsLayer" Loaded="GraphLabelsLoaded" Panel.ZIndex="5" IsHitTestVisible="False" ClipToBounds="True" />
+                <Canvas x:Name="NodeMenuLayer" Panel.ZIndex="30" IsHitTestVisible="True"/>
+                <Canvas x:Name="RelationshipLabelsLayer" Panel.ZIndex="6" IsHitTestVisible="False" ClipToBounds="True" />
+                <TextBlock x:Name="GhostFrontierNotice" MaxWidth="320" TextWrapping="Wrap" Visibility="Collapsed" Text="Dashed frontier · known eligible neighbors, not yet revealed" Foreground="{StaticResource Muted}" FontSize="11" Margin="68,14,14,0" HorizontalAlignment="Left" VerticalAlignment="Top" Panel.ZIndex="6" IsHitTestVisible="False" ToolTip="Context only. Ghost nodes remain hidden by exploration and are not included in active counts or evidence. Use Explore to reveal them." />
+                <StackPanel x:Name="DatasetGraphEmpty" Visibility="Collapsed" HorizontalAlignment="Center" VerticalAlignment="Center" MaxWidth="400" Margin="24"><Canvas x:Name="DatasetEmptyGraphIcon" Width="96" Height="64" HorizontalAlignment="Center" IsHitTestVisible="False" Focusable="False">
+                  <Line X1="48" Y1="46" X2="18" Y2="16" Stroke="{StaticResource Mint}" StrokeThickness="2"/>
+                  <Line X1="48" Y1="46" X2="78" Y2="12" Stroke="{StaticResource Mint}" StrokeThickness="2"/>
+                  <Ellipse Canvas.Left="10" Canvas.Top="8" Width="16" Height="16" Stroke="{StaticResource Mint}" StrokeThickness="2"/>
+                  <Ellipse Canvas.Left="70" Canvas.Top="4" Width="16" Height="16" Stroke="{StaticResource Mint}" StrokeThickness="2"/>
+                  <Ellipse Canvas.Left="37" Canvas.Top="35" Width="22" Height="22" Stroke="{StaticResource Mint}" StrokeThickness="2"/>
+                </Canvas><TextBlock Text="Your investigation starts here" TextWrapping="Wrap" FontSize="20" FontWeight="SemiBold" TextAlignment="Center" Margin="0,12"/><TextBlock Text="Activate a dataset to explore its evidence graph, inspect relationships and start an investigation." TextWrapping="Wrap" TextAlignment="Center" Foreground="{StaticResource Muted}"/><Button Content="Choose a dataset →" Click="GoDatasets" Style="{StaticResource PrimaryButton}" HorizontalAlignment="Center" Margin="0,16,0,0"/></StackPanel><TextBlock x:Name="GraphEmpty" Text="Activate a bundled dataset to explore its recorded evidence graph." HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="{StaticResource Muted}" TextWrapping="Wrap" MaxWidth="300" IsHitTestVisible="False" />
+              </Grid>
+            </Border>
+            <GridSplitter x:Name="SmithPanelSplitter" Grid.Column="1" Width="8" HorizontalAlignment="Stretch" Background="Transparent" ResizeDirection="Columns" ResizeBehavior="PreviousAndNext" ShowsPreview="True" ToolTip="Drag to resize the investigation panel" AutomationProperties.Name="Resize investigation panel" />
+            <Border x:Name="Inspector" Grid.Column="2" Style="{StaticResource Card}" Padding="12">
+              <TabControl x:Name="InspectorTabs" Background="Transparent" BorderThickness="0">
+                <TabControl.ItemsPanel>
+                  <ItemsPanelTemplate><WrapPanel IsItemsHost="True" /></ItemsPanelTemplate>
+                </TabControl.ItemsPanel>
+                <TabControl.Template>
+                  <ControlTemplate TargetType="TabControl">
+                    <Grid KeyboardNavigation.TabNavigation="Local">
+                      <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+                      <ItemsPresenter x:Name="InspectorHeaders" Margin="0,0,0,4" KeyboardNavigation.TabIndex="0" />
+                      <ContentPresenter x:Name="PART_SelectedContentHost" Grid.Row="1" ContentSource="SelectedContent" KeyboardNavigation.TabIndex="1" />
+                    </Grid>
+                  </ControlTemplate>
+                </TabControl.Template>
+                <TabControl.Resources>
+                  <DataTemplate x:Key="InspectorHeaderText"><TextBlock Text="{Binding}" FontFamily="Segoe UI" FontSize="13" FontWeight="Normal" VerticalAlignment="Center" TextWrapping="NoWrap"/></DataTemplate>
+                  <Style TargetType="TabItem">
+                    <Setter Property="HeaderTemplate" Value="{StaticResource InspectorHeaderText}"/>
+                    <Setter Property="Height" Value="38"/>
+                    <Setter Property="Foreground" Value="{StaticResource Muted}" />
+                    <Setter Property="FontSize" Value="13" /><Setter Property="FontWeight" Value="Normal"/>
+                    <Setter Property="Padding" Value="10,8" />
+                    <Setter Property="Margin" Value="0,0,6,6" />
+                    <Setter Property="MinHeight" Value="38" />
+                    <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+                    <Setter Property="Template">
+                      <Setter.Value>
+                        <ControlTemplate TargetType="TabItem">
+                          <Border x:Name="InspectorTabSurface" CornerRadius="8" Background="Transparent" BorderBrush="Transparent" BorderThickness="1" Padding="{TemplateBinding Padding}">
+                            <ContentPresenter x:Name="InspectorHeaderTarget" ContentSource="Header" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                          </Border>
+                          <ControlTemplate.Triggers>
+                            <Trigger Property="IsSelected" Value="True"><Setter TargetName="InspectorTabSurface" Property="Background" Value="{StaticResource Selected}" /><Setter Property="Foreground" Value="{StaticResource Mint}" /></Trigger>
+                            <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="InspectorTabSurface" Property="BorderBrush" Value="{StaticResource Line}" /></Trigger>
+                            <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="InspectorTabSurface" Property="BorderBrush" Value="{StaticResource Mint}" /></Trigger>
+                          </ControlTemplate.Triggers>
+                        </ControlTemplate>
+                      </Setter.Value>
+                    </Setter>
+                  </Style>
+                </TabControl.Resources>
+                <TabItem Header="Agent SMITH" AutomationProperties.Name="Agent SMITH">
+                  <Grid Margin="0,12,0,0">
+                    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+                    <StackPanel Margin="0,0,0,10"><TextBlock x:Name="SmithEmptyNotice" Visibility="Collapsed" Text="No active dataset. Activate a dataset to access its available investigation modes." TextWrapping="Wrap" Margin="0,0,0,12"/><TextBlock Text="Local Graph Intelligence" Foreground="{StaticResource Muted}"/><Border x:Name="GuidedUnavailableNotice" Visibility="Collapsed" Background="{StaticResource Panel}" Padding="10" Margin="0,10,0,0" CornerRadius="6"><StackPanel><TextBlock Text="ⓘ Guided investigation unavailable" Foreground="#B6A5EB" FontWeight="SemiBold" TextWrapping="Wrap"/><TextBlock Text="Available only for the G02 Reference Synthetic Corpus." TextWrapping="Wrap" Margin="0,6,0,0"/></StackPanel></Border></StackPanel>
+                    <TabControl Grid.Row="1" x:Name="SmithModes" IsSynchronizedWithCurrentItem="False" SelectionChanged="SmithModeChanged" Background="Transparent" BorderThickness="0">
+                      <TabControl.ItemsPanel>
+                        <ItemsPanelTemplate><WrapPanel IsItemsHost="True" /></ItemsPanelTemplate>
+                      </TabControl.ItemsPanel>
+                      <TabControl.Template>
+                        <ControlTemplate TargetType="TabControl">
+                          <Grid KeyboardNavigation.TabNavigation="Local">
+                            <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+                            <ItemsPresenter Margin="0,0,0,10"/>
+                            <ContentPresenter x:Name="PART_SelectedContentHost" Grid.Row="1" ContentSource="SelectedContent"/>
+                          </Grid>
+                        </ControlTemplate>
+                      </TabControl.Template>
+                      <TabControl.Resources>
+                        <Style TargetType="TabItem">
+                          <Setter Property="Foreground" Value="{StaticResource Muted}"/>
+                          <Setter Property="Padding" Value="14,8"/>
+                          <Setter Property="Margin" Value="0,0,8,2"/>
+                          <Setter Property="MinHeight" Value="38"/>
+                          <Setter Property="MinWidth" Value="88"/>
+                          <Setter Property="FocusVisualStyle" Value="{x:Null}"/>
+                          <Setter Property="Template">
+                            <Setter.Value>
+                              <ControlTemplate TargetType="TabItem">
+                                <Border x:Name="ModeSurface" CornerRadius="8" Background="Transparent" BorderBrush="{StaticResource Line}" BorderThickness="1" Padding="{TemplateBinding Padding}">
+                                  <ContentPresenter x:Name="ModeHeaderTarget" ContentSource="Header" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                </Border>
+                                <ControlTemplate.Triggers>
+                                  <Trigger Property="IsSelected" Value="True"><Setter TargetName="ModeSurface" Property="Background" Value="{StaticResource Selected}"/><Setter TargetName="ModeSurface" Property="BorderBrush" Value="{StaticResource Mint}"/><Setter Property="Foreground" Value="{StaticResource Mint}"/></Trigger>
+                                  <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="ModeSurface" Property="BorderBrush" Value="{StaticResource Muted}"/></Trigger>
+                                  <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="ModeSurface" Property="BorderBrush" Value="{StaticResource Ink}"/></Trigger>
+                                </ControlTemplate.Triggers>
+                              </ControlTemplate>
+                            </Setter.Value>
+                          </Setter>
+                        </Style>
+                      </TabControl.Resources>
+                      <TabItem x:Name="GuidedModeTab" Header="Guided ⓘ" ToolTip="Guided investigation is available only for G02 — Reference Synthetic Corpus. Activate G02 in Datasets to use it. G02-VAR-01 supports visual exploration and Agent SMITH under existing guards." ToolTipService.ShowOnDisabled="True">
+                        <Grid Margin="0,10,0,0">
+                          <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+                          <TextBlock Text="Guided investigation · No LLM required" Foreground="{StaticResource Muted}" TextWrapping="Wrap"/>
+                          <ComboBox Grid.Row="1" x:Name="Questions" Margin="0,12" MinHeight="46" ToolTip="Choose one of the nine canonical questions"><ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding Question}" TextWrapping="Wrap"/></DataTemplate></ComboBox.ItemTemplate></ComboBox>
+                          <WrapPanel Grid.Row="2"><Button x:Name="InvestigateButton" Content="Run guided investigation" Click="InvestigateClick" IsEnabled="False" Style="{StaticResource PrimaryButton}" Padding="14,10"/><Button x:Name="CancelButton" Content="Cancel" Click="CancelClick" IsEnabled="False" Margin="8,0,0,0"/></WrapPanel>
+                          <ScrollViewer Grid.Row="3" VerticalScrollBarVisibility="Auto"><StackPanel><Border x:Name="GuidedQuestionNotice" Visibility="Collapsed" Background="{StaticResource Selected}" CornerRadius="8" Padding="12" Margin="0,12"><TextBlock x:Name="UserQuestion" Text="" TextWrapping="Wrap"/></Border><TextBox x:Name="Answer" IsReadOnly="True" TextWrapping="Wrap" Visibility="Collapsed"/><StackPanel x:Name="AgentBlocks"/><StackPanel x:Name="SupportingLinks" Margin="0"/></StackPanel></ScrollViewer>
+                        </Grid>
+                      </TabItem>
+                      <TabItem Header="Ask SMITH"><local:NaturalLanguagePanel x:Name="NaturalLanguage" FontSize="13" Margin="0,10,0,0"/></TabItem>
+                    </TabControl>
+                  </Grid>
+                </TabItem>
+                <TabItem Header="Properties">
+                  <Grid>
+                    <Grid.RowDefinitions>
+                      <RowDefinition Height="*" />
+                      <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <ScrollViewer VerticalScrollBarVisibility="Auto">
+                      <StackPanel x:Name="PropertyFields">
+                        <TextBlock Text="Select a node or relationship to inspect its properties." Foreground="{StaticResource Muted}" Margin="12" />
+                      </StackPanel>
+                    </ScrollViewer>
+                    <Expander Grid.Row="1" Header="Raw properties" Foreground="{StaticResource Muted}">
+                      <TextBox x:Name="Properties" IsReadOnly="True" TextWrapping="Wrap" MaxHeight="220" VerticalScrollBarVisibility="Auto" />
+                    </Expander>
+                  </Grid>
+                </TabItem>
+                <TabItem Header="Explore" x:Name="ExploreTab">
+                  <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                    <StackPanel Margin="6,12">
+                      <TextBlock Text="STRUCTURAL EXPLORATION" Foreground="{StaticResource Mint}" FontSize="11" FontWeight="SemiBold" />
+                      <TextBlock Text="Visual selection is not evidence" Foreground="#F5C76D" TextWrapping="Wrap" Margin="0,10" />
+                      <TextBlock Text="Choose a real eligible node" Foreground="{StaticResource Muted}" Margin="0,4" />
+                      <ComboBox x:Name="ExploreNodeChoice" SelectionChanged="ExplorationChoiceChanged" Margin="0,4,0,12" ToolTip="Nodes already eligible under the current scope and category" />
+                      <Button x:Name="ExploreStartButton" Content="Explore 1 hop" Click="ExploreStartClick" IsEnabled="False" Margin="0,3" />
+                      <Button x:Name="ExploreNeighborsButton" Content="Expand neighbors of choice" Click="ExploreNeighborsClick" IsEnabled="False" Margin="0,3" />
+                      <Button x:Name="ExploreNextButton" Content="Expand next hop" Click="ExploreNextClick" IsEnabled="False" Margin="0,3" />
+                      <Button x:Name="ExploreCollapseButton" Content="Collapse choice expansion" Click="ExploreCollapseClick" IsEnabled="False" Margin="0,3" />
+                      <Button x:Name="ExploreResetButton" Content="Reset exploration · root only" Click="ExploreResetClick" IsEnabled="False" Margin="0,3" />
+                      <Button x:Name="ExploreFullButton" Content="Show full scope" Click="ExploreFullClick" IsEnabled="False" Margin="0,3" />
+                      <TextBlock x:Name="ExploreSummary" Text="Progressive exploration is off. Full eligible scope is displayed." TextWrapping="Wrap" Foreground="{StaticResource Muted}" Margin="0,16,0,0" />
+                    </StackPanel>
+                  </ScrollViewer>
+                </TabItem>
+              <TabItem x:Name="ArchivedS03Tab" Header="S03 Archive" Visibility="Collapsed" AutomationProperties.Name="Agent SMITH — Verified S03 Evidence">
+                  <local:ArchivedS03Panel x:Name="VerifiedS03Archive" />
+                </TabItem>
+              </TabControl>
+            </Border>
+          </Grid>
+        </Grid>
+      </TabItem>
+      <TabItem Header="Evidence Explorer" Tag="▥" ToolTip="Evidence Explorer">
+        <Grid Margin="4,10">
+          <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+          </Grid.RowDefinitions>
+          <StackPanel>
+            <TextBlock Text="Evidence Explorer" Style="{StaticResource PageTitle}" />
+
+            <TextBlock Text="Inspect Guided investigation evidence, provenance and execution records." Style="{StaticResource MutedText}" Margin="0,0,0,16" />
+          </StackPanel>
+          <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+              <Border x:Name="ExplorerEmpty" Style="{StaticResource Card}" Margin="0,0,0,16">
+                <StackPanel>
+                  <TextBlock Text="No investigation records yet" FontSize="23" FontWeight="SemiBold" />
+                  <TextBlock Text="Complete a Guided investigation on G02 to inspect its original execution record here. Agent SMITH evidence and execution details are available in the Investigation Workspace." Style="{StaticResource MutedText}" Margin="0,12" />
+                  <Button x:Name="ExplorerAction" Content="Open Investigation Workspace →" Click="ExplorerActionClick" HorizontalAlignment="Left" Style="{StaticResource PrimaryButton}" />
+                </StackPanel>
+              </Border>
+              <StackPanel x:Name="EvidenceSections" />
+              <Expander x:Name="RawReceiptExpander" IsEnabled="False" Header="View original receipt (JSON)" Foreground="{StaticResource Ink}" Margin="0,12">
+                <TextBox x:Name="EvidenceText" IsReadOnly="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" FontFamily="Consolas" MaxHeight="650" />
+              </Expander>
+            </StackPanel>
+          </ScrollViewer>
+        </Grid>
+      </TabItem>
+      <TabItem Header="Settings" ToolTip="Settings">
+        <Grid Margin="4,10">
+          <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+          <StackPanel><TextBlock Text="Settings" Style="{StaticResource PageTitle}"/><TextBlock Text="Review local environment readiness and optional local AI status." Style="{StaticResource MutedText}"/>
+              </StackPanel>
+          <TabControl x:Name="SettingsTabs" Grid.Row="1" Margin="0,12,0,0" AutomationProperties.Name="Settings sections">
+                      <TabControl.ItemsPanel>
+                        <ItemsPanelTemplate><WrapPanel IsItemsHost="True" /></ItemsPanelTemplate>
+                      </TabControl.ItemsPanel>
+                      <TabControl.Template>
+                        <ControlTemplate TargetType="TabControl">
+                          <Grid KeyboardNavigation.TabNavigation="Local">
+                            <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+                            <ItemsPresenter Margin="0,0,0,10"/>
+                            <ContentPresenter x:Name="PART_SelectedContentHost" Grid.Row="1" ContentSource="SelectedContent"/>
+                          </Grid>
+                        </ControlTemplate>
+                      </TabControl.Template>
+                      <TabControl.Resources>
+                        <Style TargetType="TabItem">
+                          <Setter Property="Foreground" Value="{StaticResource Muted}"/>
+                          <Setter Property="Padding" Value="14,8"/>
+                          <Setter Property="Margin" Value="0,0,8,2"/>
+                          <Setter Property="MinHeight" Value="38"/>
+                          <Setter Property="MinWidth" Value="88"/>
+                          <Setter Property="FocusVisualStyle" Value="{x:Null}"/>
+                          <Setter Property="Template">
+                            <Setter.Value>
+                              <ControlTemplate TargetType="TabItem">
+                                <Border x:Name="ModeSurface" CornerRadius="8" Background="Transparent" BorderBrush="{StaticResource Line}" BorderThickness="1" Padding="{TemplateBinding Padding}">
+                                  <ContentPresenter x:Name="ModeHeaderTarget" ContentSource="Header" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                </Border>
+                                <ControlTemplate.Triggers>
+                                  <Trigger Property="IsSelected" Value="True"><Setter TargetName="ModeSurface" Property="Background" Value="{StaticResource Selected}"/><Setter TargetName="ModeSurface" Property="BorderBrush" Value="{StaticResource Mint}"/><Setter Property="Foreground" Value="{StaticResource Mint}"/></Trigger>
+                                  <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="ModeSurface" Property="BorderBrush" Value="{StaticResource Muted}"/></Trigger>
+                                  <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="ModeSurface" Property="BorderBrush" Value="{StaticResource Ink}"/></Trigger>
+                                </ControlTemplate.Triggers>
+                              </ControlTemplate>
+                            </Setter.Value>
+                          </Setter>
+                        </Style>
+                      </TabControl.Resources>
+            <TabItem Header="Local Engines">
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+          <StackPanel Margin="4,10">
+            <TextBlock Text="Local engine settings" FontSize="21" FontWeight="SemiBold" Margin="0,0,0,14" />
+            <Border Style="{StaticResource Card}" Margin="0,0,0,14">
+              <StackPanel>
+                <TextBlock Text="Environment status" FontSize="21" FontWeight="SemiBold" />
+                <TextBlock x:Name="EnvironmentState" Text="Not checked in this session" Style="{StaticResource Metric}" />
+                <TextBlock Text="Environment check may prepare approved local AI in RAM/VRAM. Disable the preparation preference below to opt out. Preparation does not authorize investigations." Style="{StaticResource MutedText}" TextWrapping="Wrap" Margin="0,10,0,0" />
+                <Button x:Name="SettingsCheckButton" Content="Check local environment" Click="CheckClick" HorizontalAlignment="Left" Margin="0,14,0,0" />
+              </StackPanel>
+            </Border>
+            <Border Style="{StaticResource Card}" Margin="0,0,0,14">
+              <StackPanel>
+                <TextBlock Text="Environment Readiness" FontSize="21" FontWeight="SemiBold" />
+                <StackPanel x:Name="VersionFields">
+                  <TextBlock Text="No version observations yet." Style="{StaticResource MutedText}" Margin="0,12" />
+                </StackPanel>
+              </StackPanel>
+            </Border>
+            <Border Style="{StaticResource Card}" Margin="0,0,0,14">
+              <StackPanel>
+                <TextBlock Text="Pinned AI profile" FontSize="21" FontWeight="SemiBold" />
+                <TextBlock Text="Gemma 4 · Optional local AI" Style="{StaticResource Metric}" />
+                <TextBlock Text="SMITH uses the pinned Gemma 4 profile. Guided investigation is deterministic and does not require Ollama. Installation is manual; the application does not download models." Style="{StaticResource MutedText}" Margin="0,12" />
+                <Expander Header="Investigation model attestation" Foreground="{StaticResource Muted}">
+                  <TextBlock x:Name="ModelDetails" Text="No Guided investigation model attestation in this session. Environment identity and residency are reported separately above." TextWrapping="Wrap" Margin="0,12" />
+                </Expander>
+              </StackPanel>
+            </Border>
+            <Border Style="{StaticResource Card}" Margin="0,0,0,14">
+              <StackPanel>
+                <TextBlock Text="Diagnostics" FontSize="21" FontWeight="SemiBold" />
+                <TextBlock Text="Dataset integrity, context admission and operation-level validation remain mandatory for governed investigations." Style="{StaticResource MutedText}" Margin="0,12" />
+                <TextBlock x:Name="DiagnosticSummary" Text="Check the environment to obtain diagnostics." Style="{StaticResource MutedText}" Margin="0,12" />
+                <Expander Header="Technical observation details" Foreground="{StaticResource Muted}">
+                  <TextBlock x:Name="EngineDetails" Text="No observations recorded." TextWrapping="Wrap" Margin="0,12" />
+                </Expander>
+              </StackPanel>
+            </Border>
+            <Border Style="{StaticResource Card}">
+              <StackPanel>
+                <TextBlock Text="Operational Limitations" FontSize="21" FontWeight="SemiBold" />
+                <TextBlock Text="Environment readiness does not guarantee investigation authorization, semantic correctness or complete answer coverage." Style="{StaticResource MutedText}" Margin="0,12" />
+                <TextBlock Text="Agent SMITH remains experimental. Model residency and runtime readiness are verified separately." Style="{StaticResource MutedText}" Margin="0,12" />
+              </StackPanel>
+            </Border>
+          </StackPanel>
+        </ScrollViewer>
+            </TabItem>
+            <TabItem Header="Controls &amp; Shortcuts">
+              <local:ControlsCatalogPanel x:Name="ControlsCatalog"/>
+            </TabItem>
+          </TabControl>
+        </Grid>
+      </TabItem>
+      <TabItem Header="About" Tag="ⓘ" ToolTip="About"><ScrollViewer x:Name="AboutContent" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"/></TabItem>
+    </TabControl>
+      </AdornerDecorator>
+    <Border x:Name="AppStatusHost" Grid.Row="2" Padding="24,10" BorderBrush="{StaticResource Line}" BorderThickness="0,1,0,0">
+      <local:InstitutionalText x:Name="InstitutionalFooter" FontSize="12" Foreground="{StaticResource Muted}" />
+    </Border>
+    <Grid x:Name="ExpandedGraphHost" Grid.RowSpan="3" Panel.ZIndex="9" Visibility="Collapsed" Background="{StaticResource Canvas}">
+      <Grid.RowDefinitions><RowDefinition Height="36" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+      <TextBlock Text="WinPersistScope · Evidence Graph" Foreground="{StaticResource Muted}" FontSize="12" Margin="16,0,160,0" VerticalAlignment="Center" />
+      <Grid Grid.Row="1" Margin="12,8,12,12">
+        <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+        <DockPanel Margin="0,0,0,8">
+          <Button x:Name="ExpandedGraphReturn" DockPanel.Dock="Right" Content="Return to workspace · Esc" Click="ToggleExpandedGraph" Padding="12,6" ToolTip="Return to workspace" AutomationProperties.Name="Return to investigation workspace" />
+          <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+            <TextBlock x:Name="ExpandedGraphTitle" Text="Evidence Graph" FontSize="18" FontWeight="SemiBold" />
+            <TextBlock Text="🔒 READ-ONLY" Style="{StaticResource Eyebrow}" Margin="16,0,0,0" VerticalAlignment="Center" />
+          </StackPanel>
+        </DockPanel>
+        <Grid x:Name="ExpandedExplorationStatusSlot" Grid.Row="1" />
+        <Grid x:Name="ExpandedGraphSlot" Grid.Row="2" />
+      </Grid>
+    </Grid>
+    <StackPanel x:Name="CaptionControls" Grid.Row="0" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Top" Panel.ZIndex="10">
+      <Button x:Name="CaptionMinimize" Style="{StaticResource CaptionButton}" Click="MinimizeWindowClick" ToolTip="Minimize" AutomationProperties.Name="Minimize window" shell:WindowChrome.IsHitTestVisibleInChrome="True">
+        <TextBlock Text="" FontFamily="Segoe MDL2 Assets" FontSize="11" />
+      </Button>
+      <Button x:Name="CaptionMaximize" Style="{StaticResource CaptionButton}" Click="MaximizeWindowClick" ToolTip="Maximize" AutomationProperties.Name="Maximize window" shell:WindowChrome.IsHitTestVisibleInChrome="True">
+        <TextBlock x:Name="MaximizeGlyph" Text="" FontFamily="Segoe MDL2 Assets" FontSize="11" />
+      </Button>
+      <Button x:Name="CaptionClose" Style="{StaticResource CloseCaptionButton}" Click="CloseWindowClick" ToolTip="Close" AutomationProperties.Name="Close window" shell:WindowChrome.IsHitTestVisibleInChrome="True">
+        <TextBlock Text="" FontFamily="Segoe MDL2 Assets" FontSize="11" />
+      </Button>
+    </StackPanel>
+  </Grid>
+</Window>

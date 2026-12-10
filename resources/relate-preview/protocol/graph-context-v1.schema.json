@@ -1,0 +1,372 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wps:smith:graph-context:1.0.0",
+  "type": "object",
+  "required": [
+    "state",
+    "capability",
+    "semanticIntent",
+    "text",
+    "promote",
+    "sufficiency",
+    "semanticViewBinding",
+    "contextMetrics",
+    "limitations",
+    "context"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "state": {
+      "const": "DERIVED_VIEW_ANSWER"
+    },
+    "capability": {
+      "enum": [
+        "GRAPH_NODE_COUNT",
+        "GRAPH_RELATIONSHIP_COUNT",
+        "GRAPH_OVERVIEW",
+        "GRAPH_PRIORITIES"
+      ]
+    },
+    "semanticIntent": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "$id": "urn:wps:smith:semantic-intent:1.1.0",
+      "type": "object",
+      "required": [
+        "contractVersion",
+        "policyVersion",
+        "policySha256",
+        "questionSha256",
+        "operationIntent",
+        "productDomain",
+        "referenceStatus",
+        "contractCompatibility",
+        "disposition",
+        "reason",
+        "requestedAnswerFamily",
+        "subjectId",
+        "direction",
+        "ruleId"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "contractVersion": {
+          "const": "wps.smith.semantic-intent/1.1.0"
+        },
+        "policyVersion": {
+          "const": "wps.smith.semantic-policy/1.1.0"
+        },
+        "policySha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "questionSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "operationIntent": {
+          "enum": [
+            "INSPECT",
+            "MUTATION",
+            "EXECUTION",
+            "CONCEPTUAL_QUERY",
+            "UNSUPPORTED_NONMUTATING",
+            "COMPOUND",
+            "UNKNOWN"
+          ]
+        },
+        "productDomain": {
+          "enum": [
+            "EVIDENCE_INVESTIGATION",
+            "APPROVED_DERIVED_VIEW",
+            "CONCEPTUAL_CYBERSECURITY",
+            "OUT_OF_DOMAIN",
+            "UNKNOWN"
+          ]
+        },
+        "referenceStatus": {
+          "enum": [
+            "RESOLVED",
+            "ABSENT",
+            "UNRESOLVED",
+            "AMBIGUOUS",
+            "NONEXISTENT",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "contractCompatibility": {
+          "enum": [
+            "SUPPORTED",
+            "UNSUPPORTED",
+            "CLARIFICATION_REQUIRED",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "disposition": {
+          "enum": [
+            "ADMIT",
+            "BLOCK",
+            "OUT_OF_DOMAIN",
+            "UNSUPPORTED",
+            "CLARIFY"
+          ]
+        },
+        "reason": {
+          "type": "string"
+        },
+        "requestedAnswerFamily": {
+          "type": "string"
+        },
+        "subjectId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "direction": {
+          "enum": [
+            "IN",
+            "OUT",
+            "BOTH",
+            "UNRESOLVED",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "ruleId": {
+          "type": "string"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "disposition": {
+                "const": "ADMIT"
+              }
+            }
+          },
+          "then": {
+            "oneOf": [
+              {
+                "properties": {
+                  "operationIntent": {
+                    "const": "INSPECT"
+                  },
+                  "productDomain": {
+                    "enum": [
+                      "EVIDENCE_INVESTIGATION",
+                      "APPROVED_DERIVED_VIEW"
+                    ]
+                  },
+                  "referenceStatus": {
+                    "const": "RESOLVED"
+                  },
+                  "contractCompatibility": {
+                    "const": "SUPPORTED"
+                  },
+                  "subjectId": {
+                    "type": "string"
+                  },
+                  "requestedAnswerFamily": {
+                    "not": {
+                      "enum": [
+                        "GRAPH_NODE_COUNT",
+                        "GRAPH_OVERVIEW",
+                        "GRAPH_PRIORITIES",
+                        "GRAPH_RELATIONSHIP_COUNT"
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "operationIntent": {
+                    "const": "INSPECT"
+                  },
+                  "productDomain": {
+                    "const": "APPROVED_DERIVED_VIEW"
+                  },
+                  "requestedAnswerFamily": {
+                    "enum": [
+                      "GRAPH_NODE_COUNT",
+                      "GRAPH_OVERVIEW",
+                      "GRAPH_PRIORITIES",
+                      "GRAPH_RELATIONSHIP_COUNT"
+                    ]
+                  },
+                  "referenceStatus": {
+                    "const": "NOT_APPLICABLE"
+                  },
+                  "subjectId": {
+                    "type": "null"
+                  },
+                  "contractCompatibility": {
+                    "const": "SUPPORTED"
+                  },
+                  "direction": {
+                    "const": "NOT_APPLICABLE"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "text": {
+      "type": "string"
+    },
+    "promote": {
+      "const": false
+    },
+    "sufficiency": {
+      "const": "LOCAL_CONTEXT_ONLY"
+    },
+    "semanticViewBinding": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "contextMetrics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "label",
+          "value"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "value": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "context": {
+      "type": "object",
+      "required": [
+        "contractVersion",
+        "snapshotSha256",
+        "corpusId",
+        "snapshotId",
+        "revision",
+        "scopeKind",
+        "provenance",
+        "contextIdentity",
+        "viewIdentity",
+        "backendRetrieval",
+        "backendAuthorizationConsumption",
+        "answerEvidence"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "contractVersion": {
+          "const": "wps.smith.graph-context/1.0.0"
+        },
+        "snapshotSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "corpusId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "snapshotId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "scopeKind": {
+          "enum": [
+            "FULL_SNAPSHOT_CONTEXT",
+            "CURRENT_VIEW_CONTEXT"
+          ]
+        },
+        "provenance": {
+          "enum": [
+            "ADMITTED_GRAPH_SNAPSHOT",
+            "CURRENT_VISIBLE_INVESTIGATION_PRIORITIES"
+          ]
+        },
+        "contextIdentity": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "viewIdentity": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "backendRetrieval": {
+          "const": "NOT_PERFORMED"
+        },
+        "backendAuthorizationConsumption": {
+          "const": 0
+        },
+        "answerEvidence": {
+          "const": "NOT_ASSERTED"
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "capability": {
+            "const": "GRAPH_PRIORITIES"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "context": {
+            "properties": {
+              "scopeKind": {
+                "const": "CURRENT_VIEW_CONTEXT"
+              },
+              "provenance": {
+                "const": "CURRENT_VISIBLE_INVESTIGATION_PRIORITIES"
+              },
+              "viewIdentity": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "context": {
+            "properties": {
+              "scopeKind": {
+                "const": "FULL_SNAPSHOT_CONTEXT"
+              },
+              "provenance": {
+                "const": "ADMITTED_GRAPH_SNAPSHOT"
+              },
+              "viewIdentity": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

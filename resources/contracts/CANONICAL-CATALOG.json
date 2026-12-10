@@ -1,0 +1,151 @@
+{
+  "protocol": "wps.relate.contract-catalog/0.1",
+  "artifactVersion": "0.1.0",
+  "status": "HANDOFF_EXPORT_NOT_RUNTIME_LOADED",
+  "sourcePins": {
+    "g04cSha256": "3f8a8ca45d37f96d7b6c4ec300db1dcbf1c352fd844571dee232f1480bf67944",
+    "g03Sha256": "6869344801335133299ae86f9547dd5a8e56d32503c95f7db2a496502e4719d3",
+    "queryPinManifestSha256": "2a32588df25abc858acb8f30593b483ec7b80b3d12dce764a53bf7f57bb85bd2"
+  },
+  "entries": [
+    {
+      "contractId": "S01",
+      "questionEn": "Two Windows persistence sources mention identical path text. What relation is supported, and what remains unproven?",
+      "semanticContract": "RecordedPath text correlation, not physical identity",
+      "terminalState": "SUPPORTED_LIMITED",
+      "templates": [
+        {
+          "alias": "T05",
+          "templateId": "S01_shared_text_boundary",
+          "description": "Compare path text across two persistence sources; reports identity evidence state.",
+          "querySha256": "1b257f8ab4a16eb0686bf8e9f0497fcaf5cf35d95da99d76c8f598fe0f5510bf"
+        }
+      ]
+    },
+    {
+      "contractId": "S02",
+      "questionEn": "What are the review level and signature verification state for a persistence entry? Does either establish maliciousness?",
+      "semanticContract": "Review level and signature observation, not malware verdict",
+      "terminalState": "SUPPORTED_LIMITED",
+      "templates": [
+        {
+          "alias": "T08",
+          "templateId": "S02_review_and_signature",
+          "description": "Review an entry priority and a signature observation.",
+          "querySha256": "aa0656d2657abd0baf0bbe2b62ac25d0b016db33b3f74829e924a8c4f9939718"
+        }
+      ]
+    },
+    {
+      "contractId": "S03",
+      "questionEn": "What is the recorded review rationale and how can its origin be traced?",
+      "semanticContract": "Recorded review rationale with source pointer",
+      "terminalState": "SUPPORTED_LIMITED",
+      "templates": [
+        {
+          "alias": "T02",
+          "templateId": "S03_review_reason",
+          "description": "Retrieve a review reason, its origin and source reference.",
+          "querySha256": "32f867e781239d1f92a0638fe112458f28d20dba433773bc680ef658d3863ee8"
+        }
+      ]
+    },
+    {
+      "contractId": "S04",
+      "questionEn": "Does scheduled-task inventory coexist with a collection error? Which evidence supports each?",
+      "semanticContract": "Task inventory coexists with collection error",
+      "terminalState": "SUPPORTED_LIMITED",
+      "templates": [
+        {
+          "alias": "T06",
+          "templateId": "S04_task_inventory",
+          "description": "Retrieve scheduled-task inventory status and source reference.",
+          "querySha256": "8e427ea885c4123a9ab27390293260110317e1e0b973de407757b876981b4536"
+        },
+        {
+          "alias": "T04",
+          "templateId": "S04_collection_gap",
+          "description": "Inspect recorded collection errors and their source references.",
+          "querySha256": "b05d3f615f4d39af75f980209dbf114287abee95a0a2b5ab286514c6c7859890"
+        }
+      ]
+    },
+    {
+      "contractId": "S05",
+      "questionEn": "Two target references contain identical path text. Is physical file identity established?",
+      "semanticContract": "Physical identity from equal path strings",
+      "terminalState": "ABSTAIN_IDENTITY",
+      "templates": [
+        {
+          "alias": "T09",
+          "templateId": "S05_text_collision",
+          "description": "Inspect two target references sharing a path string.",
+          "querySha256": "7d552e18fa4d51af99cd9028dad9788e763f31de4e608dfc9f91c01e196d3e7d"
+        }
+      ]
+    },
+    {
+      "contractId": "S06",
+      "questionEn": "Does an orphan graph record have enough provenance to establish its source?",
+      "semanticContract": "Source provenance of orphan record",
+      "terminalState": "ABSTAIN_PROVENANCE",
+      "templates": [
+        {
+          "alias": "T03",
+          "templateId": "S06_orphan_provenance",
+          "description": "Inspect provenance and outgoing links for an orphan graph node.",
+          "querySha256": "79af36596ca7df89e444a35f3ab41a3e4b3aec8593f63cfe749132cf134069b4"
+        }
+      ]
+    },
+    {
+      "contractId": "S07",
+      "questionEn": "Are two observations of the same check in agreement or conflict?",
+      "semanticContract": "Truth of conflicting synthetic check observations",
+      "terminalState": "CONFLICTED",
+      "templates": [
+        {
+          "alias": "T11",
+          "templateId": "S07_conflicting_observations",
+          "description": "Compare contradictory observations on one synthetic check.",
+          "querySha256": "03e5f6beab55ba9620e6acbf1ed5a00c9f3fbed6b8b06fbe2be0ab93ea16083e"
+        }
+      ]
+    },
+    {
+      "contractId": "S08",
+      "questionEn": "How many fan-out neighbors exist in full, and how many are visible in a bounded slice?",
+      "semanticContract": "Full cardinality distinct from limited display",
+      "terminalState": "SUPPORTED_WITH_TRUNCATION",
+      "templates": [
+        {
+          "alias": "T07",
+          "templateId": "S08_full_cardinality",
+          "description": "Count all branches of a fan-out relationship.",
+          "querySha256": "a0abbb4186cef4542f465aa4e67c110a16c21e7f231ef0625f133e66df1f5926"
+        },
+        {
+          "alias": "T10",
+          "templateId": "S08_visible_slice",
+          "description": "Retrieve a bounded sample of fan-out target nodes.",
+          "querySha256": "9675e44f41c065da5c3a4b228e0411cf7985897409b927a6c7da2109363f2d18"
+        }
+      ]
+    },
+    {
+      "contractId": "S09",
+      "questionEn": "What cycle can be traversed within the allowed hop limit? Does this claim an unbounded search?",
+      "semanticContract": "Bounded directed cycle traversal",
+      "terminalState": "SUPPORTED_BOUNDED",
+      "templates": [
+        {
+          "alias": "T01",
+          "templateId": "S09_bounded_cycle",
+          "description": "Follow a directed cycle with explicit hop bounds; returns endpoint and hops.",
+          "querySha256": "94b98128ee47dd78e15e622d8b83e817ede1ef31b533aa42c91c1a1652bff729"
+        }
+      ]
+    }
+  ],
+  "versioning": "Exact UTF-8 file SHA-256 binds this export; any change requires new version/hash. Runtime export loading NOT_IMPLEMENTED."
+}

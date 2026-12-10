@@ -2,7 +2,7 @@
 
 [Architecture](README.md) · [How we use Relate](HOW-WE-USE-RELATE.md)
 
-English condensed edition of the [historical capability inventory](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/d3db236393cae00251dd0e6143ef4129cc105b53243883db502aba2dac64c6db/docs/relate-edition/RELATE-CAPABILITY-UTILIZATION-MATRIX.md), revision 0.11.0, dated December 2, 2026. Reference engine: Relate 1.2.0 (1.0.1 retained as a historical laboratory baseline). Original reference corpus: G02, 51 nodes and 47 relationships; the integrated preview also admits G02-VAR-01, 62 nodes and 59 relationships.
+English condensed edition of the historical capability inventory (historical record retained privately), revision 0.11.0, dated December 2, 2026. Reference engine: Relate 1.2.0 (1.0.1 retained as a historical laboratory baseline). Original reference corpus: G02, 51 nodes and 47 relationships; the integrated preview also admits G02-VAR-01, 62 nodes and 59 relationships.
 
 ## 1. Objective and methodology
 
@@ -123,7 +123,7 @@ Future work must distinguish database result truncation, model context saturatio
 
 ## Evidence and references
 
-E01–E18 and O01–O20 identify historical evidence and upstream references in the [original evidence register](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/d3db236393cae00251dd0e6143ef4129cc105b53243883db502aba2dac64c6db/docs/relate-edition/RELATE-CAPABILITY-UTILIZATION-MATRIX.md#10-evidence-register). Some underlying records are private or were not independently re-executed; this condensed edition does not assert public reproducibility of every historical experiment.
+E01–E18 and O01–O20 identify historical evidence and upstream references in the original evidence register (historical record retained privately). Some underlying records are private or were not independently re-executed; this condensed edition does not assert public reproducibility of every historical experiment.
 
 Official starting points: [Relate documentation](https://relatedb.ai/docs/) · [Relate 1.2.0 release](https://github.com/relatedb/relate/releases/tag/v1.2.0) · [Sizing and memory](https://relatedb.ai/docs/guides/operate/sizing-and-memory/).
 

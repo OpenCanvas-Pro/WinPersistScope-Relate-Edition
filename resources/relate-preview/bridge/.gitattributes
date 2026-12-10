@@ -1,0 +1,6 @@
+query-library-v0.1.json -text
+
+# Preserve source bytes used by experimental binding receipts.
+*.py -text whitespace=cr-at-eol
+*.json -text whitespace=cr-at-eol
+.gitattributes -text whitespace=cr-at-eol

@@ -1,0 +1,1139 @@
+{
+  "engine": ".",
+  "graph": {
+    "edges": [
+      {
+        "props": {
+          "evidence_kind": "synthetic_adversarial",
+          "source_pointer": "/G02/ADV_CYCLE/ADV-CYCLE-A/ADV-CYCLE-B"
+        },
+        "source": "ADV-CYCLE-A",
+        "target": "ADV-CYCLE-B",
+        "type": "ADV_CYCLE"
+      },
+      {
+        "props": {
+          "evidence_kind": "synthetic_adversarial",
+          "source_pointer": "/G02/ADV_CYCLE/ADV-CYCLE-B/ADV-CYCLE-C"
+        },
+        "source": "ADV-CYCLE-B",
+        "target": "ADV-CYCLE-C",
+        "type": "ADV_CYCLE"
+      },
+      {
+        "props": {
+          "evidence_kind": "synthetic_adversarial",
+          "source_pointer": "/G02/ADV_CYCLE/ADV-CYCLE-C/ADV-CYCLE-A"
+        },
+        "source": "ADV-CYCLE-C",
+        "target": "ADV-CYCLE-A",
+        "type": "ADV_CYCLE"
+      },
+      {
+        "props": {
+          "evidence_kind": "synthetic_adversarial",
+          "source_pointer": "/G02/ADV_REFERS_TO/ADV-ENTRY-A/ADV-TARGET-A"
+        },
+        "source": "ADV-ENTRY-A",
+        "target": "ADV-TARGET-A",
+        "type": "ADV_REFERS_TO"
+      },
+      {
+        "props": {
+          "evidence_kind": "synthetic_adversarial",
+          "source_pointer": "/G02/ADV_REFERS_TO/ADV-ENTRY-B/ADV-TARGET-B"
+        },
+        "source": "ADV-ENTRY-B",
+        "target": "ADV-TARGET-B",
+        "type": "ADV_REFERS_TO"
+      },
+      {
+        "props": {
+          "evidence_kind": "synthetic_adversarial",
+          "source_pointer": "/G02/ADV_FANOUT/ADV-HUB/ADV-LEAF-00"
+        },
+        "source": "ADV-HUB",
+        "target": "ADV-LEAF-00",
+        "type": "ADV_FANOUT"
+      },
+      {
+        "props": {
+          "evidence_kind": "synthetic_adversarial",
+          "source_pointer": "/G02/ADV_FANOUT/ADV-HUB/ADV-LEAF-01"
+        },
+        "source": "ADV-HUB",
+        "target": "ADV-LEAF-01",
+        "type": "ADV_FANOUT"
+      },
+      {
+        "props": {
+          "evidence_kind": "synthetic_adversarial",
+          "source_pointer": "/G02/ADV_FANOUT/ADV-HUB/ADV-LEAF-02"
+        },
+        "source": "ADV-HUB",
+        "target": "ADV-LEAF-02",
+        "type": "ADV_FANOUT"
+      },
+      {
+        "props": {
+          "evidence_kind": "synthetic_adversarial",
+          "source_pointer": "/G02/ADV_FANOUT/ADV-HUB/ADV-LEAF-03"
+        },
+        "source": "ADV-HUB",
+        "target": "ADV-LEAF-03",
+        "type": "ADV_FANOUT"
+      },
+      {
+        "props": {
+          "evidence_kind": "synthetic_adversarial",
+          "source_pointer": "/G02/ADV_FANOUT/ADV-HUB/ADV-LEAF-04"
+        },
+        "source": "ADV-HUB",
+        "target": "ADV-LEAF-04",
+        "type": "ADV_FANOUT"
+      },
+      {
+        "props": {
+          "evidence_kind": "synthetic_adversarial",
+          "source_pointer": "/G02/ADV_FANOUT/ADV-HUB/ADV-LEAF-05"
+        },
+        "source": "ADV-HUB",
+        "target": "ADV-LEAF-05",
+        "type": "ADV_FANOUT"
+      },
+      {
+        "props": {
+          "evidence_kind": "synthetic_adversarial",
+          "source_pointer": "/G02/ADV_FANOUT/ADV-HUB/ADV-LEAF-06"
+        },
+        "source": "ADV-HUB",
+        "target": "ADV-LEAF-06",
+        "type": "ADV_FANOUT"
+      },
+      {
+        "props": {
+          "evidence_kind": "synthetic_adversarial",
+          "source_pointer": "/G02/ADV_FANOUT/ADV-HUB/ADV-LEAF-07"
+        },
+        "source": "ADV-HUB",
+        "target": "ADV-LEAF-07",
+        "type": "ADV_FANOUT"
+      },
+      {
+        "props": {
+          "evidence_kind": "synthetic_adversarial",
+          "source_pointer": "/G02/ADV_FANOUT/ADV-HUB/ADV-LEAF-08"
+        },
+        "source": "ADV-HUB",
+        "target": "ADV-LEAF-08",
+        "type": "ADV_FANOUT"
+      },
+      {
+        "props": {
+          "evidence_kind": "synthetic_adversarial",
+          "source_pointer": "/G02/ADV_FANOUT/ADV-HUB/ADV-LEAF-09"
+        },
+        "source": "ADV-HUB",
+        "target": "ADV-LEAF-09",
+        "type": "ADV_FANOUT"
+      },
+      {
+        "props": {
+          "evidence_kind": "synthetic_adversarial",
+          "source_pointer": "/G02/ADV_FANOUT/ADV-HUB/ADV-LEAF-10"
+        },
+        "source": "ADV-HUB",
+        "target": "ADV-LEAF-10",
+        "type": "ADV_FANOUT"
+      },
+      {
+        "props": {
+          "evidence_kind": "synthetic_adversarial",
+          "source_pointer": "/G02/ADV_FANOUT/ADV-HUB/ADV-LEAF-11"
+        },
+        "source": "ADV-HUB",
+        "target": "ADV-LEAF-11",
+        "type": "ADV_FANOUT"
+      },
+      {
+        "props": {
+          "evidence_kind": "synthetic_adversarial",
+          "source_pointer": "/G02/ADV_HAS_CHECK/ADV-HUB/ADV-CHECK-FALSE"
+        },
+        "source": "ADV-HUB",
+        "target": "ADV-CHECK-FALSE",
+        "type": "ADV_HAS_CHECK"
+      },
+      {
+        "props": {
+          "evidence_kind": "synthetic_adversarial",
+          "source_pointer": "/G02/ADV_HAS_CHECK/ADV-HUB/ADV-CHECK-TRUE"
+        },
+        "source": "ADV-HUB",
+        "target": "ADV-CHECK-TRUE",
+        "type": "ADV_HAS_CHECK"
+      },
+      {
+        "props": {
+          "evidence_kind": "observed_field",
+          "source_pointer": "/Findings/0/SourceType",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "E-0000",
+        "target": "SRC-RegistryRun",
+        "type": "FROM_SOURCE"
+      },
+      {
+        "props": {
+          "evidence_kind": "observed_field",
+          "source_pointer": "/Findings/0/SignatureStatus",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "E-0000",
+        "target": "CHK-0000-0",
+        "type": "HAS_CHECK"
+      },
+      {
+        "props": {
+          "evidence_kind": "observed_field",
+          "source_pointer": "/Findings/0/HashStatus",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "E-0000",
+        "target": "CHK-0000-1",
+        "type": "HAS_CHECK"
+      },
+      {
+        "props": {
+          "evidence_kind": "observed_field",
+          "source_pointer": "/Findings/0/TargetExists",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "E-0000",
+        "target": "CHK-0000-2",
+        "type": "HAS_CHECK"
+      },
+      {
+        "props": {
+          "evidence_kind": "observed_field",
+          "source_pointer": "/Findings/0/TargetPath",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "E-0000",
+        "target": "TREF-0000",
+        "type": "HAS_TARGET_REFERENCE"
+      },
+      {
+        "props": {
+          "evidence_kind": "source_pointer",
+          "source_pointer": "/Findings/0",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "E-0000",
+        "target": "REF-0000",
+        "type": "SUPPORTED_BY"
+      },
+      {
+        "props": {
+          "evidence_kind": "observed_field",
+          "source_pointer": "/Findings/1/SourceType",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "E-0001",
+        "target": "SRC-UserStartup",
+        "type": "FROM_SOURCE"
+      },
+      {
+        "props": {
+          "evidence_kind": "observed_field",
+          "source_pointer": "/Findings/1/SignatureStatus",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "E-0001",
+        "target": "CHK-0001-0",
+        "type": "HAS_CHECK"
+      },
+      {
+        "props": {
+          "evidence_kind": "observed_field",
+          "source_pointer": "/Findings/1/HashStatus",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "E-0001",
+        "target": "CHK-0001-1",
+        "type": "HAS_CHECK"
+      },
+      {
+        "props": {
+          "evidence_kind": "observed_field",
+          "source_pointer": "/Findings/1/TargetExists",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "E-0001",
+        "target": "CHK-0001-2",
+        "type": "HAS_CHECK"
+      },
+      {
+        "props": {
+          "evidence_kind": "observed_field",
+          "source_pointer": "/Findings/1/TargetPath",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "E-0001",
+        "target": "TREF-0001",
+        "type": "HAS_TARGET_REFERENCE"
+      },
+      {
+        "props": {
+          "evidence_kind": "source_pointer",
+          "source_pointer": "/Findings/1",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "E-0001",
+        "target": "REF-0001",
+        "type": "SUPPORTED_BY"
+      },
+      {
+        "props": {
+          "evidence_kind": "observed_field",
+          "source_pointer": "/Findings/2/SourceType",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "E-0002",
+        "target": "SRC-RegistryRunOnce",
+        "type": "FROM_SOURCE"
+      },
+      {
+        "props": {
+          "evidence_kind": "observed_field",
+          "source_pointer": "/Findings/2/SignatureStatus",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "E-0002",
+        "target": "CHK-0002-0",
+        "type": "HAS_CHECK"
+      },
+      {
+        "props": {
+          "evidence_kind": "observed_field",
+          "source_pointer": "/Findings/2/HashStatus",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "E-0002",
+        "target": "CHK-0002-1",
+        "type": "HAS_CHECK"
+      },
+      {
+        "props": {
+          "evidence_kind": "observed_field",
+          "source_pointer": "/Findings/2/TargetExists",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "E-0002",
+        "target": "CHK-0002-2",
+        "type": "HAS_CHECK"
+      },
+      {
+        "props": {
+          "evidence_kind": "observed_field",
+          "source_pointer": "/Findings/2/Reasons/0",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "E-0002",
+        "target": "REASON-0002-0",
+        "type": "HAS_REASON"
+      },
+      {
+        "props": {
+          "evidence_kind": "observed_field",
+          "source_pointer": "/Findings/2/TargetPath",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "E-0002",
+        "target": "TREF-0002",
+        "type": "HAS_TARGET_REFERENCE"
+      },
+      {
+        "props": {
+          "evidence_kind": "source_pointer",
+          "source_pointer": "/Findings/2",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "E-0002",
+        "target": "REF-0002",
+        "type": "SUPPORTED_BY"
+      },
+      {
+        "props": {
+          "evidence_kind": "observed_error",
+          "source_pointer": "/CollectionErrors/0",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "RUN-7756891474be4e4f5aafb16bdf99266fccd4d3a2707030ddd6450c4e395e6171",
+        "target": "ERR-0000",
+        "type": "HAS_COLLECTION_ERROR"
+      },
+      {
+        "props": {
+          "evidence_kind": "observed_task_definition",
+          "source_pointer": "/ScheduledTasks/0",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "RUN-7756891474be4e4f5aafb16bdf99266fccd4d3a2707030ddd6450c4e395e6171",
+        "target": "TASK-0000",
+        "type": "INVENTORIED_TASK"
+      },
+      {
+        "props": {
+          "evidence_kind": "observation",
+          "source_pointer": "/Findings/0",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "RUN-7756891474be4e4f5aafb16bdf99266fccd4d3a2707030ddd6450c4e395e6171",
+        "target": "E-0000",
+        "type": "OBSERVED"
+      },
+      {
+        "props": {
+          "evidence_kind": "observation",
+          "source_pointer": "/Findings/1",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "RUN-7756891474be4e4f5aafb16bdf99266fccd4d3a2707030ddd6450c4e395e6171",
+        "target": "E-0001",
+        "type": "OBSERVED"
+      },
+      {
+        "props": {
+          "evidence_kind": "observation",
+          "source_pointer": "/Findings/2",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "RUN-7756891474be4e4f5aafb16bdf99266fccd4d3a2707030ddd6450c4e395e6171",
+        "target": "E-0002",
+        "type": "OBSERVED"
+      },
+      {
+        "props": {
+          "evidence_kind": "observed_action",
+          "source_pointer": "/ScheduledTasks/0/Actions/0",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "TASK-0000",
+        "target": "ACTION-0000-0",
+        "type": "HAS_ACTION"
+      },
+      {
+        "props": {
+          "evidence_kind": "exact_text_equality_only",
+          "source_pointer": "/Findings/0/TargetPath",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "TREF-0000",
+        "target": "PATH-31dba53d387e59a2759a9c2012e56308b68f2b43d0c8b3aa172a7d51c527dc1d",
+        "type": "HAS_RECORDED_PATH"
+      },
+      {
+        "props": {
+          "evidence_kind": "exact_text_equality_only",
+          "source_pointer": "/Findings/1/TargetPath",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "TREF-0001",
+        "target": "PATH-31dba53d387e59a2759a9c2012e56308b68f2b43d0c8b3aa172a7d51c527dc1d",
+        "type": "HAS_RECORDED_PATH"
+      },
+      {
+        "props": {
+          "evidence_kind": "exact_text_equality_only",
+          "source_pointer": "/Findings/2/TargetPath",
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        },
+        "source": "TREF-0002",
+        "target": "PATH-31864881bbe4365cd659f2750668ca5afee6c7338205d6ff0ded351ba44ec9a0",
+        "type": "HAS_RECORDED_PATH"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "ACTION-0000-0",
+        "labels": [
+          "TaskAction"
+        ],
+        "props": {
+          "action_type": "MSFT_TaskExecAction",
+          "arguments": "--synthetic-only",
+          "execute": "C:\\WPS-LAB\\task-demo.exe",
+          "id": "ACTION-0000-0",
+          "name": "Task action 1",
+          "source_pointer": "/ScheduledTasks/0/Actions/0"
+        }
+      },
+      {
+        "id": "ADV-CHECK-FALSE",
+        "labels": [
+          "AdversarialCheck"
+        ],
+        "props": {
+          "check_name": "SyntheticTargetExistence",
+          "id": "ADV-CHECK-FALSE",
+          "source_pointer": "/G02/Checks/FALSE",
+          "status": "ObservedFalse",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-CHECK-TRUE",
+        "labels": [
+          "AdversarialCheck"
+        ],
+        "props": {
+          "check_name": "SyntheticTargetExistence",
+          "id": "ADV-CHECK-TRUE",
+          "source_pointer": "/G02/Checks/TRUE",
+          "status": "ObservedTrue",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-CYCLE-A",
+        "labels": [
+          "AdversarialNode"
+        ],
+        "props": {
+          "id": "ADV-CYCLE-A",
+          "scenario": "directed_cycle",
+          "source_pointer": "/G02/Cycle/A",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-CYCLE-B",
+        "labels": [
+          "AdversarialNode"
+        ],
+        "props": {
+          "id": "ADV-CYCLE-B",
+          "scenario": "directed_cycle",
+          "source_pointer": "/G02/Cycle/B",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-CYCLE-C",
+        "labels": [
+          "AdversarialNode"
+        ],
+        "props": {
+          "id": "ADV-CYCLE-C",
+          "scenario": "directed_cycle",
+          "source_pointer": "/G02/Cycle/C",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-ENTRY-A",
+        "labels": [
+          "AdversarialEntry"
+        ],
+        "props": {
+          "id": "ADV-ENTRY-A",
+          "source_pointer": "/G02/Entries/A",
+          "source_type": "SyntheticSourceA",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-ENTRY-B",
+        "labels": [
+          "AdversarialEntry"
+        ],
+        "props": {
+          "id": "ADV-ENTRY-B",
+          "source_pointer": "/G02/Entries/B",
+          "source_type": "SyntheticSourceB",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-HUB",
+        "labels": [
+          "AdversarialNode"
+        ],
+        "props": {
+          "id": "ADV-HUB",
+          "scenario": "fanout_hub",
+          "source_pointer": "/G02/Hub",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-LEAF-00",
+        "labels": [
+          "AdversarialNode"
+        ],
+        "props": {
+          "id": "ADV-LEAF-00",
+          "scenario": "fanout_leaf",
+          "source_pointer": "/G02/Leaves/0",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-LEAF-01",
+        "labels": [
+          "AdversarialNode"
+        ],
+        "props": {
+          "id": "ADV-LEAF-01",
+          "scenario": "fanout_leaf",
+          "source_pointer": "/G02/Leaves/1",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-LEAF-02",
+        "labels": [
+          "AdversarialNode"
+        ],
+        "props": {
+          "id": "ADV-LEAF-02",
+          "scenario": "fanout_leaf",
+          "source_pointer": "/G02/Leaves/2",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-LEAF-03",
+        "labels": [
+          "AdversarialNode"
+        ],
+        "props": {
+          "id": "ADV-LEAF-03",
+          "scenario": "fanout_leaf",
+          "source_pointer": "/G02/Leaves/3",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-LEAF-04",
+        "labels": [
+          "AdversarialNode"
+        ],
+        "props": {
+          "id": "ADV-LEAF-04",
+          "scenario": "fanout_leaf",
+          "source_pointer": "/G02/Leaves/4",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-LEAF-05",
+        "labels": [
+          "AdversarialNode"
+        ],
+        "props": {
+          "id": "ADV-LEAF-05",
+          "scenario": "fanout_leaf",
+          "source_pointer": "/G02/Leaves/5",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-LEAF-06",
+        "labels": [
+          "AdversarialNode"
+        ],
+        "props": {
+          "id": "ADV-LEAF-06",
+          "scenario": "fanout_leaf",
+          "source_pointer": "/G02/Leaves/6",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-LEAF-07",
+        "labels": [
+          "AdversarialNode"
+        ],
+        "props": {
+          "id": "ADV-LEAF-07",
+          "scenario": "fanout_leaf",
+          "source_pointer": "/G02/Leaves/7",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-LEAF-08",
+        "labels": [
+          "AdversarialNode"
+        ],
+        "props": {
+          "id": "ADV-LEAF-08",
+          "scenario": "fanout_leaf",
+          "source_pointer": "/G02/Leaves/8",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-LEAF-09",
+        "labels": [
+          "AdversarialNode"
+        ],
+        "props": {
+          "id": "ADV-LEAF-09",
+          "scenario": "fanout_leaf",
+          "source_pointer": "/G02/Leaves/9",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-LEAF-10",
+        "labels": [
+          "AdversarialNode"
+        ],
+        "props": {
+          "id": "ADV-LEAF-10",
+          "scenario": "fanout_leaf",
+          "source_pointer": "/G02/Leaves/10",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-LEAF-11",
+        "labels": [
+          "AdversarialNode"
+        ],
+        "props": {
+          "id": "ADV-LEAF-11",
+          "scenario": "fanout_leaf",
+          "source_pointer": "/G02/Leaves/11",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-ORPHAN",
+        "labels": [
+          "AdversarialNode"
+        ],
+        "props": {
+          "id": "ADV-ORPHAN",
+          "scenario": "orphan_evidence",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-TARGET-A",
+        "labels": [
+          "AdversarialTarget"
+        ],
+        "props": {
+          "id": "ADV-TARGET-A",
+          "identity_status": "NotEstablished",
+          "path_text": "C:\\WPS-LAB\\collision.exe",
+          "source_pointer": "/G02/Targets/A",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "ADV-TARGET-B",
+        "labels": [
+          "AdversarialTarget"
+        ],
+        "props": {
+          "id": "ADV-TARGET-B",
+          "identity_status": "NotEstablished",
+          "path_text": "C:\\WPS-LAB\\collision.exe",
+          "source_pointer": "/G02/Targets/B",
+          "synthetic": true
+        }
+      },
+      {
+        "id": "CHK-0000-0",
+        "labels": [
+          "CheckObservation"
+        ],
+        "props": {
+          "check_name": "Signature",
+          "id": "CHK-0000-0",
+          "name": "Signature: NotChecked",
+          "source_pointer": "/Findings/0/SignatureStatus",
+          "status": "NotChecked"
+        }
+      },
+      {
+        "id": "CHK-0000-1",
+        "labels": [
+          "CheckObservation"
+        ],
+        "props": {
+          "check_name": "Hash",
+          "id": "CHK-0000-1",
+          "name": "Hash: NotRequested",
+          "source_pointer": "/Findings/0/HashStatus",
+          "status": "NotRequested"
+        }
+      },
+      {
+        "id": "CHK-0000-2",
+        "labels": [
+          "CheckObservation"
+        ],
+        "props": {
+          "check_name": "TargetExistence",
+          "id": "CHK-0000-2",
+          "name": "TargetExistence: ObservedFalse",
+          "source_pointer": "/Findings/0/TargetExists",
+          "status": "ObservedFalse"
+        }
+      },
+      {
+        "id": "CHK-0001-0",
+        "labels": [
+          "CheckObservation"
+        ],
+        "props": {
+          "check_name": "Signature",
+          "id": "CHK-0001-0",
+          "name": "Signature: NotChecked",
+          "source_pointer": "/Findings/1/SignatureStatus",
+          "status": "NotChecked"
+        }
+      },
+      {
+        "id": "CHK-0001-1",
+        "labels": [
+          "CheckObservation"
+        ],
+        "props": {
+          "check_name": "Hash",
+          "id": "CHK-0001-1",
+          "name": "Hash: NotRequested",
+          "source_pointer": "/Findings/1/HashStatus",
+          "status": "NotRequested"
+        }
+      },
+      {
+        "id": "CHK-0001-2",
+        "labels": [
+          "CheckObservation"
+        ],
+        "props": {
+          "check_name": "TargetExistence",
+          "id": "CHK-0001-2",
+          "name": "TargetExistence: ObservedFalse",
+          "source_pointer": "/Findings/1/TargetExists",
+          "status": "ObservedFalse"
+        }
+      },
+      {
+        "id": "CHK-0002-0",
+        "labels": [
+          "CheckObservation"
+        ],
+        "props": {
+          "check_name": "Signature",
+          "id": "CHK-0002-0",
+          "name": "Signature: NotChecked",
+          "source_pointer": "/Findings/2/SignatureStatus",
+          "status": "NotChecked"
+        }
+      },
+      {
+        "id": "CHK-0002-1",
+        "labels": [
+          "CheckObservation"
+        ],
+        "props": {
+          "check_name": "Hash",
+          "id": "CHK-0002-1",
+          "name": "Hash: NotRequested",
+          "source_pointer": "/Findings/2/HashStatus",
+          "status": "NotRequested"
+        }
+      },
+      {
+        "id": "CHK-0002-2",
+        "labels": [
+          "CheckObservation"
+        ],
+        "props": {
+          "check_name": "TargetExistence",
+          "id": "CHK-0002-2",
+          "name": "TargetExistence: ObservedFalse",
+          "source_pointer": "/Findings/2/TargetExists",
+          "status": "ObservedFalse"
+        }
+      },
+      {
+        "id": "E-0000",
+        "labels": [
+          "PersistenceEntry"
+        ],
+        "props": {
+          "artifact_kind": "LaunchCandidate",
+          "id": "E-0000",
+          "location": "SYNTHETIC/HKCU/Run",
+          "name": "SyntheticRun",
+          "raw_report_sha256": "7756891474be4e4f5aafb16bdf99266fccd4d3a2707030ddd6450c4e395e6171",
+          "reason_count": 0,
+          "review_level": "Informational",
+          "source_pointer": "/Findings/0",
+          "source_type": "RegistryRun",
+          "target_check": "Attempted",
+          "target_exists_status": "False"
+        }
+      },
+      {
+        "id": "E-0001",
+        "labels": [
+          "PersistenceEntry"
+        ],
+        "props": {
+          "artifact_kind": "LaunchCandidate",
+          "id": "E-0001",
+          "location": "SYNTHETIC/Startup",
+          "name": "SyntheticShortcut",
+          "raw_report_sha256": "7756891474be4e4f5aafb16bdf99266fccd4d3a2707030ddd6450c4e395e6171",
+          "reason_count": 0,
+          "review_level": "Informational",
+          "source_pointer": "/Findings/1",
+          "source_type": "UserStartup",
+          "target_check": "Attempted",
+          "target_exists_status": "False"
+        }
+      },
+      {
+        "id": "E-0002",
+        "labels": [
+          "PersistenceEntry"
+        ],
+        "props": {
+          "artifact_kind": "LaunchCandidate",
+          "id": "E-0002",
+          "location": "SYNTHETIC/HKCU/RunOnce",
+          "name": "SyntheticRunOnce",
+          "raw_report_sha256": "7756891474be4e4f5aafb16bdf99266fccd4d3a2707030ddd6450c4e395e6171",
+          "reason_count": 1,
+          "review_level": "Review",
+          "source_pointer": "/Findings/2",
+          "source_type": "RegistryRunOnce",
+          "target_check": "Attempted",
+          "target_exists_status": "False"
+        }
+      },
+      {
+        "id": "ERR-0000",
+        "labels": [
+          "CollectionError"
+        ],
+        "props": {
+          "category": "SyntheticPermissionDenied",
+          "id": "ERR-0000",
+          "message": "Deliberate synthetic collection gap; no Windows action was performed",
+          "name": "Synthetic collection error",
+          "source": "SYNTHETIC/Collector",
+          "source_pointer": "/CollectionErrors/0"
+        }
+      },
+      {
+        "id": "PATH-31864881bbe4365cd659f2750668ca5afee6c7338205d6ff0ded351ba44ec9a0",
+        "labels": [
+          "RecordedPath"
+        ],
+        "props": {
+          "id": "PATH-31864881bbe4365cd659f2750668ca5afee6c7338205d6ff0ded351ba44ec9a0",
+          "identity_status": "NotEstablished",
+          "match_kind": "ExactText",
+          "name": "Path text 2",
+          "path_text": "C:\\WPS-LAB\\synthetic-updater.exe"
+        }
+      },
+      {
+        "id": "PATH-31dba53d387e59a2759a9c2012e56308b68f2b43d0c8b3aa172a7d51c527dc1d",
+        "labels": [
+          "RecordedPath"
+        ],
+        "props": {
+          "id": "PATH-31dba53d387e59a2759a9c2012e56308b68f2b43d0c8b3aa172a7d51c527dc1d",
+          "identity_status": "NotEstablished",
+          "match_kind": "ExactText",
+          "name": "Path text 1",
+          "path_text": "C:\\WPS-LAB\\synthetic-demo.exe"
+        }
+      },
+      {
+        "id": "REASON-0002-0",
+        "labels": [
+          "ReviewReason"
+        ],
+        "props": {
+          "id": "REASON-0002-0",
+          "name": "Recorded review reason",
+          "origin": "WPS_report_reason_no_independent_verdict",
+          "source_pointer": "/Findings/2/Reasons/0",
+          "text": "Synthetic review-only reason; not a malware verdict"
+        }
+      },
+      {
+        "id": "REF-0000",
+        "labels": [
+          "EvidenceReference"
+        ],
+        "props": {
+          "id": "REF-0000",
+          "name": "Evidence 1",
+          "origin": "fixture-synthetic-0.1.2.json",
+          "raw_report_sha256": "7756891474be4e4f5aafb16bdf99266fccd4d3a2707030ddd6450c4e395e6171",
+          "source_pointer": "/Findings/0"
+        }
+      },
+      {
+        "id": "REF-0001",
+        "labels": [
+          "EvidenceReference"
+        ],
+        "props": {
+          "id": "REF-0001",
+          "name": "Evidence 2",
+          "origin": "fixture-synthetic-0.1.2.json",
+          "raw_report_sha256": "7756891474be4e4f5aafb16bdf99266fccd4d3a2707030ddd6450c4e395e6171",
+          "source_pointer": "/Findings/1"
+        }
+      },
+      {
+        "id": "REF-0002",
+        "labels": [
+          "EvidenceReference"
+        ],
+        "props": {
+          "id": "REF-0002",
+          "name": "Evidence 3",
+          "origin": "fixture-synthetic-0.1.2.json",
+          "raw_report_sha256": "7756891474be4e4f5aafb16bdf99266fccd4d3a2707030ddd6450c4e395e6171",
+          "source_pointer": "/Findings/2"
+        }
+      },
+      {
+        "id": "RUN-7756891474be4e4f5aafb16bdf99266fccd4d3a2707030ddd6450c4e395e6171",
+        "labels": [
+          "AuditRun"
+        ],
+        "props": {
+          "id": "RUN-7756891474be4e4f5aafb16bdf99266fccd4d3a2707030ddd6450c4e395e6171",
+          "malware_verdict": "NotAssessed",
+          "name": "Synthetic Audit Run",
+          "raw_report_sha256": "7756891474be4e4f5aafb16bdf99266fccd4d3a2707030ddd6450c4e395e6171",
+          "scan_utc": "2026-11-14T12:00:00Z",
+          "schema_version": "0.1.2",
+          "synthetic": true,
+          "transform_version": "wps-evidencegraph-lab002-0.1.0"
+        }
+      },
+      {
+        "id": "SRC-RegistryRun",
+        "labels": [
+          "Source"
+        ],
+        "props": {
+          "id": "SRC-RegistryRun",
+          "name": "RegistryRun",
+          "source_type": "RegistryRun"
+        }
+      },
+      {
+        "id": "SRC-RegistryRunOnce",
+        "labels": [
+          "Source"
+        ],
+        "props": {
+          "id": "SRC-RegistryRunOnce",
+          "name": "RegistryRunOnce",
+          "source_type": "RegistryRunOnce"
+        }
+      },
+      {
+        "id": "SRC-UserStartup",
+        "labels": [
+          "Source"
+        ],
+        "props": {
+          "id": "SRC-UserStartup",
+          "name": "UserStartup",
+          "source_type": "UserStartup"
+        }
+      },
+      {
+        "id": "TASK-0000",
+        "labels": [
+          "ScheduledTaskDefinition"
+        ],
+        "props": {
+          "collection_state": "DefinitionCollected",
+          "evaluation_status": "InventoryOnlyNotHeuristicallyAssessed",
+          "id": "TASK-0000",
+          "name": "SyntheticTask",
+          "source_pointer": "/ScheduledTasks/0",
+          "task_name": "SyntheticTask",
+          "task_path": "\\WPS-LAB\\",
+          "task_state": "Ready",
+          "trigger_count": 1
+        }
+      },
+      {
+        "id": "TREF-0000",
+        "labels": [
+          "TargetReference"
+        ],
+        "props": {
+          "id": "TREF-0000",
+          "identity_status": "NotEstablished",
+          "name": "Target reference 1",
+          "source_pointer": "/Findings/0/TargetPath",
+          "target_check": "Attempted",
+          "target_path": "C:\\WPS-LAB\\synthetic-demo.exe"
+        }
+      },
+      {
+        "id": "TREF-0001",
+        "labels": [
+          "TargetReference"
+        ],
+        "props": {
+          "id": "TREF-0001",
+          "identity_status": "NotEstablished",
+          "name": "Target reference 2",
+          "source_pointer": "/Findings/1/TargetPath",
+          "target_check": "Attempted",
+          "target_path": "C:\\WPS-LAB\\synthetic-demo.exe"
+        }
+      },
+      {
+        "id": "TREF-0002",
+        "labels": [
+          "TargetReference"
+        ],
+        "props": {
+          "id": "TREF-0002",
+          "identity_status": "NotEstablished",
+          "name": "Target reference 3",
+          "source_pointer": "/Findings/2/TargetPath",
+          "target_check": "Attempted",
+          "target_path": "C:\\WPS-LAB\\synthetic-updater.exe"
+        }
+      }
+    ],
+    "snapshotSha256": "54c4f6458ab1ff0b7b40c68d36da9437b5e60a4e8139f22e494c719fd25de1e5"
+  },
+  "lab002AnchorSha256": "d658ff527d4e6a81f75e2ed559ef13b45a0281995c5c27858e88886bc12cad33",
+  "rebuiltLab002Sha256": "5288dc53bb0235992f5c21e1602aee5c5057621e4fad3e39189edf1a983f9d84",
+  "schema": "wps.relate.active-snapshot/0.1",
+  "snapshot": {
+    "catalog_sha256": "26be6929adc6d710397f826f53f2a6b06c9f864ebd2055f79dd8ce7254bb7f61",
+    "corpus_id": "wps-known-synthetic-g02",
+    "manifest_sha256": "04d3e6a4e49f70c084647ab47849853a07fe253487948155b4b6c4708a67b7e3",
+    "revision": 55,
+    "snapshot_id": "snapshot-6c6aaffc04e546c29b79444c59afa35e",
+    "snapshot_sha256": "54c4f6458ab1ff0b7b40c68d36da9437b5e60a4e8139f22e494c719fd25de1e5"
+  }
+}

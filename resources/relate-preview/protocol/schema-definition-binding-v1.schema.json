@@ -1,0 +1,97 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contractVersion",
+    "questionSha256",
+    "semanticIntentSha256",
+    "policySha256",
+    "catalogSha256",
+    "schemaIdentity",
+    "definitionId",
+    "definitionVersion",
+    "definitionSha256",
+    "snapshot",
+    "captureSha256"
+  ],
+  "properties": {
+    "contractVersion": {
+      "const": "wps.smith.schema-definition-binding/1.0.0"
+    },
+    "questionSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "semanticIntentSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "policySha256": {
+      "const": "e634731b03d9657cd760fb4b8f367e8fa9f38b0a2c10b04c2c1dac1cda0d64b0"
+    },
+    "catalogSha256": {
+      "const": "91c8a1283aba6021709db667bc20c98ce2b905dfddca4d117b93c4be63679a62"
+    },
+    "schemaIdentity": {
+      "type": "string",
+      "minLength": 1
+    },
+    "definitionId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "definitionVersion": {
+      "enum": [
+        "1.0.0",
+        null
+      ]
+    },
+    "definitionSha256": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "snapshot": {
+      "type": "object",
+      "required": [
+        "corpus_id",
+        "snapshot_id",
+        "snapshot_sha256",
+        "revision"
+      ],
+      "properties": {
+        "corpus_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "snapshot_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "snapshot_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "captureSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wps:smith:schema-definition-binding:1.0.0",
+  "$comment": "Local schema response binding; not an authorization or backend receipt."
+}

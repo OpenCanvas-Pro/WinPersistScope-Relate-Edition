@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wps:smith:local-language-binding:1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contractVersion",
+    "questionSha256",
+    "semanticIntentSha256",
+    "policySha256",
+    "snapshot",
+    "captureSha256",
+    "canonicalQuestionSha256"
+  ],
+  "properties": {
+    "contractVersion": {
+      "const": "wps.smith.local-language-binding/1.0.0"
+    },
+    "questionSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "semanticIntentSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "policySha256": {
+      "const": "198d16b6b4403424da780cb111c624f1d2a0e8e0954fdb3d28b326dd868fdea7"
+    },
+    "snapshot": {
+      "type": "object",
+      "required": [
+        "corpus_id",
+        "snapshot_id",
+        "snapshot_sha256",
+        "revision"
+      ],
+      "properties": {
+        "corpus_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "snapshot_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "snapshot_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "captureSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "canonicalQuestionSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  },
+  "$comment": "Original-question binding for existing full-snapshot count/overview operations only. No backend authorization."
+}

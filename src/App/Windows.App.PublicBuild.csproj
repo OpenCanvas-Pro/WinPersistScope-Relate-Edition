@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <ApplicationIcon>Assets/WinPersistScope.ico</ApplicationIcon>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <PlatformTarget>x64</PlatformTarget>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <NuGetAudit>false</NuGetAudit>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildThisFileDirectory)../..=/_/src</PathMap>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <RestorePackagesWithLockFile>false</RestorePackagesWithLockFile>
+    <RootNamespace>Windows.App</RootNamespace>
+    <AssemblyName>WinPersistScope.RelatePreview</AssemblyName>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Desktop.Domain/Desktop.Domain.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../../resources/contracts/synthetic-sample.json" LogicalName="SyntheticSample" />
+    <EmbeddedResource Include="../../resources/contracts/CANONICAL-CATALOG.json" LogicalName="CanonicalCatalog" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Msagl">
+      <HintPath>../lib/Microsoft.Msagl.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="../../licenses/MSAGL-LICENSE.txt" Link="licenses/MSAGL-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Assets/Brand/OpenCanvasPro.svg" LogicalName="OpenCanvasProLogo" />
+    <Resource Include="Assets/WinPersistScope.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../../resources/relate-preview/bridge/semantic-policy-v1.1.json" LogicalName="SmithSemanticPolicy" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../../resources/relate-preview/bridge/evidence-schema-semantics-v1.json" LogicalName="EvidenceSchemaSemanticCatalog" />
+    <EmbeddedResource Include="../../resources/relate-preview/bridge/semantic-policy-v1.2.json" LogicalName="SmithSchemaSemanticPolicy" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../../resources/relate-preview/bridge/semantic-policy-v1.3.json" LogicalName="SmithLanguagePolicy" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../../resources/relate-preview/bridge/semantic-policy-v1.4.json" LogicalName="SmithCompositionalPolicy" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../../LICENSE" LogicalName="ProjectDocument.LICENSE" />
+    <EmbeddedResource Include="../../SECURITY.md" LogicalName="ProjectDocument.SECURITY" />
+    <EmbeddedResource Include="../../PRIVACY.md" LogicalName="ProjectDocument.PRIVACY" />
+    <EmbeddedResource Include="../BuildInputs/PROJECT-README-EMBEDDED.md" LogicalName="ProjectDocument.README" />
+    <EmbeddedResource Include="../../licenses/MSAGL-LICENSE.txt" LogicalName="ProjectDocument.MSAGL" />
+    <EmbeddedResource Include="ResearchPreviewGuide.txt" LogicalName="ProjectDocument.UserGuide" />
+    <EmbeddedResource Include="../../licenses/RELATE-1.2.0-LICENSE.txt" LogicalName="ProjectDocument.RelateLicense" />
+  </ItemGroup>
+<Target Name="ApplyReviewedRuntimeConfig" AfterTargets="Build"><Copy SourceFiles="$(MSBuildThisFileDirectory)../BuildInputs/WinPersistScope.RelatePreview.runtimeconfig.json" DestinationFiles="$(TargetDir)WinPersistScope.RelatePreview.runtimeconfig.json" /></Target></Project>

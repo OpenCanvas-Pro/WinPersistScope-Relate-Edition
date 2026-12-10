@@ -1,0 +1,15 @@
+{
+  "lab004_g03.py": "6869344801335133299ae86f9547dd5a8e56d32503c95f7db2a496502e4719d3",
+  "queries/S01_shared_text_boundary.cypher": "1b257f8ab4a16eb0686bf8e9f0497fcaf5cf35d95da99d76c8f598fe0f5510bf",
+  "queries/S02_review_and_signature.cypher": "aa0656d2657abd0baf0bbe2b62ac25d0b016db33b3f74829e924a8c4f9939718",
+  "queries/S03_review_reason.cypher": "32f867e781239d1f92a0638fe112458f28d20dba433773bc680ef658d3863ee8",
+  "queries/S04_collection_gap.cypher": "b05d3f615f4d39af75f980209dbf114287abee95a0a2b5ab286514c6c7859890",
+  "queries/S04_task_inventory.cypher": "8e427ea885c4123a9ab27390293260110317e1e0b973de407757b876981b4536",
+  "queries/S05_text_collision.cypher": "7d552e18fa4d51af99cd9028dad9788e763f31de4e608dfc9f91c01e196d3e7d",
+  "queries/S06_orphan_provenance.cypher": "79af36596ca7df89e444a35f3ab41a3e4b3aec8593f63cfe749132cf134069b4",
+  "queries/S07_conflicting_observations.cypher": "03e5f6beab55ba9620e6acbf1ed5a00c9f3fbed6b8b06fbe2be0ab93ea16083e",
+  "queries/S08_full_cardinality.cypher": "a0abbb4186cef4542f465aa4e67c110a16c21e7f231ef0625f133e66df1f5926",
+  "queries/S08_visible_slice.cypher": "9675e44f41c065da5c3a4b228e0411cf7985897409b927a6c7da2109363f2d18",
+  "queries/S09_bounded_cycle.cypher": "94b98128ee47dd78e15e622d8b83e817ede1ef31b533aa42c91c1a1652bff729",
+  "reference/g02-expected-graph.json": "8cfe552605df76ff73ee245d4025d0a02be5eb8aef501937f4ffb7771ebca564"
+}

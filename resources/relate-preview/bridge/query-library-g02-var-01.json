@@ -1,0 +1,215 @@
+{
+  "version": "0.1.0-var1",
+  "templates": [
+    {
+      "templateId": "entity_properties-both",
+      "version": "0.1.0-var1",
+      "intent": "ENTITY_PROPERTIES",
+      "description": {
+        "pt": "Campos registrados do sujeito",
+        "en": "Recorded subject fields"
+      },
+      "operation": "ENTITY_PROPERTIES",
+      "direction": "BOTH",
+      "roles": {
+        "subject": "subjectId",
+        "source": "stored source",
+        "target": "stored target"
+      },
+      "allowedSchema": "wps-g02-var-01-index-v1",
+      "parameters": {
+        "subjectId": "string"
+      },
+      "maxHops": 1,
+      "maxRows": 32,
+      "admittedFields": "active-index properties/labels/relationships only",
+      "approval": "HOST_ALLOWLIST",
+      "qualification": "OFFLINE_ONLY_NL002",
+      "backend": "SUPERVISED_CLI_FULL_INDEX",
+      "queries": [
+        {
+          "cypher": "MATCH (n) RETURN n.id AS id, labels(n) AS labels, properties(n) AS props ORDER BY id LIMIT 64",
+          "sha256": "e3ae7fd4783b4890983c3113e39417cc660ca4bd5d2eaf07b51053d003a9de1b"
+        },
+        {
+          "cypher": "MATCH (a)-[r]->(b) RETURN a.id AS source, b.id AS target, type(r) AS type, properties(r) AS props ORDER BY source, type, target LIMIT 64",
+          "sha256": "ba502718efad4bf308485e5383a9c0b1f94016e22da01f1066c7987b9d81c8e6"
+        }
+      ],
+      "nativeCandidate": {
+        "cypher": "MATCH (n) WHERE n.id = $subjectId RETURN n.id AS id, labels(n) AS labels, properties(n) AS props LIMIT 2",
+        "sha256": "763a94c79c24333f2286b3ad59c4390f10c8bc23c979b6920ef4f89a5a4df5df",
+        "qualification": "NOT_RUN",
+        "enabled": false
+      }
+    },
+    {
+      "templateId": "neighbors-out",
+      "version": "0.1.0-var1",
+      "intent": "NEIGHBORS",
+      "description": {
+        "pt": "Destinos das rela\u00e7\u00f5es que partem do sujeito",
+        "en": "Targets of relationships leaving the subject"
+      },
+      "operation": "NEIGHBORS",
+      "direction": "OUT",
+      "roles": {
+        "subject": "subjectId",
+        "source": "subjectId",
+        "target": "stored target"
+      },
+      "allowedSchema": "wps-g02-var-01-index-v1",
+      "parameters": {
+        "subjectId": "string"
+      },
+      "maxHops": 1,
+      "maxRows": 32,
+      "admittedFields": "active-index properties/labels/relationships only",
+      "approval": "HOST_ALLOWLIST",
+      "qualification": "OFFLINE_ONLY_NL002",
+      "backend": "SUPERVISED_CLI_FULL_INDEX",
+      "queries": [
+        {
+          "cypher": "MATCH (n) RETURN n.id AS id, labels(n) AS labels, properties(n) AS props ORDER BY id LIMIT 64",
+          "sha256": "e3ae7fd4783b4890983c3113e39417cc660ca4bd5d2eaf07b51053d003a9de1b"
+        },
+        {
+          "cypher": "MATCH (a)-[r]->(b) RETURN a.id AS source, b.id AS target, type(r) AS type, properties(r) AS props ORDER BY source, type, target LIMIT 64",
+          "sha256": "ba502718efad4bf308485e5383a9c0b1f94016e22da01f1066c7987b9d81c8e6"
+        }
+      ],
+      "nativeCandidate": {
+        "cypher": "MATCH (a)-[r]->(b) WHERE a.id = $subjectId RETURN a.id AS source, b.id AS target, type(r) AS type, properties(r) AS props ORDER BY source, type, target LIMIT 33",
+        "sha256": "cfbc5cea55c9024705ebf5b41dbb93a1c717d981d0c34da89b07084c34c8d5d5",
+        "qualification": "NOT_RUN",
+        "enabled": false
+      }
+    },
+    {
+      "templateId": "neighbors-in",
+      "version": "0.1.0-var1",
+      "intent": "NEIGHBORS",
+      "description": {
+        "pt": "Origens das rela\u00e7\u00f5es que chegam ao sujeito",
+        "en": "Sources of relationships entering the subject"
+      },
+      "operation": "NEIGHBORS",
+      "direction": "IN",
+      "roles": {
+        "subject": "subjectId",
+        "source": "stored source",
+        "target": "subjectId"
+      },
+      "allowedSchema": "wps-g02-var-01-index-v1",
+      "parameters": {
+        "subjectId": "string"
+      },
+      "maxHops": 1,
+      "maxRows": 32,
+      "admittedFields": "active-index properties/labels/relationships only",
+      "approval": "HOST_ALLOWLIST",
+      "qualification": "OFFLINE_ONLY_NL002",
+      "backend": "SUPERVISED_CLI_FULL_INDEX",
+      "queries": [
+        {
+          "cypher": "MATCH (n) RETURN n.id AS id, labels(n) AS labels, properties(n) AS props ORDER BY id LIMIT 64",
+          "sha256": "e3ae7fd4783b4890983c3113e39417cc660ca4bd5d2eaf07b51053d003a9de1b"
+        },
+        {
+          "cypher": "MATCH (a)-[r]->(b) RETURN a.id AS source, b.id AS target, type(r) AS type, properties(r) AS props ORDER BY source, type, target LIMIT 64",
+          "sha256": "ba502718efad4bf308485e5383a9c0b1f94016e22da01f1066c7987b9d81c8e6"
+        }
+      ],
+      "nativeCandidate": {
+        "cypher": "MATCH (a)-[r]->(b) WHERE b.id = $subjectId RETURN a.id AS source, b.id AS target, type(r) AS type, properties(r) AS props ORDER BY source, type, target LIMIT 33",
+        "sha256": "1d92648223bfa0954c3cc3324b2c35ba0889d11aa8f5dd6e9297ae0a524aa6fd",
+        "qualification": "NOT_RUN",
+        "enabled": false
+      }
+    },
+    {
+      "templateId": "neighbors-both",
+      "version": "0.1.0-var1",
+      "intent": "NEIGHBORS",
+      "description": {
+        "pt": "Rela\u00e7\u00f5es incidentes ao sujeito",
+        "en": "Relationships incident to the subject"
+      },
+      "operation": "NEIGHBORS",
+      "direction": "BOTH",
+      "roles": {
+        "subject": "subjectId",
+        "source": "stored source",
+        "target": "stored target"
+      },
+      "allowedSchema": "wps-g02-var-01-index-v1",
+      "parameters": {
+        "subjectId": "string"
+      },
+      "maxHops": 1,
+      "maxRows": 32,
+      "admittedFields": "active-index properties/labels/relationships only",
+      "approval": "HOST_ALLOWLIST",
+      "qualification": "OFFLINE_ONLY_NL002",
+      "backend": "SUPERVISED_CLI_FULL_INDEX",
+      "queries": [
+        {
+          "cypher": "MATCH (n) RETURN n.id AS id, labels(n) AS labels, properties(n) AS props ORDER BY id LIMIT 64",
+          "sha256": "e3ae7fd4783b4890983c3113e39417cc660ca4bd5d2eaf07b51053d003a9de1b"
+        },
+        {
+          "cypher": "MATCH (a)-[r]->(b) RETURN a.id AS source, b.id AS target, type(r) AS type, properties(r) AS props ORDER BY source, type, target LIMIT 64",
+          "sha256": "ba502718efad4bf308485e5383a9c0b1f94016e22da01f1066c7987b9d81c8e6"
+        }
+      ],
+      "nativeCandidate": {
+        "cypher": "MATCH (a)-[r]->(b) WHERE a.id = $subjectId OR b.id = $subjectId RETURN a.id AS source, b.id AS target, type(r) AS type, properties(r) AS props ORDER BY source, type, target LIMIT 33",
+        "sha256": "dd67a0972611a98f6d065bdf3d3c929aafad888aaf0ddc773df17358d4be9372",
+        "qualification": "NOT_RUN",
+        "enabled": false
+      }
+    },
+    {
+      "templateId": "recorded_provenance-both",
+      "version": "0.1.0-var1",
+      "intent": "RECORDED_PROVENANCE",
+      "description": {
+        "pt": "Ponteiro de origem registrado, sem resolver documento",
+        "en": "Recorded source pointer, no document resolution"
+      },
+      "operation": "RECORDED_PROVENANCE",
+      "direction": "BOTH",
+      "roles": {
+        "subject": "subjectId",
+        "source": "stored source",
+        "target": "stored target"
+      },
+      "allowedSchema": "wps-g02-var-01-index-v1",
+      "parameters": {
+        "subjectId": "string"
+      },
+      "maxHops": 1,
+      "maxRows": 32,
+      "admittedFields": "active-index properties/labels/relationships only",
+      "approval": "HOST_ALLOWLIST",
+      "qualification": "OFFLINE_ONLY_NL002",
+      "backend": "SUPERVISED_CLI_FULL_INDEX",
+      "queries": [
+        {
+          "cypher": "MATCH (n) RETURN n.id AS id, labels(n) AS labels, properties(n) AS props ORDER BY id LIMIT 64",
+          "sha256": "e3ae7fd4783b4890983c3113e39417cc660ca4bd5d2eaf07b51053d003a9de1b"
+        },
+        {
+          "cypher": "MATCH (a)-[r]->(b) RETURN a.id AS source, b.id AS target, type(r) AS type, properties(r) AS props ORDER BY source, type, target LIMIT 64",
+          "sha256": "ba502718efad4bf308485e5383a9c0b1f94016e22da01f1066c7987b9d81c8e6"
+        }
+      ],
+      "nativeCandidate": {
+        "cypher": "MATCH (n) WHERE n.id = $subjectId RETURN n.id AS id, labels(n) AS labels, properties(n) AS props LIMIT 2",
+        "sha256": "763a94c79c24333f2286b3ad59c4390f10c8bc23c979b6920ef4f89a5a4df5df",
+        "qualification": "NOT_RUN",
+        "enabled": false
+      }
+    }
+  ]
+}

@@ -182,12 +182,12 @@ The detailed matrices, workbook and original manifest are retained in the reposi
 
 Historical sources at the preserved contest repository revision:
 
-- [Original master evaluation report](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/26dd60860478f5e8cd6d1bd25acc6d788a955b2d9f5f205b89e6f34a82161885/docs/relate-edition/research/agent-smith/SMITH-MASTER-EVALUATION/README.md)
-- [Validation and recovered counts](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/26dd60860478f5e8cd6d1bd25acc6d788a955b2d9f5f205b89e6f34a82161885/docs/relate-edition/research/agent-smith/SMITH-MASTER-EVALUATION/VALIDATION.json)
-- [Recent evaluation aggregates](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/26dd60860478f5e8cd6d1bd25acc6d788a955b2d9f5f205b89e6f34a82161885/docs/relate-edition/research/agent-smith/SMITH-MASTER-EVALUATION/RECENT-AGGREGATES.json)
-- [Recorded model-response subtotals](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/26dd60860478f5e8cd6d1bd25acc6d788a955b2d9f5f205b89e6f34a82161885/docs/relate-edition/research/agent-smith/SMITH-MASTER-EVALUATION/MODEL-RESPONSE-SUBTOTALS.json)
-- [Performance aggregates](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/26dd60860478f5e8cd6d1bd25acc6d788a955b2d9f5f205b89e6f34a82161885/docs/relate-edition/research/agent-smith/SMITH-MASTER-EVALUATION/PERFORMANCE-AGGREGATES.csv)
-- [Original checksum manifest](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/blob/26dd60860478f5e8cd6d1bd25acc6d788a955b2d9f5f205b89e6f34a82161885/docs/relate-edition/research/agent-smith/SMITH-MASTER-EVALUATION/SHA256SUMS.json)
+- Original master evaluation report (historical record retained privately)
+- Validation and recovered counts (historical record retained privately)
+- Recent evaluation aggregates (historical record retained privately)
+- Recorded model-response subtotals (historical record retained privately)
+- Performance aggregates (historical record retained privately)
+- Original checksum manifest (historical record retained privately)
 
 These links preserve historical provenance rather than representing newly qualified release artifacts. Access depends on repository permissions and publication review.
 
