@@ -88,6 +88,20 @@ The host binds a plan to admitted context, supervises read-only retrieval and va
 
 </details>
 
+<details>
+<summary><b>Download persistent Relate databases (.rl)</b></summary>
+
+Both synthetic graph snapshots are available for independent inspection with Relate 1.2.0, without installing WinPersistScope or enabling Agent SMITH.
+
+| Dataset | Nodes | Directed relationships | Database file |
+|---|---:|---:|---|
+| G02 — Reference Synthetic Corpus | 51 | 47 | [Download .rl](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/raw/refs/heads/main/resources/datasets/g02-rev55/database.rl) · [Dataset files](resources/datasets/g02-rev55/) |
+| G02-VAR-01 — Controlled Structural Variation | 62 | 59 | [Download .rl](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/raw/refs/heads/main/resources/datasets/g02-var-01-rev1/database.rl) · [Dataset files](resources/datasets/g02-var-01-rev1/) |
+
+Save each database in a separate directory, since both files are named database.rl. Inspect local copies and preserve the original snapshots. The dataset directories contain the accompanying resources for provenance and integrity review. Standalone database inspection is separate from WinPersistScope's governed dataset admission and investigation workflow.
+
+</details>
+
 <a name="graph-exploration"></a>
 
 ## <img src="assets/icons/layers.svg" width="25" height="25" alt="" /> Interactive Graph Exploration
