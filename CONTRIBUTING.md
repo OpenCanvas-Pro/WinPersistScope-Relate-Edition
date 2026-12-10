@@ -2,7 +2,7 @@
 
 WinPersistScope Relate Edition is a dedicated hackathon submission and research milestone maintained exclusively by the project maintainer under OpenCanvas Pro.
 
-This repository does not accept external code contributions, feature requests, public Issues or Pull Requests. Community collaboration and ongoing product development are reserved for the [WinPersistScope Desktop project](https://github.com/Lukskywalkerman/WinPersistScope), subject to its own contribution policy.
+This repository does not accept external code contributions, feature requests, public Issues or Pull Requests. Community collaboration and ongoing product development are reserved for the WinPersistScope Desktop project, subject to its own contribution policy.
 
 Please report security vulnerabilities privately according to [SECURITY.md](SECURITY.md). Do not publish real endpoint reports, private paths, credentials or sensitive evidence.
 
