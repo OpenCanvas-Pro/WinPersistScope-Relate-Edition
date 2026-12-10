@@ -162,16 +162,32 @@ The publication-designated subset contains 424 questions and 591 records. Negati
 ## <img src="assets/icons/cpu.svg" width="25" height="25" alt="" /> Architecture
 ```mermaid
 flowchart LR
- UI[WPF workspace] --> G[Guided on G02]
- UI --> S[SMITH]
- S <-->|Local planning| O[Ollama / Gemma]
- G --> H[Host policy]
+ UI("WPF workspace") --> G("Guided on G02")
+ UI --> S("SMITH")
+ S <-->|Local planning| O("Ollama / Gemma")
+ G --> H{{Host policy}}
  S --> H
- H --> B[Supervised bridge]
- B --> R[Relate CLI]
+ H --> B("Supervised bridge")
+ B --> R("Relate CLI")
  R --> D[(Admitted snapshot)]
- B --> V[Validated facts]
+ B --> V("Validated facts")
  V --> UI
+
+ classDef workspace fill:#102D3D,stroke:#7DF8E1,color:#ECFFFC,stroke-width:2px
+ classDef guided fill:#194550,stroke:#7DF8E1,color:#ECFFFC,stroke-width:2px
+ classDef ai fill:#302744,stroke:#C4ABF0,color:#F5EFFF,stroke-width:2px
+ classDef policy fill:#382F22,stroke:#FFCA66,color:#FFF3D6,stroke-width:2px
+ classDef bridge fill:#102D3D,stroke:#ACC5CD,color:#ECFFFC,stroke-width:2px
+ classDef storage fill:#194550,stroke:#69C9ED,color:#ECFFFC,stroke-width:2px
+ classDef facts fill:#123C35,stroke:#7DF8E1,color:#ECFFFC,stroke-width:2px
+ class UI workspace
+ class G guided
+ class S,O ai
+ class H policy
+ class B bridge
+ class R,D storage
+ class V facts
+ linkStyle default stroke:#7397A3,stroke-width:2px
 ```
 
 Conceptual overview; not a new source audit. [Architecture details](docs/architecture/README.md).
