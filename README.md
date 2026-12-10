@@ -64,11 +64,7 @@ SMITH uses the approved Gemma 4 E4B profile through Ollama. Identity verificatio
 ## <img src="assets/icons/findings.svg" width="25" height="25" alt="" /> The problem
 A table can represent the same relationships using joins; a graph makes the relationships and traversal paths directly explorable. The following conceptual example illustrates why connected context matters. It is not a claim about a specific dataset or an observed execution.
 
-```mermaid
-flowchart LR
- T[Recorded scheduled task] -->|references| C[Recorded command]
- C -->|references| F[Recorded file path]
-```
+![Conceptual graph: a recorded scheduled task references a recorded command, which references a recorded file path.](assets/brand/recorded-context-graph.svg)
 
 A connection in the graph is a recorded observation, not proof that a command ran or that a file is malicious.
 

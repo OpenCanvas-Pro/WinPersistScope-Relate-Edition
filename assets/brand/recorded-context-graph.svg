@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="360" viewBox="0 0 1040 360" role="img" aria-labelledby="title desc">
+  <title id="title">Connected context: task, command and file path</title>
+  <desc id="desc">Conceptual graph. A recorded scheduled task references a recorded command, which references a recorded file path. Connections do not establish execution or maliciousness.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#ACC5CD" opacity=".12"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#ACC5CD" stroke-width="1.5"/></marker>
+  </defs>
+  <rect x="1" y="1" width="1038" height="358" rx="18" fill="#194550" stroke="#284A59" stroke-width="2"/>
+  <rect x="2" y="2" width="1036" height="356" rx="17" fill="url(#grid)"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="32" y="38" fill="#7DF8E1" font-size="12" font-weight="600" letter-spacing="2">CONNECTED CONTEXT</text>
+    <text x="1008" y="38" text-anchor="end" fill="#ACC5CD" font-size="12">Conceptual example</text>
+    <g fill="none" stroke="#ACC5CD" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M 263 187 Q 351 117 456 142"/>
+      <path d="M 584 145 Q 687 123 777 190"/>
+    </g>
+    <g fill="#ECFFFC" font-size="14" text-anchor="middle">
+      <text x="354" y="119">references</text>
+      <text x="686" y="120">references</text>
+    </g>
+    <circle cx="210" cy="210" r="64" fill="#7DF8E1" opacity=".09"/>
+    <circle cx="210" cy="210" r="51" fill="#102D3D" stroke="#7DF8E1" stroke-width="2.5"/>
+    <circle cx="520" cy="146" r="64" fill="#FFCA66" opacity=".09"/>
+    <circle cx="520" cy="146" r="51" fill="#102D3D" stroke="#FFCA66" stroke-width="2.5"/>
+    <circle cx="830" cy="214" r="64" fill="#FF8585" opacity=".09"/>
+    <circle cx="830" cy="214" r="51" fill="#102D3D" stroke="#FF8585" stroke-width="2.5"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5">
+      <g stroke="#7DF8E1"><rect x="192" y="194" width="36" height="31" rx="4"/><path d="M192 203h36m-27-14v10m18-10v10"/><path d="m202 214 5 5 10-10"/></g>
+      <g stroke="#FFCA66"><rect x="498" y="129" width="44" height="34" rx="4"/><path d="m507 139 7 7-7 7m14 0h11"/></g>
+      <g stroke="#FF8585"><path d="M817 193h17l10 10v32h-27z m17-42v11h10m-20 11h13m-13 7h13"/></g>
+    </g>
+    <g fill="#ECFFFC" font-size="17" font-weight="600" text-anchor="middle">
+      <text x="210" y="299">Scheduled task</text><text x="520" y="237">Command</text><text x="830" y="303">File path</text>
+    </g>
+    <g fill="#ACC5CD" font-size="13" text-anchor="middle">
+      <text x="210" y="321">Recorded</text><text x="520" y="259">Recorded</text><text x="830" y="325">Recorded</text>
+    </g>
+  </g>
+</svg>
