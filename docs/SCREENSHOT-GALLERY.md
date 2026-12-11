@@ -1,6 +1,6 @@
 # Screenshot gallery
 
-[Project overview](../README.md) · [Judges' Guide](../JUDGES-GUIDE.md) · [Documentation](README.md)
+[Project overview](../README.md) · [Judges' Guide](../JUDGES-GUIDE.md) · [Documentation](README.md) · [Official video](https://www.youtube.com/watch?v=PIcwgZKBZEg) · [Devpost](https://devpost.com/software/winpersistscope-relate-edition)
 
 Maintainer captures of the WinPersistScope Relate Edition Research Preview. Synthetic recorded evidence only. Selected examples are not a general accuracy benchmark or proof of execution or maliciousness. Visual context is distinct from admitted answer evidence.
 
