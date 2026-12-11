@@ -14,7 +14,7 @@
 
 An open-source project by **OpenCanvas Pro™** · Created and maintained by Lucindo Tomiosso Jr.
 
-[Judges' Guide](JUDGES-GUIDE.md) · [Quick Start](#quick-start) · [Research](docs/research/README.md) · [Architecture](docs/architecture/README.md) · [Documentation](docs/README.md) · [Screenshots](docs/SCREENSHOT-GALLERY.md) · [**Wiki**](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki)
+[Official Demo](https://www.youtube.com/watch?v=PIcwgZKBZEg) · [Devpost](https://devpost.com/software/winpersistscope-relate-edition) · [Judges' Guide](JUDGES-GUIDE.md) · [Quick Start](#quick-start) · [Research](docs/research/README.md) · [Architecture](docs/architecture/README.md) · [Documentation](docs/README.md) · [Screenshots](docs/SCREENSHOT-GALLERY.md) · [**Wiki**](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki)
 
 </div>
 
@@ -32,11 +32,17 @@ WinPersistScope is a Windows research application for security researchers, anal
 
 | Path | What to do | What to look for |
 |---|---|---|
-| Watch | Follow the demonstration video (publication pending). | The problem, graph exploration and a bounded investigation. |
+| Watch | Watch the [official 1:55 demonstration](https://www.youtube.com/watch?v=PIcwgZKBZEg). | The problem, graph exploration and a bounded investigation. |
 | Explore without AI | After setup, open the demo dataset and Investigation Workspace. | Expand connections, compare layouts and inspect a Guided investigation receipt. |
 | Investigate with local AI | Verify and prepare the approved local model, then ask SMITH a supported question. | A response with supporting evidence and execution details. |
 
-Start with the [Judges' Guide](JUDGES-GUIDE.md). The [portable Research Preview](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/releases/tag/v0.1.0-relate) is available. The demonstration video is pending; no installation time is claimed.
+Start with the [Judges' Guide](JUDGES-GUIDE.md). The [portable Research Preview](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/releases/tag/v0.1.0-relate) is available. The [official demonstration](https://www.youtube.com/watch?v=PIcwgZKBZEg) and [hackathon submission](https://devpost.com/software/winpersistscope-relate-edition) are available. No installation time is claimed.
+
+### Official demonstration
+
+[![Watch the official WinPersistScope Relate Edition demonstration (1:55)](https://img.youtube.com/vi/PIcwgZKBZEg/hqdefault.jpg)](https://www.youtube.com/watch?v=PIcwgZKBZEg)
+
+[Watch on YouTube](https://www.youtube.com/watch?v=PIcwgZKBZEg) · [View the project on Devpost](https://devpost.com/software/winpersistscope-relate-edition)
 
 <a name="quick-start"></a>
 

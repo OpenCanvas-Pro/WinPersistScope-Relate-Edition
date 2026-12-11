@@ -2,6 +2,8 @@
 
 [Project overview](../README.md) · [Judges' Guide](../JUDGES-GUIDE.md)
 
+- [Official video demonstration](https://www.youtube.com/watch?v=PIcwgZKBZEg)
+- [Devpost submission](https://devpost.com/software/winpersistscope-relate-edition)
 - [Official screenshot gallery](SCREENSHOT-GALLERY.md)
 - [Architecture and governance](architecture/README.md)
 - [How we use Relate](architecture/HOW-WE-USE-RELATE.md)
