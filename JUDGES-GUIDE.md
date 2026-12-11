@@ -1,14 +1,14 @@
 # Judges' Guide — WinPersistScope Relate Edition
 
-**Evaluation guide · Updated 10 December 2026** · [Project overview](README.md) · [Wiki Home](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki)
+**Evaluation guide · Updated 11 December 2026** · [Project overview](README.md) · [Wiki Home](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki)
 
 WinPersistScope explores recorded Windows persistence evidence as connected local graphs, with optional governed AI assistance. This is an independent hackathon research preview using synthetic data.
 
-**Recommended path:** watch the demonstration, then explore the demo dataset without AI. The public package is available; the video is pending; installation and optional model acquisition times depend on the environment.
+**Recommended path:** watch the demonstration, then explore the demo dataset without AI. The public package is available; the official video is available; installation and optional model acquisition times depend on the environment.
 
 ## A — Watch
 
-The forthcoming demonstration introduces the problem, Relate, graph exploration and an evidence-grounded SMITH investigation. Video link pending. The [official screenshot gallery](docs/SCREENSHOT-GALLERY.md) is available now.
+The [official 1:55 demonstration](https://www.youtube.com/watch?v=PIcwgZKBZEg) introduces the problem, Relate, graph exploration and an evidence-grounded SMITH investigation. [Hackathon submission on Devpost](https://devpost.com/software/winpersistscope-relate-edition). The [official screenshot gallery](docs/SCREENSHOT-GALLERY.md) is available now.
 
 ## B — Explore without AI
 
@@ -54,4 +54,4 @@ Read [How we use Relate](docs/architecture/HOW-WE-USE-RELATE.md) and [Architectu
 
 No real endpoint report or cloud AI key is required for the intended synthetic scenarios. Do not bypass Windows security controls.
 
-The public package, checksums, source, both persistent datasets and installation instructions are available. Video publication is pending. See [release status](docs/RELEASE-STATUS.md) for the bounded validation and limitations.
+The public package, checksums, source, both persistent datasets and installation instructions are available. The official demonstration is published. See [release status](docs/RELEASE-STATUS.md) for the bounded validation and limitations.
