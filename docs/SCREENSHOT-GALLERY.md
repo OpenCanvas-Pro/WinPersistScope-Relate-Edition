@@ -50,7 +50,7 @@ Successive exploration of connected context.
 
 Additional exploration view.
 
-[![Progressive exploration C](../assets/screenshots/6-c-progressive-root.png)](../assets/screenshots/6-c-progressive-root.png)
+[![Progressive exploration C](../assets/screenshots/6-c-progressive-root.png)](../assets/screenshots/06-c-progressive-root.png)
 
 ## Structural groups
 
@@ -110,7 +110,7 @@ Two outgoing HAS_ACTION relationships; selected result shows 2/2 claims, answer 
 
 Supporting facts and UI diagnostic execution details; not the original receipt.
 
-[![Supporting evidence and execution details](../assets/screenshots/15-supporting-evidence-and-execution-details.png)](../assets/screenshots/15-supporting-evidence-and-execution-details.png)
+[![Supporting evidence and execution details](../assets/screenshots/15-supporting-evidence-and-execution-details.png)](../assets/screenshots/15-16-supporting-evidence-and-execution-details.png)
 
 ## Environment readiness
 
