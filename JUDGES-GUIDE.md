@@ -8,7 +8,7 @@ WinPersistScope explores recorded Windows persistence evidence as connected loca
 
 ## A — Watch
 
-The forthcoming demonstration introduces the problem, Relate, graph exploration and an evidence-grounded SMITH investigation. Video link pending.
+The forthcoming demonstration introduces the problem, Relate, graph exploration and an evidence-grounded SMITH investigation. Video link pending. The [official screenshot gallery](docs/SCREENSHOT-GALLERY.md) is available now.
 
 ## B — Explore without AI
 
@@ -18,6 +18,8 @@ The forthcoming demonstration introduces the problem, Relate, graph exploration 
 3. Inspect 51 nodes and 47 directed relationships; compare the three layouts.
 4. Select an eligible root and reveal successive hops. Dashed elements are unrevealed context, not admitted answer evidence.
 5. Run an available Guided investigation and inspect its receipt in Evidence Explorer.
+
+[Graph exploration and Guided screenshots](docs/SCREENSHOT-GALLERY.md#organic-layout).
 
 Guided investigation is deterministic and available on G02 only. Neither Ollama nor Gemma is required for this path.
 
@@ -34,6 +36,8 @@ After installing, verifying and preparing the approved local model, ask SMITH:
 | Trigger count | 1 | 3 |
 
 Inspect Supporting evidence and Execution details, switch datasets and repeat the question. Selected maintainer executions on the released package returned 9/9 supported claims and 9/9 answer coverage per dataset, reconciled with original VM receipts; narrative coverage was 7/9 in the UI. Gemma performed planning; the narrator call was withheld by the budget policy and final rendering was deterministic. Live outcomes depend on admission and runtime readiness. Neither task is a malware verdict.
+
+[G02 response](docs/SCREENSHOT-GALLERY.md#smith--g02) · [VAR response](docs/SCREENSHOT-GALLERY.md#smith--g02-var-01) · [Directed relationships](docs/SCREENSHOT-GALLERY.md#directed-relationships).
 
 [Selected investigation recipes](docs/user-guide/SMITH-COOKBOOK.md) · [Full technical cookbook](docs/user-guide/AGENT-SMITH-INVESTIGATION-COOKBOOK.md).
 
