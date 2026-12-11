@@ -1,5 +1,0 @@
-Material Symbols — eyeglasses_2
-Google Material Symbols. Apache License 2.0; see Material-Symbols-LICENSE.txt.
-Source: https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/eyeglasses_2/default/24px.svg
-SVG SHA-256: 996a68c45256ffce29eadc74c03b7f6fbd576702f2ae1a889575515b4820889f
-The unchanged path geometry is adapted to native WPF rendering in SmithSpeaker.cs. No remote font or runtime download.
