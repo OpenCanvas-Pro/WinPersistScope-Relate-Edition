@@ -14,7 +14,7 @@
 
 An open-source project by **OpenCanvas Pro™** · Created and maintained by Lucindo Tomiosso Jr.
 
-[Judges' Guide](JUDGES-GUIDE.md) · [Quick Start](#quick-start) · [Research](docs/research/README.md) · [Architecture](docs/architecture/README.md) · [Documentation](docs/README.md) · [**Wiki**](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki)
+[Judges' Guide](JUDGES-GUIDE.md) · [Quick Start](#quick-start) · [Research](docs/research/README.md) · [Architecture](docs/architecture/README.md) · [Documentation](docs/README.md) · [Screenshots](docs/SCREENSHOT-GALLERY.md) · [**Wiki**](https://github.com/OpenCanvas-Pro/WinPersistScope-Relate-Edition/wiki)
 
 </div>
 
@@ -101,7 +101,11 @@ Save each database in a separate directory, since both files are named database.
 <a name="graph-exploration"></a>
 
 ## <img src="assets/icons/layers.svg" width="25" height="25" alt="" /> Interactive Graph Exploration
-Organic, Hierarchical and Radial layouts; Progressive Exploration; Ghosted Frontier (known eligible neighbors not yet revealed); Structural Groups (visual grouping of connected context); investigation priorities; properties and expanded workspace. Ghosted context is distinct from admitted answer evidence. Final screenshots pending.
+Organic, Hierarchical and Radial layouts; Progressive Exploration; Ghosted Frontier (known eligible neighbors not yet revealed); Structural Groups (visual grouping of connected context); investigation priorities; properties and expanded workspace. Ghosted context is distinct from admitted answer evidence. [Explore the full screenshot gallery](docs/SCREENSHOT-GALLERY.md).
+
+[![Interactive graph exploration](assets/screenshots/03-organic-layout.png)](docs/SCREENSHOT-GALLERY.md#organic-layout)
+
+[![Progressive exploration](assets/screenshots/06-b-progressive-root.png)](docs/SCREENSHOT-GALLERY.md#progressive-exploration-b)
 
 <details>
 <summary><b>Synthetic datasets</b></summary>
@@ -133,9 +137,17 @@ An experimental local investigation component combining bounded planning, govern
 | State | Ready | Disabled |
 | Trigger count | 1 | 3 |
 
+| G02 | G02-VAR-01 |
+|---|---|
+| [![G02 response](assets/screenshots/12-smith-G02.png)](assets/screenshots/12-smith-G02.png) | [![VAR response](assets/screenshots/13-smith-G02-VAR-01.png)](assets/screenshots/13-smith-G02-VAR-01.png) |
+
 These are recorded attributes, not malware verdicts. See the evaluation table below for the observed results and limitations.
 
 </details>
+
+[![Directed relationship investigation](assets/screenshots/14-smith-VAR-directed-relationships.png)](docs/SCREENSHOT-GALLERY.md#directed-relationships)
+
+[Supporting evidence and execution details](docs/SCREENSHOT-GALLERY.md#supporting-evidence-and-execution-details) · [Guided investigation](docs/SCREENSHOT-GALLERY.md#guided-investigation)
 
 <a name="research"></a>
 
