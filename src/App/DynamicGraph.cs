@@ -93,7 +93,7 @@ public partial class MainWindow
                 BeginNodePointer(id,e.GetPosition(this),e.GetPosition(GraphCanvas));
                 e.Handled=true;return;
             }
-            element=System.Windows.Media.VisualTreeHelper.GetParent(element);
+            element=InputParent(element);
         }
     }
     void BeginNodePointer(string id,Point windowPoint,Point canvasPoint)
